@@ -1,4 +1,4 @@
-"""Optional Gemini text analysis of public bulletin pages, with source checks."""
+"""Local-only Qwen text analysis; no external inference endpoint or API key."""
 import hashlib
 import json
 import os
@@ -7,15 +7,15 @@ import urllib.request
 from datetime import datetime, timezone
 
 CATEGORIES = {"New stamps", "Sonderstempel", "Poststellen", "Polarpost"}
-DEFAULT_MODEL = "gemini-3.8-flash"
-MAX_CHARS = 60000
+DEFAULT_MODEL = "qwen2.5-1.5b-local-v1"
+MAX_CHARS = 12000
 MAX_RESULTS = 12
 
 def model_name():
-    return os.environ.get("GEMINI_MODEL", "").strip() or DEFAULT_MODEL
+    return DEFAULT_MODEL
 
 def enabled():
-    return bool(os.environ.get("GEMINI_API_KEY", "").strip())
+    return os.environ.get("WCM_LOCAL_AI") == "1"
 
 def normal(s):
     return " ".join(s.split()).casefold()
@@ -66,15 +66,13 @@ def validated_items(parent, pages, rows, now=None):
     return result
 
 def analyze(parent, pages):
-    """Call only when a key is explicitly configured. No tools, URLs or secrets in the prompt."""
-    key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not key:
-        raise RuntimeError("AI not configured")
-    model = model_name()
-    if not re.fullmatch(r"[a-zA-Z0-9._-]+", model):
-        raise ValueError("Invalid model name")
+    """Send only to the loopback server started in the same runner."""
+    if not enabled():
+        raise RuntimeError("Local AI not configured")
     chunks, remaining = [], MAX_CHARS
-    for page, text in enumerate(pages, 1):
+    from pdf_reader import TOPICS
+    ranked = sorted(enumerate(pages, 1), key=lambda x: -sum(len(p.findall(x[1])) for p in TOPICS.values()))
+    for page, text in ranked:
         if remaining <= 0:
             break
         chunk = text[:remaining]
@@ -94,19 +92,18 @@ convert or guess a year or a deadline. Do not mix separate events or confuse iss
 dates. No markdown, no personal data, no additional keys. Return {"items":[]} if there are no
 concrete announcements. Page numbers are 1-based. The bulletin may be incomplete.
 """
-    payload = {"systemInstruction":{"parts":[{"text":prompt}]},
-               "contents":[{"parts":[{"text":json.dumps(chunks, ensure_ascii=False)}]}],
-               "generationConfig":{"responseMimeType":"application/json","maxOutputTokens":8192}}
-    req = urllib.request.Request(
-        "https://generativelanguage.googleapis.com/v1beta/models/"+model+":generateContent",
-        data=json.dumps(payload).encode(),
-        headers={"Content-Type":"application/json","x-goog-api-key":key},
-        method="POST")
-    with urllib.request.urlopen(req,timeout=60) as response:
+    payload = {"model":"local","messages":[{"role":"system","content":prompt},{"role":"user","content":json.dumps(chunks, ensure_ascii=False)}],
+               "temperature":0.1,"max_tokens":1600,"response_format":{"type":"json_object"},"stream":False}
+    req = urllib.request.Request("http://127.0.0.1:8765/v1/chat/completions",
+        data=json.dumps(payload).encode(),headers={"Content-Type":"application/json"},method="POST")
+    # Ignore proxy environment and refuse redirects, so bulletin text cannot leave the runner.
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, *args, **kwargs):
+            raise ValueError("Local inference must not redirect")
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), NoRedirect())
+    with opener.open(req,timeout=100) as response:
         data = json.loads(response.read(2_000_000))
-    parts = data["candidates"][0]["content"]["parts"]
-    output = "".join(p.get("text","") for p in parts if not p.get("thought"))
-    rows = json.loads(output)["items"]
+    rows = json.loads(data["choices"][0]["message"]["content"])["items"]
     items = validated_items(parent,pages,rows)
     if rows and not items:
         raise ValueError("No AI candidates passed source validation")

@@ -14,6 +14,7 @@ on:
       - 'monitor.py'
       - 'pdf_reader.py'
       - 'ai_reader.py'
+      - 'scripts/local_ai.sh'
       - 'requirements.txt'
       - 'tests/**'
       - 'data/items.js'
@@ -33,8 +34,10 @@ concurrency:
 
 jobs:
   monitor:
+    # Zero-cost policy: never run on a private repository or paid/larger runner.
+    if: github.event.repository.private == false
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:
@@ -52,10 +55,7 @@ jobs:
       # Data, site, or postage changes deploy the current archive without running the full bulletin scraper.
       - name: Quellen pruefen
         if: github.event_name != 'push' || contains(github.event.head_commit.message, '[scan-now]')
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python monitor.py
+        run: bash scripts/local_ai.sh
 
       - name: Archiv aktualisieren
         if: github.event_name != 'push' || contains(github.event.head_commit.message, '[scan-now]')
@@ -88,6 +88,7 @@ jobs:
           path: site
 
   deploy:
+    if: github.event.repository.private == false
     needs: monitor
     runs-on: ubuntu-latest
     permissions:

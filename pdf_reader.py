@@ -10,7 +10,7 @@ MAX_BYTES = 25_000_000
 MAX_PAGES = 80
 MAX_DOCUMENTS = 8
 MAX_FINDINGS = 12
-READER_VERSION = 2
+READER_VERSION = 3
 
 TOPICS = {
     "Sonderstempel": re.compile(r"\b(?:special\s+(?:postmarks?|handstamps?|cancellations?)|pictorial\s+postmarks?|first[- ]day\s+(?:postmarks?|cancellations?)|sonderstempel\w*|ersttagsstempel\w*|erstverwendungsstempel\w*|werbestempel\w*|cachets?\s+(?:spéciaux|spécial|premier\s+jour)|timbres?\s+à\s+date|oblitérations?\s+(?:spéciales?|temporaires?|premier\s+jour))\b", re.I),
@@ -121,7 +121,7 @@ def scan_documents(parents, cache, user_agent):
     # Never-processed documents precede periodic rechecks.
     candidates.sort(key=lambda entry: entry[0])
     findings = []
-    for _, url, parent in candidates[:3 if ai_mode else MAX_DOCUMENTS]:
+    for _, url, parent in candidates[:2 if ai_mode else MAX_DOCUMENTS]:
         previous = cache.get(url, {})
         state = {"checked": now.isoformat(timespec="seconds"), "version": READER_VERSION, "ai_model": ai_mode}
         try:
@@ -136,7 +136,9 @@ def scan_documents(parents, cache, user_agent):
             hits = findings_from_pages(parent, pages)
             if ai_mode and any(p.strip() for p in pages):
                 try:
-                    hits = analyze(parent, pages)
+                    ai_hits = analyze(parent, pages)
+                    if ai_hits:
+                        hits = ai_hits
                     state['ai_status'] = 'ok'
                 except Exception as exc:
                     # No credentials or response payloads in the public cache or logs.

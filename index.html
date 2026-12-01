@@ -186,7 +186,7 @@
           meta.append(added);
         }
       }
-      if(i.pdf_page)meta.append(e('span','',i.pdf_method==='ai'?'· AI summary · Unverified':'· PDF text match · Unverified'));
+      if(i.pdf_page)meta.append(e('span','',i.pdf_method==='ai'?'· Local AI summary · Unverified':'· PDF text match · Unverified'));
       card.append(meta,e('h2','',titleLabel(i.title)),e('p','',i.pdf_page?(i.summary||''):summaryLabel(i)));
       if(i.pdf_method==='ai'){
         var facts=e('div','facts');

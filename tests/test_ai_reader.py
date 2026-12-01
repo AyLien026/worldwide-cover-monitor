@@ -13,3 +13,12 @@ class AIReaderTests(unittest.TestCase):
         self.assertEqual(items[0]["url"],PARENT["url"]+"#page=1")
         self.assertEqual(validated_items(PARENT,pages,[dict(row,page=2)]),[])
         self.assertEqual(validated_items(PARENT,pages,[dict(row,evidence="fabricated text that is not present")]),[])
+
+    def test_external_key_does_not_activate_ai(self):
+        import os
+        from unittest.mock import patch
+        from ai_reader import enabled
+        with patch.dict(os.environ, {"GEMINI_API_KEY":"unused","WCM_LOCAL_AI":"0"}, clear=True):
+            self.assertFalse(enabled())
+        with patch.dict(os.environ, {"WCM_LOCAL_AI":"1"}, clear=True):
+            self.assertTrue(enabled())
