@@ -1,7 +1,7 @@
 {
-  "last_attempt": "2026-12-01T10:14:14+00:00",
+  "last_attempt": "2026-12-01T21:32:20+00:00",
   "active_sources": 19,
-  "new_items": 1,
+  "new_items": 3,
   "source_errors": {
     "usps-postal-bulletin": "HTTP Error 403: Forbidden",
     "royal-mail-postmarks": "HTTP Error 403: Forbidden",

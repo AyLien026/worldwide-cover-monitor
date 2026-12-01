@@ -1,5 +1,56 @@
 [
   {
+    "id": "pdf-bfb211097b1c09b98b2f",
+    "title": "Sonderpostämter — 2.1.2026",
+    "url": "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Sonderpostaemter/Sonderpostaemter-122026.pdf?rev=f75fb7d5-4ff7-42f1-818c-bdf70bc3a51c#page=14",
+    "source": "Österreichische Post – Sonderpostämter",
+    "source_id": "austria-sonderpostaemter",
+    "category": "Poststellen",
+    "summary": "Sonderpostämter Jänner & Februar 2026Änderungen und Druckfehler vorbehalten. Stand: Dezember 2025",
+    "published": "",
+    "first_seen": "2026-12-01T21:32:16+00:00",
+    "review_status": "ungeprüft",
+    "priority": "hoch",
+    "pdf_page": 14,
+    "pdf_bulletin": "Sonderpostämter 2026",
+    "pdf_dates": [
+      "2.1.2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "pdf-d6870b9c566fb41ba58b",
+    "title": "Ausgabetag — 1.1.2027",
+    "url": "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-10-2026.pdf?vs=5&sc_lang=de&hash=B8820A60F4AA632A82CBD4B5A629FA48#page=3",
+    "source": "Schweizer Post – PhilaNews",
+    "source_id": "swiss-philanews",
+    "category": "New stamps",
+    "summary": "Der Ausgabetag 1.1.2027 ist",
+    "published": "",
+    "first_seen": "2026-12-01T21:32:11+00:00",
+    "review_status": "ungeprüft",
+    "priority": "hoch",
+    "pdf_page": 3,
+    "pdf_bulletin": "PhilaNews 10/2026",
+    "pdf_dates": [
+      "1.1.2027"
+    ],
+    "pdf_date_label": "Possible issue date"
+  },
+  {
+    "id": "368dceee450d90ade3d9",
+    "title": "New study group explores 1908 Quebec tercentenary issue",
+    "url": "https://canadianstampnews.com/new-study-group-explores-1908-quebec-tercentenary-issue",
+    "source": "Canadian Stamp News",
+    "source_id": "canadian-stamp-news",
+    "category": "Philatelie",
+    "summary": "More than a century after Canada issued its eight-stamp series commemorating the 300th anniversary of Quebec City, the stamps and their postal history continue ",
+    "published": "Tue, 01 Dec 2026 16:00:53 +0000",
+    "first_seen": "2026-12-01T21:31:51+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal"
+  },
+  {
     "id": "0de3e5ba3afc86c9db4d",
     "title": "12 26 Philinfo NFT10 BD",
     "url": "https://www.lecarredencre.fr/wp-content/uploads/2026/11/12-26-Philinfo-NFT10-BD.pdf",

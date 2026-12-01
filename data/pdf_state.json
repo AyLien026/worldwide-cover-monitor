@@ -1,0 +1,68 @@
+{
+  "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-12-2026.pdf?vs=1&sc_lang=de&hash=7419796FDC98947CE66FCF5AA09B3D4D": {
+    "checked": "2026-12-01T21:32:07+00:00",
+    "version": 1,
+    "digest": "d155c9e99c47fcd15060c7cad4f4e7dc54e6c78130bc72e35f9c9ee2606b562f",
+    "status": "ok",
+    "pages_read": 2,
+    "total_pages": 2,
+    "findings": 0
+  },
+  "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-11-2026.pdf?vs=2&sc_lang=de&hash=1149841436B59BFB4685C80DD838CC38": {
+    "checked": "2026-12-01T21:32:07+00:00",
+    "version": 1,
+    "digest": "ef3454ff406eabf676c000e4caf5adf2d48d76fd1b4a602615ab182f97067766",
+    "status": "ok",
+    "pages_read": 2,
+    "total_pages": 2,
+    "findings": 0
+  },
+  "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-10-2026.pdf?vs=5&sc_lang=de&hash=B8820A60F4AA632A82CBD4B5A629FA48": {
+    "checked": "2026-12-01T21:32:07+00:00",
+    "version": 1,
+    "digest": "bceb77dc5d9af630b995574c6c07e6c9d5a1715fd74bdb18845bf42fd9af0043",
+    "status": "ok",
+    "pages_read": 5,
+    "total_pages": 5,
+    "findings": 1
+  },
+  "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-09-2026.pdf?vs=2&sc_lang=de&hash=8662B59DA2004D5833263905C1CA8B82": {
+    "checked": "2026-12-01T21:32:07+00:00",
+    "version": 1,
+    "digest": "1b6394f34e4ac67016ec8a2b8b44a9e2386156d8df36dea49ad3e49932b9aa37",
+    "status": "ok",
+    "pages_read": 2,
+    "total_pages": 2,
+    "findings": 0
+  },
+  "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Sonderpostaemter/Sonderpostaemter-122026.pdf?rev=f75fb7d5-4ff7-42f1-818c-bdf70bc3a51c": {
+    "checked": "2026-12-01T21:32:07+00:00",
+    "version": 1,
+    "digest": "186fdbae2b76087c4cc2e23a64b89bfa7c55585d9b95ce94b763e6898616f66d",
+    "status": "ok",
+    "pages_read": 14,
+    "total_pages": 14,
+    "findings": 1
+  },
+  "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Philatelietage/Philatelietage-122026.pdf?rev=32017609-f64d-40b7-ab60-b05eeed10b1d": {
+    "checked": "2026-12-01T21:32:07+00:00",
+    "version": 1,
+    "digest": "c3f6126d761bafa8f6698ecff01c90e7e2d122d04f9e9c06172114cbc35afa25",
+    "status": "ok",
+    "pages_read": 12,
+    "total_pages": 12,
+    "findings": 0
+  },
+  "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-404/stamp-bulletin-404.pdf": {
+    "checked": "2026-12-01T21:32:07+00:00",
+    "version": 1,
+    "status": "error",
+    "error": "cryptography>=3.1 is required for AES algorithm"
+  },
+  "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-403/stamp-bulletin-403.pdf": {
+    "checked": "2026-12-01T21:32:07+00:00",
+    "version": 1,
+    "status": "error",
+    "error": "cryptography>=3.1 is required for AES algorithm"
+  }
+}
