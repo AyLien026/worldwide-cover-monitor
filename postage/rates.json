@@ -132,7 +132,7 @@
       "manual_verified_at": "2026-11-17",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "id": "andorra-laposte",
@@ -152,7 +152,7 @@
       "manual_verified_at": "2026-11-17",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "id": "andorra-correos",
@@ -277,9 +277,9 @@
       "source_url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
       "watch_token": "10.900",
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Manually reviewed official Correo Argentino Carta Simple pricing. Automated check matches the posted number only, not eligibility or effective date."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -297,9 +297,9 @@
       "source_url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
       "watch_token": "8.600",
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Manually reviewed official Correo Argentino Carta Simple pricing. Automated check matches the posted number only, not eligibility or effective date."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -317,9 +317,9 @@
       "source_url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
       "watch_token": "9.500",
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Manually reviewed official Correo Argentino Carta Simple pricing. Automated check matches the posted number only, not eligibility or effective date."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -337,9 +337,9 @@
       "source_url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
       "watch_token": "9.100",
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Manually reviewed official Correo Argentino Carta Simple pricing. Automated check matches the posted number only, not eligibility or effective date."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -357,9 +357,9 @@
       "source_url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
       "watch_token": "11.600",
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Manually reviewed official Correo Argentino Carta Simple pricing. Automated check matches the posted number only, not eligibility or effective date."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -438,8 +438,9 @@
       "source_url": "https://auspost.com.au/personal/sending/stamps/stamp-prices",
       "watch_token": "3.75",
       "check": {
-        "state": "not_configured",
-        "checked_at": null
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -457,8 +458,9 @@
       "source_url": "https://auspost.com.au/personal/sending/stamps/stamp-prices",
       "watch_token": "3.45",
       "check": {
-        "state": "not_configured",
-        "checked_at": null
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -476,8 +478,9 @@
       "source_url": "https://auspost.com.au/personal/sending/stamps/stamp-prices",
       "watch_token": "5.15",
       "check": {
-        "state": "not_configured",
-        "checked_at": null
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -495,8 +498,9 @@
       "source_url": "https://auspost.com.au/personal/sending/stamps/stamp-prices",
       "watch_token": "4.70",
       "check": {
-        "state": "not_configured",
-        "checked_at": null
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -514,8 +518,9 @@
       "source_url": "https://auspost.com.au/personal/sending/stamps/stamp-prices",
       "watch_token": "4.40",
       "check": {
-        "state": "not_configured",
-        "checked_at": null
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -553,9 +558,9 @@
       "source_url": "https://www.post.at/p/c/tarife-brief-und-paket",
       "watch_token": "1,45",
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official HTML tariff table manually checked; the text-token watcher does not prove tariff applicability."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_economy": "1.30 EUR",
@@ -577,9 +582,9 @@
       "source_url": "https://www.post.at/p/c/tarife-brief-und-paket",
       "watch_token": "2,20",
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official HTML tariff table manually checked; the text-token watcher does not prove tariff applicability."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_economy": "2.05 EUR",
@@ -871,7 +876,7 @@
       "watch_token": "8,95",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -1031,7 +1036,7 @@
       "watch_token": "3.65",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -1255,9 +1260,9 @@
       "source_url": "https://dao.as/en/private-letters/",
       "watch_token": "46",
       "check": {
-        "state": "seen",
-        "checked_at": "2026-11-18",
-        "detail": "Listed number found on official page (not full tariff confirmation)."
+        "state": "unavailable",
+        "checked_at": "2026-12-01",
+        "detail": "Source could not be read (HTTPError); review manually."
       }
     },
     {
@@ -1497,7 +1502,7 @@
       "watch_token": "2,25",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -1585,7 +1590,7 @@
       "watch_token": "1,25",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_standard": "1.45 EUR",
@@ -1732,7 +1737,7 @@
       "watch_token": "2.96",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -1752,7 +1757,7 @@
       "watch_token": "4.86",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -2009,9 +2014,9 @@
       "source_url": "https://www.jerseypost.com/letters-and-parcels/sending/letters/",
       "watch_token": "2.35",
       "check": {
-        "state": "unavailable",
-        "checked_at": "2026-11-18",
-        "detail": "Source could not be read (URLError); review manually."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -2029,9 +2034,9 @@
       "source_url": "https://www.jerseypost.com/letters-and-parcels/sending/letters/",
       "watch_token": "3.10",
       "check": {
-        "state": "unavailable",
-        "checked_at": "2026-11-18",
-        "detail": "Source could not be read (URLError); review manually."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -2146,7 +2151,7 @@
       "source_url": "https://post.li/versenden/dokumente-ausland/",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "id": "liechtenstein-europe",
@@ -2166,7 +2171,7 @@
       "source_url": "https://post.li/versenden/dokumente-ausland/",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "id": "liechtenstein-world",
@@ -2533,9 +2538,9 @@
       "source_url": "https://www.nzpost.co.nz/personal/sending-internationally/letters",
       "watch_token": "4.20",
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official NZ Post consumer letter page; watcher only looks for price text, not applicable destination or service."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -2553,9 +2558,9 @@
       "source_url": "https://www.nzpost.co.nz/personal/sending-internationally/letters",
       "watch_token": "4.90",
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official NZ Post consumer letter page; watcher only looks for price text, not applicable destination or service."
+        "state": "seen",
+        "checked_at": "2026-12-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -2614,7 +2619,7 @@
       "watch_token": "37,–",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -2634,7 +2639,7 @@
       "watch_token": "44,–",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -3698,7 +3703,7 @@
       "watch_token": "3.60",
       "check": {
         "state": "unavailable",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Source could not be read (HTTPError); review manually."
       }
     },
@@ -3718,7 +3723,7 @@
       "watch_token": "1.75",
       "check": {
         "state": "seen",
-        "checked_at": "2026-11-18",
+        "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -3929,5 +3934,5 @@
       }
     }
   ],
-  "last_scan_at": "2026-11-18"
+  "last_scan_at": "2026-12-01"
 }
