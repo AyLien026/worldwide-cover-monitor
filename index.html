@@ -160,7 +160,18 @@
     if(!filtered.length){out.append(e('div','empty','No updates match your filters.'));return}
     filtered.forEach(function(i){
       var status=db[i.id]||{},card=e('article','item'),meta=e('div','meta'),tag=e('span','tag',categoryLabel(i.category||'Other'));
-      meta.append(tag,e('span','',sourceLabel(i)));if(i.published)meta.append(e('span','', '· '+date(i.published)));
+      meta.append(tag,e('span','',sourceLabel(i)));
+      if(i.published)meta.append(e('span','', '· '+date(i.published)));
+      // first_seen is the original monitor ingestion timestamp, not the publisher's date.
+      if(i.first_seen){
+        var addedDate=new Date(i.first_seen);
+        if(!isNaN(addedDate.getTime())){
+          var added=e('time','', '· Added to monitor: '+addedDate.toLocaleDateString('en-GB',{timeZone:'UTC'}));
+          added.dateTime=addedDate.toISOString();
+          added.title='First recorded by the monitor (UTC)';
+          meta.append(added);
+        }
+      }
       card.append(meta,e('h2','',titleLabel(i.title)),e('p','',summaryLabel(i)));
       var controls=e('div','controls'),link=e('a','', 'View original source');link.href=i.url;link.target='_blank';link.rel='noopener noreferrer';controls.append(link);
       var saveButton=e('button','',status.saved?'★ Saved · remove':'☆ Save for later');
