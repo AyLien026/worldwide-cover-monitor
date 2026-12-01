@@ -1,5 +1,63 @@
 [
   {
+    "id": "pdf-c910a4daf3a8735a0951",
+    "title": "timbre à date — 25 SEPTEMBRE 2026",
+    "url": "https://www.lecarredencre.fr/wp-content/uploads/2026/08/09-26-Philinfo-HD-V2.pdf#page=26",
+    "source": "France · Philaposte · Philinfo",
+    "source_id": "france-philinfo",
+    "category": "Sonderstempel",
+    "summary": "le timbre à date dédié.",
+    "published": "",
+    "first_seen": "2026-12-01T21:37:23+00:00",
+    "review_status": "ungeprüft",
+    "priority": "hoch",
+    "pdf_page": 26,
+    "pdf_bulletin": "09 26 Philinfo HD V2",
+    "pdf_dates": [
+      "25 SEPTEMBRE 2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "pdf-15696d918f62824922a9",
+    "title": "oblitération Premier Jour — 13 février 2026",
+    "url": "https://www.lecarredencre.fr/wp-content/uploads/2026/11/12-26-Philinfo-NFT10-BD.pdf#page=7",
+    "source": "France · Philaposte · Philinfo",
+    "source_id": "france-philinfo",
+    "category": "Sonderstempel",
+    "summary": "Comment demander l’oblitération Premier Jour ?",
+    "published": "",
+    "first_seen": "2026-12-01T21:37:04+00:00",
+    "review_status": "ungeprüft",
+    "priority": "hoch",
+    "pdf_page": 7,
+    "pdf_bulletin": "12 26 Philinfo NFT10 BD",
+    "pdf_dates": [
+      "13 février 2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "pdf-2570cea9012f2bfa4d88",
+    "title": "ISSUE DATE — 5 MAY 2026 / 5 May 2026",
+    "url": "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-401/stamp-bulletin-401.pdf#page=6",
+    "source": "Australia Post – Stamp Bulletin",
+    "source_id": "auspost-stamp-bulletin",
+    "category": "New stamps",
+    "summary": "ISSUE DATE 5 MAY 2026 • POSTMARK FINAL ARTWORK",
+    "published": "",
+    "first_seen": "2026-12-01T21:37:00+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 6,
+    "pdf_bulletin": "Stamp Bulletin 401",
+    "pdf_dates": [
+      "5 MAY 2026",
+      "5 May 2026"
+    ],
+    "pdf_date_label": "Possible issue date"
+  },
+  {
     "id": "pdf-bfb211097b1c09b98b2f",
     "title": "Sonderpostämter — 2.1.2026",
     "url": "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Sonderpostaemter/Sonderpostaemter-122026.pdf?rev=f75fb7d5-4ff7-42f1-818c-bdf70bc3a51c#page=14",

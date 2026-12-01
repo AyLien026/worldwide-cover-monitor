@@ -64,5 +64,85 @@
     "version": 1,
     "status": "error",
     "error": "cryptography>=3.1 is required for AES algorithm"
+  },
+  "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-402/stamp-bulletin-402.pdf": {
+    "checked": "2026-12-01T21:36:59+00:00",
+    "version": 2,
+    "ai_model": "",
+    "digest": "dea03b1192121ba459f7b0920ca9a551a461e9dd884e446ace1e24c8f00785ee",
+    "status": "ok",
+    "pages_read": 20,
+    "total_pages": 20,
+    "findings": 0
+  },
+  "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-401/stamp-bulletin-401.pdf": {
+    "checked": "2026-12-01T21:36:59+00:00",
+    "version": 2,
+    "ai_model": "",
+    "digest": "87a32ceb61b82ce22588dc063c689c0076c54a1de3c0963292dd6871fca3372a",
+    "status": "ok",
+    "pages_read": 20,
+    "total_pages": 20,
+    "findings": 1
+  },
+  "https://www.lecarredencre.fr/wp-content/uploads/2026/11/12-26-Philinfo-NFT10-BD.pdf": {
+    "checked": "2026-12-01T21:36:59+00:00",
+    "version": 2,
+    "ai_model": "",
+    "digest": "c00558a7adce05554cf2ff2d92e1456be44afe5f35f5362d43de5ce8564958bf",
+    "status": "ok",
+    "pages_read": 17,
+    "total_pages": 17,
+    "findings": 1
+  },
+  "https://www.lecarredencre.fr/wp-content/uploads/2026/10/11-26-Philinfo-HD-2-avec-compression.pdf": {
+    "checked": "2026-12-01T21:36:59+00:00",
+    "version": 2,
+    "ai_model": "",
+    "digest": "65c9c076851c432c1fa3badab80e9014056cfa2cad0b407f34f3b7b26320caa3",
+    "status": "ok",
+    "pages_read": 58,
+    "total_pages": 58,
+    "findings": 0
+  },
+  "https://www.lecarredencre.fr/wp-content/uploads/2026/09/10-26-Philinfo-BD_V4.pdf": {
+    "checked": "2026-12-01T21:36:59+00:00",
+    "version": 2,
+    "ai_model": "",
+    "digest": "ffdd1219d63147abdd3fa735ee6030c97fffa7aeebc52321be828d1796289529",
+    "status": "ok",
+    "pages_read": 34,
+    "total_pages": 34,
+    "findings": 0
+  },
+  "https://www.lecarredencre.fr/wp-content/uploads/2026/08/09-26-Philinfo-HD-V2.pdf": {
+    "checked": "2026-12-01T21:36:59+00:00",
+    "version": 2,
+    "ai_model": "",
+    "digest": "53464a3e43f950283b75bdaccce2c3ca2781d3974e649abd83f4bdfc9369aece",
+    "status": "ok",
+    "pages_read": 51,
+    "total_pages": 51,
+    "findings": 1
+  },
+  "https://www.postphilately.lu/getmedia/c084cdef-25a8-4c4e-909d-5833b315764e/Philatelux_2026_02_EN.pdf": {
+    "checked": "2026-12-01T21:36:59+00:00",
+    "version": 2,
+    "ai_model": "",
+    "digest": "a569166f007912bf101096253cb1c473a20351cb9a131cdce7fa4e57d4b65457",
+    "status": "ok",
+    "pages_read": 16,
+    "total_pages": 16,
+    "findings": 0
+  },
+  "https://www.postphilately.lu/getmedia/3c7a6808-2c45-4d0d-9057-14448e0ba5b2/Philatelux_2026_05_EN.pdf": {
+    "checked": "2026-12-01T21:36:59+00:00",
+    "version": 2,
+    "ai_model": "",
+    "digest": "f6c9f97ab8c59cc5f0f810592caebde9d69e690fa5f4f411b484877b66922773",
+    "status": "ok",
+    "pages_read": 20,
+    "total_pages": 20,
+    "findings": 0
   }
 }
