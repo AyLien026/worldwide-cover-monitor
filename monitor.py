@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Worldwide Covers Monitor, Python 3.9+, nur Standardbibliothek."""
+"""Worldwide Covers Monitor, Python 3.9+, mit optionaler PDF-Textauswertung."""
 from __future__ import annotations
 
 import argparse
@@ -22,6 +22,7 @@ DATA = ROOT / "data" / "items.json"
 JS = ROOT / "data" / "items.js"
 SOURCE_JS = ROOT / "data" / "sources.js"
 STATE = ROOT / "data" / "state.json"
+PDF_STATE = ROOT / "data" / "pdf_state.json"
 USER_AGENT = "WorldwideCoversMonitor/1.0 (philatelic RSS watcher; contact via site owner)"
 MAX_ITEMS = 400
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -448,6 +449,7 @@ def run(config_path, offline_fixture=None):
     existing = load_json(DATA, [])
     existing_ids = {x["id"] for x in existing}
     new = []
+    pdf_parents = []
     errors = {}
     for s in sources:
         try:
@@ -475,7 +477,18 @@ def run(config_path, offline_fixture=None):
                                 entry["summary"] = "Offizielles PDF neu oder inhaltlich geändert; einzelne Termine und Einsendefristen im Dokument prüfen."
                 else:
                     parsed = parse_deutschepost_page(raw.decode("utf-8", "replace"), s)
+                    # Discover actual PDF links, never guess a download URL.
+                    if s["id"] == "deutsche-post-stempel":
+                        scanner = OfficialLinkScanner()
+                        scanner.feed(raw.decode("utf-8", "replace"))
+                        for link in scanner.links:
+                            url = normalize_url(urllib.parse.urljoin(s["url"], unescape(link["href"])))
+                            path = urllib.parse.unquote(urllib.parse.urlsplit(url).path)
+                            if url and re.search(r"stempel[_ -]+und[_ -]+(?:info|information).*\.pdf$", path, re.I):
+                                pdf_parents.append(dict(parsed[0], url=url))
+                                break
             useful = [x for x in parsed if is_relevant(x, s, keywords)]
+            pdf_parents.extend(useful)
             for i in useful:
                 if i["id"] not in existing_ids:
                     existing_ids.add(i["id"])
@@ -484,6 +497,19 @@ def run(config_path, offline_fixture=None):
         except Exception as e:
             errors[s["id"]] = str(e)
             print(f"WARNUNG {s['name']}: {e}", file=sys.stderr)
+    # Also backfill previously collected direct PDF links, independent of source failures.
+    if not offline_fixture:
+        try:
+            from pdf_reader import scan_documents
+            parents = pdf_parents + [i for i in existing if not i.get("pdf_page")]
+            pdf_hits, pdf_cache = scan_documents(parents, load_json(PDF_STATE, {}), USER_AGENT)
+            atomic_json(PDF_STATE, pdf_cache)
+            for i in pdf_hits:
+                if i["id"] not in existing_ids:
+                    existing_ids.add(i["id"])
+                    new.append(i)
+        except Exception as e:
+            print(f"WARNUNG PDF reader: {e}", file=sys.stderr)
     first_run = not load_json(STATE, {}).get("last_attempt")
     result = sorted(new + existing, key=lambda r: r.get("first_seen", ""), reverse=True)[:MAX_ITEMS]
     atomic_json(DATA, result)

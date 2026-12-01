@@ -60,7 +60,7 @@
   <p class="help" id="status">Updates are loaded from the monitor archive. Your saved items are private to this browser and are not synchronized across devices.</p>
   <section id="results" class="list" aria-live="polite"></section>
   <section class="sources"><h2>Sources and bulletins</h2><p class="help">Official postal administrations, specialist news feeds and additional reference sources. Only sources with a configured parser are monitored automatically. “Reference” means no automated importer is available yet.</p><div class="source-grid" id="sourceList"></div></section>
-  <div class="info"><strong>Important:</strong> An automatically detected announcement does not confirm that a postmark or mail-in service is available. Always check dates, addresses and submission deadlines with the original source. Do not publish personal addresses or access credentials in this public archive.</div>
+  <div class="info"><strong>Important:</strong> An automatically detected announcement does not confirm that a postmark or mail-in service is available. PDF findings are automatically extracted from text layers and may be incomplete or incorrectly associated with dates. Always check dates, addresses and submission deadlines with the original source. Do not publish personal addresses or access credentials in this public archive.</div>
 </main>
 <footer><div class="container">Worldwide Covers Monitor · Public source archive · Original content remains with its publishers · <span id="dataDate">No monitoring run yet</span></div></footer>
 <script src="data/items.js"></script>
@@ -173,8 +173,10 @@
           meta.append(added);
         }
       }
-      card.append(meta,e('h2','',titleLabel(i.title)),e('p','',summaryLabel(i)));
-      var controls=e('div','controls'),link=e('a','', 'View original source');link.href=i.url;link.target='_blank';link.rel='noopener noreferrer';controls.append(link);
+      if(i.pdf_page)meta.append(e('span','', '· PDF finding · Page '+i.pdf_page+' · Unverified'));
+      card.append(meta,e('h2','',titleLabel(i.title)),e('p','',i.pdf_page?(i.summary||''):summaryLabel(i)));
+      if(i.pdf_page){card.append(e('p','help',(i.pdf_bulletin||'Original bulletin')+' · '+(i.pdf_date_label||'Date mentioned')+': '+(i.pdf_dates||[]).join(' / ')+' · Check the original PDF.'));}
+      var controls=e('div','controls'),link=e('a','', i.pdf_page?'Open original PDF · page '+i.pdf_page:'View original source');link.href=i.url;link.target='_blank';link.rel='noopener noreferrer';controls.append(link);
       var saveButton=e('button','',status.saved?'★ Saved · remove':'☆ Save for later');
       saveButton.type='button';
       saveButton.setAttribute('aria-pressed',String(!!status.saved));
