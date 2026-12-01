@@ -118,6 +118,7 @@
   var CATEGORY_NAMES={
     'Sonderstempel':'Special postmarks',
     'Philatelie':'Philately',
+    'New stamps':'New stamps',
     'Polarpost':'Polar mail',
     'Poststellen':'Post offices',
     'Sonstiges':'Other'
@@ -194,7 +195,7 @@
   Array.from(new Set(catalog.map(countryFor).concat(items.map(countryFor)))).filter(function(c){return COUNTRY_NAMES[c]}).sort(function(a,b){return COUNTRY_NAMES[a].localeCompare(COUNTRY_NAMES[b],'en')}).forEach(function(c){
     var option=e('option','',flagFor({country:c})+' '+COUNTRY_NAMES[c]);option.value=c;$('country').append(option);
   });
-  Array.from(new Set(items.map(function(i){return i.category||'Other'}))).sort().forEach(function(t){var o=e('option','',categoryLabel(t));o.value=t;$('category').append(o)});
+  Array.from(new Set(['New stamps'].concat(items.map(function(i){return i.category||'Other'})))).sort(function(a,b){return categoryLabel(a).localeCompare(categoryLabel(b),'en')}).forEach(function(t){var o=e('option','',categoryLabel(t));o.value=t;$('category').append(o)});
   $('q').addEventListener('input',update);$('country').addEventListener('change',update);$('category').addEventListener('change',update);$('view').addEventListener('change',update);
   function updateArchiveDate(){
     if(items.length){$('dataDate').textContent='Latest archive update: '+date(items.map(function(x){return x.first_seen}).filter(Boolean).sort().reverse()[0])}
@@ -217,7 +218,7 @@
         countries.forEach(function(c){var opt=e('option','',flagFor({country:c})+' '+COUNTRY_NAMES[c]);opt.value=c;countrySelect.append(opt)});
         countrySelect.value=countries.indexOf(selectedCountry)>=0?selectedCountry:'';
         Array.prototype.slice.call(categorySelect.options,1).forEach(function(option){option.remove()});
-        var categories=Array.from(new Set(items.map(function(i){return i.category||'Other'}))).sort();
+        var categories=Array.from(new Set(['New stamps'].concat(items.map(function(i){return i.category||'Other'})))).sort(function(a,b){return categoryLabel(a).localeCompare(categoryLabel(b),'en')});
         categories.forEach(function(t){var opt=e('option','',categoryLabel(t));opt.value=t;categorySelect.append(opt)});
         categorySelect.value=categories.indexOf(selectedCategory)>=0?selectedCategory:'';
         updateArchiveDate();

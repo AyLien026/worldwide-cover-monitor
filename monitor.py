@@ -98,6 +98,21 @@ def parse_feed(xml_data, source):
     return [i for i in items if i]
 
 
+def classify_category(category, source_id, title, summary="", kind=""):
+    """Identify stamp release announcements without treating generic bulletins as issues."""
+    if category != "Philatelie":
+        return category
+    if source_id == "liechtenstein-philately-brochures":
+        return "New stamps"
+    if re.search(r"\b(?:auction|auctions|rarities|forgery|forgeries|counterfeit|historical stamps|stamp collecting tips)\b", title, re.I):
+        return category
+    # Official source descriptions are often generic; only use actual RSS article summaries.
+    text = title + (" " + summary if kind == "rss" else "")
+    if re.search(r"\b(?:new\s+(?:(?:postage|commemorative|definitive)\s+)?stamps?|stamps?\s+(?:issues?|releases?|launch(?:es|ed)?)|(?:issues?|releases?|launch(?:es|ed)?|unveils?|introduces?)\s+(?:(?:a|an|the|its|new|commemorative|definitive|postage|[0-9]+)\s+){0,4}stamps?|(?:christmas|holiday|festive)\s+stamps?|briefmarkenneuausgaben?|neue[nr]?\s+(?:briefmarken?|sondermarken?)|(?:timbres?\s+nouveaux|nouveaux\s+timbres?))\b", text, re.I):
+        return "New stamps"
+    return category
+
+
 def make_item(source, title, url, summary="", published=""):
     title = clean_html(title)
     url = normalize_url(url)
@@ -109,7 +124,7 @@ def make_item(source, title, url, summary="", published=""):
         "url": url,
         "source": source["name"],
         "source_id": source["id"],
-        "category": source.get("category", "Sonstiges"),
+        "category": classify_category(source.get("category", "Sonstiges"), source["id"], title, clean_html(summary), source.get("kind", "")),
         "summary": clean_html(summary)[:160],
         "published": published[:70],
         "first_seen": datetime.now(timezone.utc).isoformat(timespec="seconds"),

@@ -25,6 +25,16 @@ class MonitorTests(unittest.TestCase):
         self.assertNotEqual(one['id'],two['id'])
         self.assertEqual(one['url'],src['url'])
 
+    def test_new_stamps_category(self):
+        from monitor import make_item
+        self.assertEqual(make_item(SOURCE, "New stamp collection", "https://example.com/new")["category"], "New stamps")
+        self.assertEqual(make_item(SOURCE, "Postal news", "https://example.com/news", "Canada Post has released three new stamp issues.")["category"], "New stamps")
+        self.assertEqual(make_item(SOURCE, "Rare stamp auction", "https://example.com/auction")["category"], "Philatelie")
+        official = dict(SOURCE, kind="official_news_links")
+        self.assertEqual(make_item(official, "General bureau news", "https://example.com/general", "News about new stamp issues")["category"], "Philatelie")
+        self.assertEqual(make_item(dict(SOURCE, category="Sonderstempel"), "New stamp issue and special postmark", "https://example.com/postmark")["category"], "Sonderstempel")
+        self.assertEqual(make_item(dict(SOURCE, id="liechtenstein-philately-brochures"), "4th Stamp Issue of 2026", "https://example.com/issue")["category"], "New stamps")
+
     def test_tracking_removed(self):
         self.assertEqual(normalize_url('https://example.org/x/?utm_source=abc&abc=1#section'), 'https://example.org/x?abc=1')
 
