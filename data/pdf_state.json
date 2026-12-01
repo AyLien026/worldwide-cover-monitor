@@ -144,5 +144,23 @@
     "pages_read": 20,
     "total_pages": 20,
     "findings": 0
+  },
+  "https://www.postphilately.lu/getmedia/5d78d485-becb-4ad9-b8c5-ef277a58e3a6/Philatelux_2026_09_EN.pdf": {
+    "checked": "2026-12-01T21:43:37+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "f23faa75ba1f60398147670629223b74481cffd259945fca1cb18b3f497f044f",
+    "status": "ok",
+    "pages_read": 20,
+    "total_pages": 20,
+    "findings": 2
+  },
+  "https://www.postphilately.lu/getmedia/f06d1d22-7c0e-4fc7-9f8d-85f0332f182d/Philatelux_2025-03_EN.pdf": {
+    "checked": "2026-12-01T21:43:37+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "status": "error",
+    "error": "Reached maximum number of tokens per stream."
   }
 }
