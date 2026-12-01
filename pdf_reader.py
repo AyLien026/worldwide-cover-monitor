@@ -10,7 +10,7 @@ MAX_BYTES = 25_000_000
 MAX_PAGES = 80
 MAX_DOCUMENTS = 8
 MAX_FINDINGS = 12
-READER_VERSION = 1
+READER_VERSION = 2
 
 TOPICS = {
     "Sonderstempel": re.compile(r"\b(?:special\s+(?:postmarks?|handstamps?|cancellations?)|pictorial\s+postmarks?|first[- ]day\s+(?:postmarks?|cancellations?)|sonderstempel\w*|ersttagsstempel\w*|erstverwendungsstempel\w*|werbestempel\w*|cachets?\s+(?:spéciaux|spécial|premier\s+jour)|timbres?\s+à\s+date|oblitérations?\s+(?:spéciales?|temporaires?|premier\s+jour))\b", re.I),
@@ -99,6 +99,8 @@ def findings_from_pages(parent, pages, now=None):
 
 def scan_documents(parents, cache, user_agent):
     """Bound downloads per run; remember completed reads, retry failures later."""
+    from ai_reader import enabled, analyze, model_name
+    ai_mode = model_name() if enabled() else ''
     now = datetime.now(timezone.utc)
     unique = {}
     for parent in parents:
@@ -112,23 +114,34 @@ def scan_documents(parents, cache, user_agent):
             checked = datetime.fromisoformat(state.get("checked", ""))
         except (ValueError, TypeError):
             checked = datetime.min.replace(tzinfo=timezone.utc)
-        due = state.get("version") != READER_VERSION or now - checked >= timedelta(days=7 if state.get("status") == "error" else 30)
+        due = (state.get("version") != READER_VERSION or state.get("ai_model", "") != ai_mode
+               or now - checked >= timedelta(days=7 if state.get("status") == "error" or state.get("ai_status") == "error" else 30))
         if due:
             candidates.append((checked, url, parent))
     # Never-processed documents precede periodic rechecks.
     candidates.sort(key=lambda entry: entry[0])
     findings = []
-    for _, url, parent in candidates[:MAX_DOCUMENTS]:
+    for _, url, parent in candidates[:3 if ai_mode else MAX_DOCUMENTS]:
         previous = cache.get(url, {})
-        state = {"checked": now.isoformat(timespec="seconds"), "version": READER_VERSION}
+        state = {"checked": now.isoformat(timespec="seconds"), "version": READER_VERSION, "ai_model": ai_mode}
         try:
             data = download_pdf(url, user_agent)
             digest = hashlib.sha256(data).hexdigest()
-            if previous.get("digest") == digest and previous.get("version") == READER_VERSION and previous.get("status") in ("ok", "no_text"):
+            if (previous.get("digest") == digest and previous.get("version") == READER_VERSION
+                    and previous.get("ai_model", "") == ai_mode and previous.get("ai_status") != "error"
+                    and previous.get("status") in ("ok", "no_text")):
                 cache[url] = dict(previous, checked=state["checked"])
                 continue
             pages, total = extract_pages(data)
             hits = findings_from_pages(parent, pages)
+            if ai_mode and any(p.strip() for p in pages):
+                try:
+                    hits = analyze(parent, pages)
+                    state['ai_status'] = 'ok'
+                except Exception as exc:
+                    # No credentials or response payloads in the public cache or logs.
+                    state['ai_status'] = 'error'
+                    print('AI reader failed; using keyword findings:', type(exc).__name__)
             findings.extend(hits)
             state.update(digest=digest, status="ok" if any(p.strip() for p in pages) else "no_text", pages_read=len(pages), total_pages=total, findings=len(hits))
         except Exception as exc:

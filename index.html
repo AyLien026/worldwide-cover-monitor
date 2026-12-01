@@ -36,6 +36,17 @@
     @media(max-width:720px){.source-grid{grid-template-columns:1fr}}
     footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--soft);font-size:12px}
     @media(max-width:720px){.stats{grid-template-columns:repeat(3,1fr)}.stat{padding:11px}.stat strong{font-size:20px}.toolbar{grid-template-columns:1fr}.item{padding:14px}}
+    header{padding:22px 0 18px}.stats{margin:14px 0;gap:8px}.stat{padding:9px 13px}.stat strong{font-size:20px}
+    .toolbar{padding:11px;gap:8px}.toolbar input,.toolbar select{padding:8px 10px;font-size:13px}
+    .list{gap:7px;margin:12px 0 20px}.item{padding:12px 15px;border-left-width:3px}.item h2{font-size:18px;margin:0 0 5px}
+    .item p{margin:0 0 8px;font-size:13px}.meta{margin-bottom:5px;gap:6px}.item .controls{font-size:12px;justify-content:space-between}
+    .item .details{margin-top:8px;font-size:12px;color:var(--soft)}.details summary,.sources>summary,.pdf-group>summary{cursor:pointer}
+    .item .details p{margin:5px 0 0}.day-head{font-size:12px;font-weight:700;color:var(--soft);margin:12px 0 0;letter-spacing:.03em}
+    .pdf-group{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 13px}.pdf-group>summary{font-size:13px;color:var(--soft)}
+    .pdf-group .item{margin-top:8px;border-left-color:#d4d8cf}.pdf-group .item h2{font-size:16px}
+    .more{width:100%;margin:0 0 12px}.sources{margin:18px 0;padding:13px}.sources>summary{font-weight:600}
+    .facts{display:flex;gap:6px 12px;flex-wrap:wrap;font-size:12px;color:var(--olive-dark);margin:5px 0 8px}
+    @media(max-width:720px){.toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar input{grid-column:1/-1}.container{padding:0 12px}.item{padding:10px 12px}.stat{padding:8px}}
   </style>
 </head>
 <body>
@@ -55,12 +66,13 @@
     <input type="search" id="q" placeholder="Search postmarks, post offices, places, stations..." aria-label="Search updates">
     <select id="country" aria-label="Select country or postal territory"><option value="">All countries</option></select>
     <select id="category" aria-label="Select category"><option value="">All categories</option></select>
-    <select id="view" aria-label="Select view"><option value="all">All updates</option><option value="saved">Saved for later</option></select>
+    <select id="view" aria-label="Select view"><option value="all">All updates</option><option value="news">News &amp; AI findings</option><option value="pdf">PDF findings</option><option value="saved">Saved for later</option></select>
   </div>
   <p class="help" id="status">Updates are loaded from the monitor archive. Your saved items are private to this browser and are not synchronized across devices.</p>
   <section id="results" class="list" aria-live="polite"></section>
-  <section class="sources"><h2>Sources and bulletins</h2><p class="help">Official postal administrations, specialist news feeds and additional reference sources. Only sources with a configured parser are monitored automatically. “Reference” means no automated importer is available yet.</p><div class="source-grid" id="sourceList"></div></section>
-  <div class="info"><strong>Important:</strong> An automatically detected announcement does not confirm that a postmark or mail-in service is available. PDF findings are automatically extracted from text layers and may be incomplete or incorrectly associated with dates. Always check dates, addresses and submission deadlines with the original source. Do not publish personal addresses or access credentials in this public archive.</div>
+  <button id="more" class="more" type="button" hidden>Show more</button>
+  <details class="sources"><summary>Sources and bulletins</summary><p class="help">Official postal administrations, specialist news feeds and additional reference sources. Only sources with a configured parser are monitored automatically. “Reference” means no automated importer is available yet.</p><div class="source-grid" id="sourceList"></div></details>
+  <div class="info"><strong>Important:</strong> An automatically detected announcement does not confirm that a postmark or mail-in service is available. PDF text matches and AI summaries are unverified and can be incomplete or incorrect. Always check dates, addresses and submission deadlines with the original source. Do not publish personal addresses or access credentials in this public archive.</div>
 </main>
 <footer><div class="container">Worldwide Covers Monitor · Public source archive · Original content remains with its publishers · <span id="dataDate">No monitoring run yet</span></div></footer>
 <script src="data/items.js"></script>
@@ -149,17 +161,18 @@
     return summary;
   }
 
+  var shown=20;
   function update(){
     var val=$('q').value.toLocaleLowerCase('en').trim(),cat=$('category').value,mode=$('view').value,country=$('country').value;
-    var filtered=items.filter(function(i){var x=db[i.id]||{};return(!country||countryFor(i)===country)&&(!cat||i.category===cat)&&(!val||[i.title,titleLabel(i.title),i.summary,summaryLabel(i),i.source,sourceLabel(i),i.category,categoryLabel(i.category)].join(' ').toLocaleLowerCase('en').includes(val))&&(mode==='all'||mode==='saved'&&x.saved)});
+    var filtered=items.filter(function(i){var x=db[i.id]||{};return(!country||countryFor(i)===country)&&(!cat||i.category===cat)&&(!val||[i.title,titleLabel(i.title),i.summary,summaryLabel(i),i.source,sourceLabel(i),i.category,categoryLabel(i.category),i.pdf_bulletin,i.event_date,i.deadline,i.location,i.pdf_evidence].join(' ').toLocaleLowerCase('en').includes(val))&&(mode==='all'||mode==='saved'&&x.saved||mode==='pdf'&&i.pdf_page||mode==='news'&&(!i.pdf_page||i.pdf_method==='ai'))});
     $('countAll').textContent=items.length;$('countSources').textContent=new Set(items.map(function(i){return i.source_id||i.source})).size;
     $('countSaved').textContent=items.filter(function(i){return db[i.id]&&db[i.id].saved}).length;
     $('status').textContent=filtered.length+' results · Saved items remain in this browser only (not shared or synchronized).';
-    var out=$('results');out.replaceChildren();
+    var out=$('results');out.replaceChildren();$('more').hidden=true;
     Array.prototype.forEach.call($('sourceList').children,function(node){node.hidden=!!country&&node.getAttribute('data-country')!==country});
     if(!items.length){var msg=e('div','empty');msg.append(e('strong','', 'No monitored updates have been stored yet.'),e('p','', 'Updates will appear after the first successful monitoring run. Run monitor.py or start the GitHub Actions workflow.'));out.append(msg);return}
     if(!filtered.length){out.append(e('div','empty','No updates match your filters.'));return}
-    filtered.forEach(function(i){
+    function renderItem(i,target){
       var status=db[i.id]||{},card=e('article','item'),meta=e('div','meta'),tag=e('span','tag',categoryLabel(i.category||'Other'));
       meta.append(tag,e('span','',sourceLabel(i)));
       if(i.published)meta.append(e('span','', '· '+date(i.published)));
@@ -173,9 +186,23 @@
           meta.append(added);
         }
       }
-      if(i.pdf_page)meta.append(e('span','', '· PDF finding · Page '+i.pdf_page+' · Unverified'));
+      if(i.pdf_page)meta.append(e('span','',i.pdf_method==='ai'?'· AI summary · Unverified':'· PDF text match · Unverified'));
       card.append(meta,e('h2','',titleLabel(i.title)),e('p','',i.pdf_page?(i.summary||''):summaryLabel(i)));
-      if(i.pdf_page){card.append(e('p','help',(i.pdf_bulletin||'Original bulletin')+' · '+(i.pdf_date_label||'Date mentioned')+': '+(i.pdf_dates||[]).join(' / ')+' · Check the original PDF.'));}
+      if(i.pdf_method==='ai'){
+        var facts=e('div','facts');
+        if(i.event_date)facts.append(e('span','','Event: '+i.event_date));
+        if(i.deadline)facts.append(e('span','','Deadline: '+i.deadline));
+        if(i.location)facts.append(e('span','','Place: '+i.location));
+        if(facts.children.length)card.append(facts);
+      }
+      if(i.pdf_page){
+        var details=e('details','details');
+        details.append(e('summary','','Source details · page '+i.pdf_page));
+        details.append(e('p','',(i.pdf_bulletin||'Original bulletin')));
+        if(i.pdf_evidence)details.append(e('p','','Evidence: '+i.pdf_evidence));
+        if(i.pdf_dates&&i.pdf_dates.length)details.append(e('p','',(i.pdf_date_label||'Date mentioned')+': '+i.pdf_dates.join(' / ')));
+        card.append(details);
+      }
       var controls=e('div','controls'),link=e('a','', i.pdf_page?'Open original PDF · page '+i.pdf_page:'View original source');link.href=i.url;link.target='_blank';link.rel='noopener noreferrer';controls.append(link);
       var saveButton=e('button','',status.saved?'★ Saved · remove':'☆ Save for later');
       saveButton.type='button';
@@ -188,8 +215,29 @@
         update();
       });
       controls.append(saveButton);
-      card.append(controls);out.append(card)
-    })
+      card.append(controls);target.append(card)
+    }
+    var groups=[], grouped={};
+    filtered.forEach(function(i){
+      if(i.pdf_page&&i.pdf_method!=='ai'){
+        var key=i.url.split('#')[0];
+        if(!grouped[key]){grouped[key]={raw:true,items:[],first_seen:i.first_seen};groups.push(grouped[key]);}
+        grouped[key].items.push(i);
+      }else groups.push({items:[i],first_seen:i.first_seen});
+    });
+    groups.sort(function(a,b){return (b.first_seen||'').localeCompare(a.first_seen||'')});
+    var lastDay='';
+    groups.slice(0,shown).forEach(function(g){
+      var day=g.first_seen?g.first_seen.slice(0,10):'';
+      if(day!==lastDay){out.append(e('div','day-head',day?date(day+'T12:00:00Z'):'Undated'));lastDay=day;}
+      if(!g.raw){renderItem(g.items[0],out);return;}
+      var group=e('details','pdf-group'),first=g.items[0];
+      group.append(e('summary','',sourceLabel(first)+' · '+(first.pdf_bulletin||'PDF')+' · '+g.items.length+' text match'+(g.items.length===1?'':'es')+' (unverified)'));
+      if(mode==='pdf'||mode==='saved'||val)group.open=true;
+      g.items.forEach(function(i){renderItem(i,group)});out.append(group);
+    });
+    $('more').hidden=groups.length<=shown;
+    $('more').textContent='Show more ('+Math.max(0,groups.length-shown)+' remaining)';
   }
   var sc=$('sourceList');(Array.isArray(window.WCM_SOURCES)?window.WCM_SOURCES:[]).forEach(function(s){
     var item=e('div','source'),a=e('a','',sourceLabel(s));item.setAttribute('data-country',countryFor(s));a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';item.append(a,e('small','',(s.enabled?'Automatic monitoring configured':'Reference only · no importer yet')+' · '+categoryLabel(s.category||'Philately')));sc.append(item);
@@ -198,7 +246,9 @@
     var option=e('option','',flagFor({country:c})+' '+COUNTRY_NAMES[c]);option.value=c;$('country').append(option);
   });
   Array.from(new Set(['New stamps'].concat(items.map(function(i){return i.category||'Other'})))).sort(function(a,b){return categoryLabel(a).localeCompare(categoryLabel(b),'en')}).forEach(function(t){var o=e('option','',categoryLabel(t));o.value=t;$('category').append(o)});
-  $('q').addEventListener('input',update);$('country').addEventListener('change',update);$('category').addEventListener('change',update);$('view').addEventListener('change',update);
+  function resetView(){shown=20;update()}
+  $('q').addEventListener('input',resetView);$('country').addEventListener('change',resetView);$('category').addEventListener('change',resetView);$('view').addEventListener('change',resetView);
+  $('more').addEventListener('click',function(){shown+=20;update()});
   function updateArchiveDate(){
     if(items.length){$('dataDate').textContent='Latest archive update: '+date(items.map(function(x){return x.first_seen}).filter(Boolean).sort().reverse()[0])}
   }
