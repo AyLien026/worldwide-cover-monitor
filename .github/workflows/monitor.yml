@@ -8,6 +8,7 @@ on:
     paths:
       - 'postage/**'
       - 'countries/**'
+      - 'blog-preview/**'
       - 'polar/**'
       - 'arge/**'
       - 'sources.json'
@@ -72,6 +73,8 @@ jobs:
         run: |
           mkdir -p site/data
           cp index.html site/index.html
+          mkdir -p site/blog-preview
+          cp blog-preview/index.html site/blog-preview/index.html
           mkdir -p site/postage
           cp postage/index.html postage/rates.json site/postage/
           mkdir -p site/countries
