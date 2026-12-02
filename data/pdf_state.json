@@ -162,5 +162,27 @@
     "ai_model": "qwen2.5-1.5b-local-v1",
     "status": "error",
     "error": "Reached maximum number of tokens per stream."
+  },
+  "https://en.posta.si/PersonalSite/bulletins/Bulletin-162.pdf": {
+    "checked": "2026-12-02T10:05:38+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "4128caf03a069b9698b836558656eb61accd07ecf9d6a3372e7725ac9786166b",
+    "status": "ok",
+    "pages_read": 36,
+    "total_pages": 36,
+    "findings": 0
+  },
+  "https://en.posta.si/PersonalSite/bulletins/Bulletin-161.pdf": {
+    "checked": "2026-12-02T10:05:38+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "89954a75fb78d335456748ebadf330fbed3b1ebcf501207022770e2c25745998",
+    "status": "ok",
+    "pages_read": 32,
+    "total_pages": 32,
+    "findings": 0
   }
 }
