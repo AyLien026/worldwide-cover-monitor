@@ -184,5 +184,27 @@
     "pages_read": 32,
     "total_pages": 32,
     "findings": 0
+  },
+  "https://en.posta.si/PersonalSite/bulletins/Bulletin-160.pdf": {
+    "checked": "2026-12-03T10:17:04+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "3258b03bcee288b9cb019008fd747f1869a53aab4aed75d3fd76d3b620914f9f",
+    "status": "ok",
+    "pages_read": 28,
+    "total_pages": 28,
+    "findings": 2
+  },
+  "https://en.stamps.fo/media/3151/faldari-2026-02_eng.pdf": {
+    "checked": "2026-12-03T10:17:04+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "b2caf73fc8352b33697f60815aa507b80a9bf593f90d89c5d718c32ad9939630",
+    "status": "ok",
+    "pages_read": 6,
+    "total_pages": 6,
+    "findings": 0
   }
 }
