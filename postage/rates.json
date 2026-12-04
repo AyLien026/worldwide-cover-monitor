@@ -1,6 +1,6 @@
 {
   "title": "Worldwide Covers – International Postage Rates",
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-12-04",
   "purpose": "International standard letters from the listed origin to Germany, except entries explicitly labeled for Europe or the rest of the world. Germany's rate is worldwide.",
   "disclaimer": "Indicative information; do not frank without confirming the current official tariff. Source watcher checks price text, not tariff applicability.",
   "rates": [
@@ -1185,25 +1185,20 @@
       "country": "Curaçao",
       "flag": "🇨🇼",
       "region": "Americas",
-      "standard": null,
+      "standard": "5.64 XCG",
       "economy": null,
       "priority": null,
-      "weight_g": null,
-      "notes": "Cpost International provides an outgoing letter calculator. On 22 October 2026 local press reported approximately 5.6% increase in regulated postal tariffs effective 1 December 2026; exact letter rates to Germany and an official tariff announcement could not be independently confirmed. This reported rise is shown separately as provisional information.",
-      "status": "unverified",
-      "manual_verified_at": null,
-      "source_url": "https://www.cpostinternational.com/sending/letter-mail/",
+      "weight_g": 20,
+      "notes": "Cpost International lettermail to Germany (Europe, zone 3), effective 1 December 2026: 3.93 XCG up to 10 g; 5.64 XCG for 11–20 g. International postcards cost 2.29 XCG (page 5).",
+      "status": "verified",
+      "manual_verified_at": "2026-12-04",
+      "source_url": "https://www.cpostinternational.com/wp-content/uploads/2026/12/Cpost_Postal-Rates-2026-as-of-December-1-2026.pdf#page=1",
       "watch_token": null,
       "check": {
         "state": "not_configured",
         "checked_at": null,
-        "detail": "International letter rate to Germany not confirmed; source may contain historical figures or an interactive calculator."
-      },
-      "scheduled_from": "2026-12-01",
-      "scheduled_notice": "Reported increase of around 5.6% in regulated mail tariffs. Exact Germany letter rate unconfirmed.",
-      "scheduled_status": "reported",
-      "scheduled_source_url": "https://www.curacaochronicle.com/post/local/cpost-international-to-increase-postal-rates-by-nearly-6-percent-starting-december-1",
-      "scheduled_source_label": "Local media report (not official)"
+        "detail": "Official Cpost International tariff PDF, page 1, manually verified."
+      }
     },
     {
       "id": "cyprus",
@@ -1495,7 +1490,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "2026 International Letter, up to 20g.",
+      "notes": "Ordinary international letter from metropolitan France to Germany, up to 20 g, franked with stamps or at a machine or counter. Print-at-home postage is a separate tariff.",
       "status": "verified",
       "manual_verified_at": "2026-11-17",
       "source_url": "https://www.laposte.fr/tarifs-postaux-etranger",
@@ -1504,7 +1499,11 @@
         "state": "seen",
         "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.45 EUR",
+      "scheduled_source_url": "https://www.laposte.fr/tarifs-postaux-etranger",
+      "scheduled_status": "announced"
     },
     {
       "id": "french-polynesia",
@@ -3476,7 +3475,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Swiss Post official 'Dokumente International' PRIORITY standard letter (max 25 × 17.6 cm; thickness ≤5 mm) to Germany/Europe, 1–20 g: 1.90 CHF; 21–50 g: 3.10 CHF. Source's 2026 international documents schedule lists European zone; registered and PRIORITY Plus services cost extra.",
+      "notes": "Swiss Post international standard document letter to Germany (Europe), up to 20 g, max. B5 (250 × 176 mm) and 5 mm thick.",
       "status": "verified",
       "manual_verified_at": "2026-11-19",
       "source_url": "https://www.post.ch/de/briefe-versenden/dokumente-ausland/dokumente-international",
@@ -3485,7 +3484,11 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official current 2026 operator tariff manually reviewed; source is not automatically checked for price changes."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.00 CHF",
+      "scheduled_source_url": "https://media.post.ch/files/4vfch9m7/production-2026-10-29/981b56de2b4c81729dafd7b07446a5e970d01afe.pdf#page=5",
+      "scheduled_status": "announced"
     },
     {
       "id": "taiwan",
