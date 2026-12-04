@@ -1,5 +1,107 @@
 [
   {
+    "id": "pdf-8dbc3aa2638fd58f7135",
+    "title": "Special postmark — 24 October 2026",
+    "url": "https://www.philatelie.li/shop/resources/cms/Broschuere_November2026_EN_A5_ANSICHT.pdf#page=10",
+    "source": "Philatelie Liechtenstein – Official new-issue brochures",
+    "source_id": "liechtenstein-philately-brochures",
+    "category": "Sonderstempel",
+    "summary": "Special postmark 22 – 24 October 2026",
+    "published": "",
+    "first_seen": "2026-12-04T08:53:18+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 10,
+    "pdf_bulletin": "4th Stamp Issue of 2026",
+    "pdf_dates": [
+      "24 October 2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "pdf-5360ff9c1dff999e50d8",
+    "title": "Special postmark — 21. November 2026",
+    "url": "https://www.philatelie.li/shop/resources/cms/Broschuere_November2026_EN_A5_ANSICHT.pdf#page=10",
+    "source": "Philatelie Liechtenstein – Official new-issue brochures",
+    "source_id": "liechtenstein-philately-brochures",
+    "category": "Sonderstempel",
+    "summary": "Special postmark 19. – 21. November 2026",
+    "published": "",
+    "first_seen": "2026-12-04T08:53:18+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 10,
+    "pdf_bulletin": "4th Stamp Issue of 2026",
+    "pdf_dates": [
+      "21. November 2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "pdf-8db8800373611be4fd3f",
+    "title": "First-day postmark — 9 November 2026",
+    "url": "https://www.philatelie.li/shop/resources/cms/Broschuere_November2026_EN_A5_ANSICHT.pdf#page=10",
+    "source": "Philatelie Liechtenstein – Official new-issue brochures",
+    "source_id": "liechtenstein-philately-brochures",
+    "category": "Sonderstempel",
+    "summary": "First-day postmark 9 November 2026",
+    "published": "",
+    "first_seen": "2026-12-04T08:53:18+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 10,
+    "pdf_bulletin": "4th Stamp Issue of 2026",
+    "pdf_dates": [
+      "9 November 2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "pdf-4596ed062cf961e4ff91",
+    "title": "Special postmark — 31 December 2026",
+    "url": "https://www.philatelie.li/shop/resources/cms/Broschuere_November2026_EN_A5_ANSICHT.pdf#page=10",
+    "source": "Philatelie Liechtenstein – Official new-issue brochures",
+    "source_id": "liechtenstein-philately-brochures",
+    "category": "Sonderstempel",
+    "summary": "Special postmark 1 – 31 December 2026",
+    "published": "",
+    "first_seen": "2026-12-04T08:53:18+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 10,
+    "pdf_bulletin": "4th Stamp Issue of 2026",
+    "pdf_dates": [
+      "31 December 2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "c24b2aa85e395ce13cfb",
+    "title": "Annual stamp album celebrates Canada’s stories",
+    "url": "https://canadianstampnews.com/annual-stamp-album-celebrates-canadas-stories",
+    "source": "Canadian Stamp News",
+    "source_id": "canadian-stamp-news",
+    "category": "Philatelie",
+    "summary": "Canada Post has released its 2026 edition of Collection Canada, bringing together the year’s commemorative stamps in a hardcover album that explores the people,",
+    "published": "Thu, 03 Dec 2026 17:26:37 +0000",
+    "first_seen": "2026-12-04T08:51:16+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal"
+  },
+  {
+    "id": "d0d3e0444673231c6bb8",
+    "title": "Neue Ausgabe 'Stempel und Informationen': 26-2026",
+    "url": "https://shop.deutschepost.de/sammeln/philatelie/philatelie-service/stempel-und-informationen",
+    "source": "Deutsche Post – Stempel und Informationen",
+    "source_id": "deutsche-post-stempel",
+    "category": "Sonderstempel",
+    "summary": "Offizielle Deutsche-Post-Übersicht. Konkrete Stempeltermine bitte im verlinkten Heft prüfen.",
+    "published": "Ausgabe 26-2026",
+    "first_seen": "2026-12-04T08:51:07+00:00",
+    "review_status": "ungeprüft",
+    "priority": "hoch"
+  },
+  {
     "id": "pdf-57919b72036ca42ebefb",
     "title": "stamp issues — 8 May",
     "url": "https://en.posta.si/PersonalSite/bulletins/Bulletin-160.pdf#page=27",

@@ -206,5 +206,27 @@
     "pages_read": 6,
     "total_pages": 6,
     "findings": 0
+  },
+  "https://en.stamps.fo/media/3124/posta-stamp-01-2026_eng.pdf": {
+    "checked": "2026-12-04T08:51:32+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "6318aff3b69b30e2b0ef1a598490a8f72dbe37e38065ff4b53433218eb8791f2",
+    "status": "ok",
+    "pages_read": 6,
+    "total_pages": 6,
+    "findings": 0
+  },
+  "https://www.philatelie.li/shop/resources/cms/Broschuere_November2026_EN_A5_ANSICHT.pdf": {
+    "checked": "2026-12-04T08:51:32+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "f3feaef5b7ed7a85e7bdefddd11c756e650b7943ef0edea10ab673ea47dadc8a",
+    "status": "ok",
+    "pages_read": 11,
+    "total_pages": 11,
+    "findings": 4
   }
 }
