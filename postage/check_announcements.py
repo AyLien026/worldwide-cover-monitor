@@ -17,7 +17,7 @@ from pdf_reader import extract_pages, MAX_BYTES
 BASE = Path(__file__).parent
 AGENT = "WorldwideCoversPostageWatcher/2.0 (+https://www.worldwidecovers.com/)"
 PRICE = re.compile(r"preis|porto|tarif|entgelt|postage|prices?|rates?|timbre|affranchissement|franqueo|tarifa|pre[cç]o|tariff[ae]|francoboll|portotakst|postavgift|portoänder|verdskr[aá]|cenn[ií]k|cenik|邮资|郵便料金|우편요금", re.I)
-CHANGE = re.compile(r"anpass|änder|erhöh|neu[e nrs]*|gültig|ab\s+\d|effective|chang|increas|revis|new\b|from\s+\d|nouve|hausse|augmentation|modific|vig[eo]r|ajust|aument|actualiz|nuov|aggiorn|ændr|ändr|ny[a e]?\b|från|fra\s+\d|zmian|改定|変更|调整|변경", re.I)
+CHANGE = re.compile(r"anpass|änder|erhöh|neu[e nrs]*|gültig|ab\s+\d|effective|chang|increas|revis|new\b|from\s+\d|nouve|nuev|hausse|augmentation|modific|vig[eo]r|ajust|aument|actualiz|nuov|aggiorn|ændr|ändr|ny[a e]?\b|från|fra\s+\d|zmian|改定|変更|调整|변경", re.I)
 MAIL = re.compile(r"brief|post|letter|mail|courrier|lettre|timbre|carta|correspond|document|stamp|franqueo|francoboll|brev|listovn|邮|郵便|우편", re.I)
 
 class Page(HTMLParser):
