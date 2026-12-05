@@ -143,6 +143,7 @@ html.embedded .hero>.eyebrow,html.embedded .hero>h1,html.embedded .hero>p:not(#s
 <option value="">All polar &amp; remote</option>
 <option value="arctic">Arctic &amp; Arctic-linked</option>
 <option value="antarctic">Antarctic &amp; Subantarctic</option>
+<option value="polar-linked">Polar-linked countries (ARGE selection)</option>
 <option value="remote">Other remote territories</option>
 </select>
 <span class="mode-help" id="polar-help">Geographical and philatelic grouping, not a claim of distinct postage tariffs.</span>
@@ -171,9 +172,10 @@ function groupName(record){return String(record.country||'').split(' – ')[0]}
 function flag(record){return record.flag||'🌐'}
 // Curated philatelic geography: classification is not evidence of a special rate.
 var POLAR_CATEGORIES={
-'arctic':new Set(['Greenland','Faroe Islands','Iceland','Norway','Finland','Sweden','Canada','Russia','Svalbard (Spitsbergen)','Jan Mayen','Saint Pierre and Miquelon']),
+'arctic':new Set(['Greenland','Faroe Islands','Iceland','Norway','Finland','Sweden','Canada','Russia','Svalbard (Spitsbergen)','Jan Mayen','Saint Pierre and Miquelon','United States']),
 'antarctic':new Set(['Australian Antarctic Territory','British Antarctic Territory','French Southern and Antarctic Lands (TAAF)','Ross Dependency','Falkland Islands','South Georgia & South Sandwich Islands','Bouvet Island','Macquarie Island','Heard Island and McDonald Islands']),
-'remote':new Set(['Ascension Island','Tristan da Cunha','Saint Helena','Pitcairn Islands'])
+'remote':new Set(['Ascension Island','Tristan da Cunha','Saint Helena','Pitcairn Islands']),
+'polar-linked':new Set(['Argentina','Brazil','Bulgaria','Chile','China','Czechia','Ecuador','Italy','Japan','Poland','Portugal','Romania','South Africa','South Korea','Spain','Ukraine','Uruguay'])
 };
 function polarCategory(g){
 return Object.keys(POLAR_CATEGORIES).find(function(k){return POLAR_CATEGORIES[k].has(g.name)})||''
@@ -421,7 +423,7 @@ $('verified').textContent=published.filter(function(r){return r.status==='verifi
 $('alerts').textContent=published.filter(hasAlert).length;
 $('scan').textContent='Last edited: '+(data.updated_at||'unknown')+' · Last automated source scan: '+(data.last_scan_at||'not yet run');
 renderUpcoming();
-$('polar-help').textContent=groups.filter(isPolarRelated).length+' polar-linked and remote territories available (Arctic, Antarctic/Subantarctic, other remote) · Category assignments do not imply special postage rates.';
+$('polar-help').textContent=groups.filter(isPolarRelated).length+' polar-linked countries and remote territories available (Arctic, Antarctic/Subantarctic, ARGE-linked countries, other remote) · Category assignments do not imply special postage rates.';
 draw()
 }
 ['search','region','status','polar-category'].forEach(function(id){$(id).addEventListener(id==='search'?'input':'change',draw)});
