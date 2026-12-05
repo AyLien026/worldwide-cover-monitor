@@ -32,6 +32,7 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--olive)}
 .upcoming{border:1px solid var(--line);border-left:4px solid var(--olive);padding:12px 15px;margin:13px 0 14px;background:#fcfcf8}
 .upcoming[hidden]{display:none}
 .upcoming h2{font-size:16px;line-height:1.3;margin:0 0 3px}
+.upcoming-new{color:#b91c1c;font-size:0.68em;font-weight:700;vertical-align:super;line-height:0;margin-left:3px}
 .upcoming-intro{font-size:12px;color:var(--muted);margin:0}
 .upcoming details{margin-top:7px}
 .upcoming summary{font-size:13px;font-weight:700;color:#5a6b21;cursor:pointer;width:fit-content}
@@ -118,7 +119,7 @@ html.embedded .hero>.eyebrow,html.embedded .hero>h1,html.embedded .hero>p:not(#s
 <p class="small muted" id="scan">Loading database…</p>
 </header>
 <section class="upcoming" id="upcoming" aria-labelledby="upcoming-title" hidden>
-<h2 id="upcoming-title">Upcoming &amp; announced postage changes</h2>
+<h2 id="upcoming-title">Upcoming &amp; announced postage changes <sup class="upcoming-new">new</sup></h2>
 <p class="upcoming-intro" id="upcoming-intro"></p>
 <details><summary id="upcoming-summary">Show scheduled tariff changes</summary>
 <div id="upcoming-list"></div>
