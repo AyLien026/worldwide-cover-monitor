@@ -1,0 +1,41 @@
+name: Weekly Postage Announcement Watch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 6 * * 1'
+  push:
+    paths:
+      - 'postage/check_announcements.py'
+      - 'postage/announcement_sources.json'
+      - 'tests/test_postage_announcements.py'
+      - '.github/workflows/postage-announcements.yml'
+permissions:
+  contents: write
+concurrency:
+  group: postage-announcement-watch
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Test announcement detection
+        run: python -m unittest discover -s tests -p test_postage_announcements.py
+      - name: Scan official sources without changing prices
+        run: python postage/check_announcements.py
+      - name: Publish review report
+        run: |
+          git config user.name 'worldwide-covers-monitor[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add postage/announcement_report.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Weekly postage announcement review report'
+            git pull --rebase
+            git push
+          fi
