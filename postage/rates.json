@@ -1,6 +1,6 @@
 {
   "title": "Worldwide Covers – International Postage Rates",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "purpose": "International standard letters from the listed origin to Germany, except entries explicitly labeled for Europe or the rest of the world. Germany's rate is worldwide.",
   "disclaimer": "Indicative information; do not frank without confirming the current official tariff. Source watcher checks price text, not tariff applicability.",
   "rates": [
@@ -3468,16 +3468,16 @@
     },
     {
       "id": "switzerland",
-      "country": "Switzerland",
+      "country": "Switzerland – Europe",
       "flag": "🇨🇭",
       "region": "Europe",
       "standard": "1.90 CHF",
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Swiss Post international standard document letter to Germany (Europe), up to 20 g, max. B5 (250 × 176 mm) and 5 mm thick.",
+      "notes": "Swiss Post international standard document letter, Zone 1 (Europe, including Germany), up to 20 g, max. B5 (250 × 176 mm) and 5 mm thick. Official tariff notice, page 5: 1.90 CHF until 31 December 2026; 2.00 CHF from 1 January 2027.",
       "status": "verified",
-      "manual_verified_at": "2026-11-19",
+      "manual_verified_at": "2026-12-05",
       "source_url": "https://www.post.ch/de/briefe-versenden/dokumente-ausland/dokumente-international",
       "watch_token": null,
       "check": {
@@ -3487,7 +3487,31 @@
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.00 CHF",
-      "scheduled_source_url": "https://media.post.ch/files/4vfch9m7/production-2026-10-29/981b56de2b4c81729dafd7b07446a5e970d01afe.pdf#page=5",
+      "scheduled_source_url": "https://media.post.ch/files/4vfch9m7/production-2026-12-03/981b56de2b4c81729dafd7b07446a5e970d01afe.pdf#page=5",
+      "scheduled_status": "announced"
+    },
+    {
+      "id": "switzerland-world",
+      "country": "Switzerland – Rest of World",
+      "flag": "🇨🇭",
+      "region": "Europe",
+      "standard": "2.50 CHF",
+      "economy": null,
+      "priority": null,
+      "weight_g": 20,
+      "notes": "Swiss Post international standard document letter, Zone 2 (other countries outside Europe), up to 20 g, max. B5 (250 × 176 mm) and 5 mm thick. Official tariff notice, page 5: 2.50 CHF until 31 December 2026; 2.60 CHF from 1 January 2027.",
+      "status": "verified",
+      "manual_verified_at": "2026-12-05",
+      "source_url": "https://www.post.ch/de/briefe-versenden/dokumente-ausland/dokumente-international",
+      "watch_token": null,
+      "check": {
+        "state": "not_configured",
+        "checked_at": null,
+        "detail": "Official Swiss Post tariff notice, page 5, manually reviewed; automatic price scanning not configured."
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.60 CHF",
+      "scheduled_source_url": "https://media.post.ch/files/4vfch9m7/production-2026-12-03/981b56de2b4c81729dafd7b07446a5e970d01afe.pdf#page=5",
       "scheduled_status": "announced"
     },
     {
