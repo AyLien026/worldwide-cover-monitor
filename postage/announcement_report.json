@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-05T12:28:59+00:00",
-  "seed_sources": 159,
+  "checked_at": "2026-12-05T14:39:15+00:00",
+  "seed_sources": 163,
   "linked_sources_checked": 38,
   "linked_sources_deferred": 0,
   "findings": [
@@ -451,7 +451,7 @@
       ],
       "excerpt": "erker for følgende satser: Innenlands: «Lite», «stort» og «ekstra stort» Europa: «Lite» Resten av verden: «Lite» Du kan kombinere valørløse frimerker med andre frimerker for å dekke høyere portosatser, både innenlands og til utlandet. Frimerker utgitt etter tidligere vektsatser kan fortsatt benyttes. De tilsvarer følgende nye satser fra 1. februar 2026 . Hva er leveringstiden for brev og små pakker? Veiledende leveringstid for all post er to–tre virkedager i hele Norge. Til Europa og resten av v",
       "status": "needs_review",
-      "already_linked": false
+      "already_linked": true
     },
     {
       "url": "https://pakera.pk/pakistan-post-international-letter-rates-2026-zones-registered-rs-550/",
@@ -858,27 +858,7 @@
         "Andorra",
         "France"
       ],
-      "excerpt": "alogue de cotation Michel spécialisé timbres de Sarre 2026/2027. 73 ,00€ Prix 73,00€ Ajouter au panier Livraison offerte Michel Catalogue de cotation Michel timbres d'Australie - Océanie - Antarctiques 2026/2027 104 ,00€ Prix 104,00€ Ajouter au panier Safe ID Classeur Retro pour timbres avec 60 pages blanches. 47 ,95€ Prix 47,95€ Ajouter au panier Safe ID Classeur Retro pour timbres avec 60 pages blanches. 47 ,95€ Prix 47,95€ Ajouter au panier Nouveauté Yvert et Tellier Catalogue de cotation des",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
-      "url": "https://www.laposte.fr/boutique/c/accessoirescollectionneurs?q=%3Acategory%3Aalbumspourtimbre%3Acategory%3Alivresdecotation%3Acategory%3Aaccessoiresphilateliques%3Acategory%3Alivrespourtimbres",
-      "countries": [
-        "Andorra",
-        "France"
-      ],
-      "excerpt": "Safe ID Classeur Retro pour timbres avec 60 pages blanches. 47 ,95€ Prix 47,95€ Ajouter au panier Nouveauté Yvert et Tellier Catalogue de cotation des timbres T.A.A.F. 2023. 35 ,90€ Prix 35,90€ Ajouter au panier Livraison offerte Nouveauté Michel Catalogue de cotation Michel timbres de Benelux 2026-2027. 79 ,00€ Prix 79,00€ Ajouter au panier Livraison offerte Nouveauté Michel Catalogue de cotation Michel timbres des États baltes et Finlande 2026-2027. 79 ,00€ Prix 79,00€ Ajouter au panier Nouvea",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
-      "url": "https://www.laposte.fr/boutique/c/accessoirescollectionneurs?q=%3Acategory%3Aalbumspourtimbre%3Acategory%3Alivresdecotation%3Acategory%3Aaccessoiresphilateliques%3Acategory%3Alivrespourtimbres",
-      "countries": [
-        "Andorra",
-        "France"
-      ],
-      "excerpt": "son offerte Nouveauté Michel Catalogue de cotation Michel timbres des États baltes et Finlande 2026-2027. 79 ,00€ Prix 79,00€ Ajouter au panier Nouveauté Yvert et Tellier Pochettes double soudure 139 x 109 mm pour bloc Strasbourg. 9 ,90€ Prix 9,90€ Ajouter au panier Yvert et Tellier Catalogue des cartes maximum de France 1901-2025 - Édition 2026. 69 ,90€ Prix 69,90€ Ajouter au panier Nouveauté Yvert et Tellier Catalogue Yvert timbres d'Europe Vol. 3-2027 : Péninsule Ibérique (I) - Espagne Andorr",
+      "excerpt": " Déménagement, Absence Services Seniors Digiposte L'identité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral Grille de tarifs Courrier Grille de tarifs Colis Affiches tarifaires courrier colis Tarifs La Poste 2027 La Poste vous accompagne Aides et contact Les avantages de Mon Compte La Poste Es",
       "status": "needs_review",
       "already_linked": false
     },
@@ -1041,6 +1021,13 @@
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'tracking.cambodiapost.post"
     },
     {
+      "url": "https://dao.as/en/private-letters/",
+      "countries": [
+        "Denmark"
+      ],
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "url": "https://www.egyptpost.org/",
       "countries": [
         "Egypt"
@@ -1060,13 +1047,6 @@
         "French Southern and Antarctic Lands (TAAF)"
       ],
       "error": "ValueError: PDF without extractable text"
-    },
-    {
-      "url": "https://post.gi/product/air-mail-to-eu-70p-sheet-of-10-stamps/",
-      "countries": [
-        "Gibraltar"
-      ],
-      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "url": "https://www.laopost.com.la/",
@@ -1091,6 +1071,13 @@
     },
     {
       "url": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/blt5e65605bca8690e0/tarievenboekje-12-juli-2026.pdf",
+      "countries": [
+        "Netherlands"
+      ],
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "url": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/bltbbf1c4a1222d298d/tarievenboekje-januari-2027.pdf",
       "countries": [
         "Netherlands"
       ],
@@ -1158,6 +1145,13 @@
         "United Kingdom"
       ],
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.postnl.nl/tarieven/",
+      "countries": [
+        "Netherlands"
+      ],
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "url": "https://info.pochta.ru/assets/Tarify_vnutr_pismennaya_korrespondencziya_10_03_2026_d47ebe044b.pdf",
