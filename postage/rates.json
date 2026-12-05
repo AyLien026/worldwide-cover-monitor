@@ -2137,7 +2137,11 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official Latvijas Pasts 2026 international tariff PDF checked against Germany/Economy (Ordinary) 20g row; automatic PDF tariff scan not configured."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "3.20 EUR",
+      "scheduled_source_url": "https://www.vestnesis.lv/op/2026/230.22",
+      "scheduled_status": "announced"
     },
     {
       "flag": "🇱🇮",
@@ -2528,7 +2532,11 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official current 2026 operator tariff manually reviewed; source is not automatically checked for price changes."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.30 EUR",
+      "scheduled_source_url": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/bltbbf1c4a1222d298d/tarievenboekje-januari-2027.pdf#page=7",
+      "scheduled_status": "announced"
     },
     {
       "id": "new-zealand-pacific",
@@ -2619,7 +2627,7 @@
       "economy": null,
       "priority": null,
       "weight_g": null,
-      "notes": "Posten 'Lite' letter format (maximum 25 × 17.6 × 0.5 cm), to Europe including Germany, effective 1 February 2026. Price is size-based, not a 20g/50g weight bracket. Posten's separate 2027 price list is provisional until 1 December 2026: https://www.posten.no/en/price-list-2027",
+      "notes": "Posten “Lite” letter (Europe including Germany), maximum 25 × 17.6 × 0.5 cm. The tariff is based on format rather than the old weight brackets. Posten publishes separate tables for 2026 and 2027.",
       "status": "verified",
       "manual_verified_at": "2026-11-18",
       "source_url": "https://www.posten.no/sende/i-norge/brev",
@@ -2628,7 +2636,11 @@
         "state": "seen",
         "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "39 NOK",
+      "scheduled_source_url": "https://www.posten.no/sende/i-norge/brev",
+      "scheduled_status": "announced"
     },
     {
       "id": "norway-world",
@@ -2639,7 +2651,7 @@
       "economy": null,
       "priority": null,
       "weight_g": null,
-      "notes": "Posten 'Lite' letter format (maximum 25 × 17.6 × 0.5 cm), worldwide outside Europe, effective 1 February 2026. Price is size-based. 2027 prices are not yet valid and the 2027 list may still change: https://www.posten.no/en/price-list-2027",
+      "notes": "Posten “Lite” letter (rest of world, outside Europe), maximum 25 × 17.6 × 0.5 cm. The tariff is based on format rather than the old weight brackets. Posten publishes separate tables for 2026 and 2027.",
       "status": "verified",
       "manual_verified_at": "2026-11-18",
       "source_url": "https://www.posten.no/sende/i-norge/brev",
@@ -2648,7 +2660,11 @@
         "state": "seen",
         "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "47 NOK",
+      "scheduled_source_url": "https://www.posten.no/sende/i-norge/brev",
+      "scheduled_status": "announced"
     },
     {
       "id": "oman",
