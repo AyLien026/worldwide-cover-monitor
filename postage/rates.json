@@ -2146,7 +2146,7 @@
       "priority": null,
       "weight_g": 20,
       "status": "verified",
-      "manual_verified_at": "2026-11-18",
+      "manual_verified_at": "2026-12-05",
       "source_url": "https://post.li/versenden/dokumente-ausland/",
       "check": {
         "state": "seen",
@@ -2156,8 +2156,12 @@
       "id": "liechtenstein-europe",
       "country": "Liechtenstein – Europe",
       "standard": "1.90 CHF",
-      "notes": "Official Liechtensteinische Post 2026 Documents International, Zone 1 = Europe (including Germany), Standardbrief 1–20 g. Service comparable to international Priority, not Priority Plus; no extra service fee included.",
-      "watch_token": "1.90"
+      "notes": "Official Liechtensteinische Post Documents International single standard letter, Zone 1 (Europe, including Germany; Switzerland excluded), 1–20 g, max. B5 (250 × 176 mm) and 5 mm thick. Official 2027 tariff notice, page 5: 1.90 CHF until 31 December 2026; 2.00 CHF from 1 January 2027. No extra services included.",
+      "watch_token": "1.90",
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.00 CHF",
+      "scheduled_source_url": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=5",
+      "scheduled_status": "announced"
     },
     {
       "flag": "🇱🇮",
@@ -2166,7 +2170,7 @@
       "priority": null,
       "weight_g": 20,
       "status": "verified",
-      "manual_verified_at": "2026-11-18",
+      "manual_verified_at": "2026-12-05",
       "source_url": "https://post.li/versenden/dokumente-ausland/",
       "check": {
         "state": "seen",
@@ -2176,8 +2180,12 @@
       "id": "liechtenstein-world",
       "country": "Liechtenstein – Rest of World",
       "standard": "2.50 CHF",
-      "notes": "Official Liechtensteinische Post 2026 Documents International, Zone 2 = rest of world (outside Europe), Standardbrief 1–20 g. This entry is for non-European destinations, not Germany. No extra service fee included.",
-      "watch_token": "2.50"
+      "notes": "Official Liechtensteinische Post Documents International single standard letter, Zone 2 (rest of world), 1–20 g, max. B5 (250 × 176 mm) and 5 mm thick. Official 2027 tariff notice, page 5: 2.50 CHF until 31 December 2026; 2.60 CHF from 1 January 2027. No extra services included.",
+      "watch_token": "2.50",
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.60 CHF",
+      "scheduled_source_url": "https://www.philatelie.li/shop/resources/cms/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf#page=5",
+      "scheduled_status": "announced"
     },
     {
       "id": "lithuania",
