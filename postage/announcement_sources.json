@@ -50,5 +50,13 @@
   {
     "country": "United Kingdom",
     "url": "https://www.royalmail.com/prices2026"
+  },
+  {
+    "country": "Netherlands",
+    "url": "https://www.postnl.nl/tarieven/"
+  },
+  {
+    "country": "Latvia",
+    "url": "https://www.sprk.gov.lv/lv/jaunumi?category%5B195%5D=195"
   }
 ]
