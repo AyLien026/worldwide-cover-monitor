@@ -228,5 +228,27 @@
     "pages_read": 11,
     "total_pages": 11,
     "findings": 4
+  },
+  "https://www.philatelie.li/shop/resources/cms/Broschuere_September2026_EN_A5_ANSICHT.pdf": {
+    "checked": "2026-12-05T08:33:23+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "cbb4057a2f1d21f05847d044844da3039aa2b5471482908cc019713ad30b168d",
+    "status": "ok",
+    "pages_read": 11,
+    "total_pages": 11,
+    "findings": 4
+  },
+  "https://www.lecarredencre.fr/wp-content/uploads/2026/08/07-26-Philinfo-Recup-BD-HD-V2.pdf": {
+    "checked": "2026-12-05T08:33:23+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "c7b400b959f5967f74ef068e0531e143d46db418f3024af181c31bc2a74560db",
+    "status": "ok",
+    "pages_read": 46,
+    "total_pages": 46,
+    "findings": 0
   }
 }
