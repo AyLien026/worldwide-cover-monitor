@@ -250,5 +250,27 @@
     "pages_read": 46,
     "total_pages": 46,
     "findings": 0
+  },
+  "https://www.post.lt/sites/default/files/Ekspresinformacija-rugsejis-139.pdf": {
+    "checked": "2026-12-06T08:30:48+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "6ad744d9847075c51ba89857b76771cb0cf3f2c824f0a4dc88706eed811b8628",
+    "status": "ok",
+    "pages_read": 13,
+    "total_pages": 13,
+    "findings": 0
+  },
+  "https://www.lecarredencre.fr/wp-content/uploads/2026/09/10-26-Philinfo-BD_.pdf": {
+    "checked": "2026-12-06T08:30:48+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "5fb6b7bf5d2695e1f62b571b365b062efee31164137b2aff2319a71b42a7a791",
+    "status": "ok",
+    "pages_read": 34,
+    "total_pages": 34,
+    "findings": 0
   }
 }
