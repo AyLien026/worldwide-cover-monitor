@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T14:39:15+00:00",
+  "checked_at": "2026-12-07T08:16:39+00:00",
   "seed_sources": 163,
   "linked_sources_checked": 38,
   "linked_sources_deferred": 0,
@@ -159,7 +159,7 @@
       "countries": [
         "Barbados"
       ],
-      "excerpt": "stem Copyright Change Of Address Advice Of Delivery Post Shop Financial Money Orders Cashing Government Cheques About Us Contact Us place Find Postal Code mail Find Posting Box calculate Local Postage calculate Int'l Postage Home / Calculate International Postage calculate Calculate International Postage Step 1 of 4 Rates valid as of December 5, 2026. Contact us for full rate tables. Step 1: Select Category Please select the category of shipment. Select One Letters & Documents (Air) Letters & Do",
+      "excerpt": "stem Copyright Change Of Address Advice Of Delivery Post Shop Financial Money Orders Cashing Government Cheques About Us Contact Us place Find Postal Code mail Find Posting Box calculate Local Postage calculate Int'l Postage Home / Calculate International Postage calculate Calculate International Postage Step 1 of 4 Rates valid as of December 7, 2026. Contact us for full rate tables. Step 1: Select Category Please select the category of shipment. Select One Letters & Documents (Air) Letters & Do",
       "status": "needs_review",
       "already_linked": false
     },
@@ -838,7 +838,7 @@
         "Andorra",
         "France"
       ],
-      "excerpt": "e - Taumi - Objet ambassadeur de Polynésie française Outre-Mer Bientôt disponible Voir le produit Nouveauté La Poste Livre des timbres de l'année 2026 185 ,18€ Prix 185,18€ Ajouter au panier Nouveauté La Poste Livre des timbres de l'année 2026 - sans bloc inclus 106 ,78€ Prix 106,78€ Ajouter au panier Nouveauté La Poste Document philatélique - Maison des gouverneurs de Mayotte Non applicable 6 ,50€ Prix 6,50€ Ajouter au panier Livraison offerte Nouveauté La Poste Feuille de 15 timbres - Maison d",
+      "excerpt": "e - Taumi - Objet ambassadeur de Polynésie française Outre-Mer Bientôt disponible Voir le produit Nouveauté La Poste Livre des timbres de l'année 2026 - sans bloc inclus 106 ,78€ Prix 106,78€ Ajouter au panier Nouveauté La Poste Livre des timbres de l'année 2026 185 ,18€ Prix 185,18€ Ajouter au panier Livraison offerte Nouveauté La Poste Feuille de 15 timbres - Maison des gouverneurs de Mayotte - Lettre internationale 20g / International 33 ,75€ Prix 33,75€ Ajouter au panier Livraison offerte No",
       "status": "needs_review",
       "already_linked": false
     },
@@ -848,7 +848,7 @@
         "Andorra",
         "France"
       ],
-      "excerpt": "on des gouverneurs de Mayotte Non applicable 6 ,50€ Prix 6,50€ Ajouter au panier Livraison offerte Nouveauté La Poste Feuille de 15 timbres - Maison des gouverneurs de Mayotte - Lettre internationale 20g / International 33 ,75€ Prix 33,75€ Ajouter au panier Livraison offerte Nouveauté La Poste Timbre - Maison des gouverneurs de Mayotte - Lettre internationale 20g / International 2 ,25€ Prix 2,25€ Ajouter au panier La Poste Collection annuelle du timbre français 2026 Non applicable En rupture de ",
+      "excerpt": " 15 timbres - Maison des gouverneurs de Mayotte - Lettre internationale 20g / International 33 ,75€ Prix 33,75€ Ajouter au panier Livraison offerte Nouveauté La Poste Timbre - Maison des gouverneurs de Mayotte - Lettre internationale 20g / International 2 ,25€ Prix 2,25€ Ajouter au panier Nouveauté La Poste Document philatélique - Maison des gouverneurs de Mayotte Non applicable 6 ,50€ Prix 6,50€ Ajouter au panier La Poste Collection annuelle du timbre français 2026 Non applicable En rupture de ",
       "status": "needs_review",
       "already_linked": false
     },
@@ -858,7 +858,17 @@
         "Andorra",
         "France"
       ],
-      "excerpt": " Déménagement, Absence Services Seniors Digiposte L'identité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral Grille de tarifs Courrier Grille de tarifs Colis Affiches tarifaires courrier colis Tarifs La Poste 2027 La Poste vous accompagne Aides et contact Les avantages de Mon Compte La Poste Es",
+      "excerpt": "d'achat Hors livres et hors produits marketplace Nos engagements sociétaux et environnementaux Applications La Poste Toutes nos applications Restons connectés Linkedin Instagram X Tiktok Facebook Youtube Threads Nos Services Envoyer sans vous déplacer Envois urgents Déménagement, Absence Services Seniors Digiposte L'identité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/boutique/c/accessoirescollectionneurs?q=%3Acategory%3Aalbumspourtimbre%3Acategory%3Alivresdecotation%3Acategory%3Aaccessoiresphilateliques%3Acategory%3Alivrespourtimbres",
+      "countries": [
+        "Andorra",
+        "France"
+      ],
+      "excerpt": " Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral Grille de tarifs Courrier Grille de tarifs Colis Affiches tarifaires courrier colis Tarifs La Poste 2027 La Poste vous accompagne Aides et contact Les avantages de Mon Compte La Poste Espace sourds et malentendants Emplois et carrières des métiers bancaires Emplois et c",
       "status": "needs_review",
       "already_linked": false
     },
@@ -1061,13 +1071,6 @@
         "Malta"
       ],
       "error": "ValueError: unsupported content"
-    },
-    {
-      "url": "https://giwmscdntwo.gov.np/media/pdf_upload/%E0%A4%B9%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%95%20%E0%A4%AE%E0%A4%B9%E0%A4%B8%E0%A5%81%E0%A4%B2%20english_6l4visf.pdf",
-      "countries": [
-        "Nepal"
-      ],
-      "error": "RemoteDisconnected: Remote end closed connection without response"
     },
     {
       "url": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/blt5e65605bca8690e0/tarievenboekje-12-juli-2026.pdf",
