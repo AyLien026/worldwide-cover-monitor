@@ -1,5 +1,56 @@
 [
   {
+    "id": "pdf-185d2090987c3e501e43",
+    "title": "stamp issue — 29 January",
+    "url": "https://en.posta.si/PersonalSite/bulletins/Bulletin-163.pdf#page=31",
+    "source": "Slovenia · Pošta Slovenije · Philatelic Bulletin",
+    "source_id": "slovenia-bulletins",
+    "category": "New stamps",
+    "summary": "January’s stamp issue, due on 29 January, begins with",
+    "published": "",
+    "first_seen": "2026-12-07T09:09:26+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 31,
+    "pdf_bulletin": "Slovenia: Philatelic Bulletin 163 (November 2026)",
+    "pdf_dates": [
+      "29 January"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "pdf-bf05bbd72d119462a109",
+    "title": "ISSUE DATE — 19 January 2027",
+    "url": "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-405/stamp-bulletin-405.pdf#page=10",
+    "source": "Australia Post – Stamp Bulletin",
+    "source_id": "auspost-stamp-bulletin",
+    "category": "New stamps",
+    "summary": "ISSUE DATE 19 January 2027 • POSTMARK",
+    "published": "",
+    "first_seen": "2026-12-07T09:07:34+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 10,
+    "pdf_bulletin": "Stamp Bulletin 405",
+    "pdf_dates": [
+      "19 January 2027"
+    ],
+    "pdf_date_label": "Possible issue date"
+  },
+  {
+    "id": "416597367204abe75a50",
+    "title": "Stamp Bulletin 405",
+    "url": "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-405/stamp-bulletin-405.pdf",
+    "source": "Australia Post – Stamp Bulletin",
+    "source_id": "auspost-stamp-bulletin",
+    "category": "Philatelie",
+    "summary": "Offizielles Stamp Bulletin als PDF; Angaben zu Ersttagsbelegen und Stempeln im Heft prüfen.",
+    "published": "",
+    "first_seen": "2026-12-07T09:07:10+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal"
+  },
+  {
     "id": "pdf-0e56355750a406b925ac",
     "title": "Issue date — 7 September",
     "url": "https://www.philatelie.li/shop/resources/cms/Broschuere_September2026_EN_A5_ANSICHT.pdf#page=6",

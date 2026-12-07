@@ -272,5 +272,27 @@
     "pages_read": 34,
     "total_pages": 34,
     "findings": 0
+  },
+  "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-405/stamp-bulletin-405.pdf": {
+    "checked": "2026-12-07T09:07:32+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "1c7eaf957cbbd5ece0d8e13247b879a2e01738129383cb8dfb55a907dd781af3",
+    "status": "ok",
+    "pages_read": 32,
+    "total_pages": 32,
+    "findings": 1
+  },
+  "https://en.posta.si/PersonalSite/bulletins/Bulletin-163.pdf": {
+    "checked": "2026-12-07T09:07:32+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "34e9cdfe56fb524ee21feea1cb91aad00463d529c5f1ef4f0a18e9bcb6bf41f7",
+    "status": "ok",
+    "pages_read": 32,
+    "total_pages": 32,
+    "findings": 1
   }
 }
