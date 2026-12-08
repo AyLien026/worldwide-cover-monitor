@@ -1,5 +1,62 @@
 [
   {
+    "id": "pdf-b2c46c3b841a10281040",
+    "title": "Ersttagsstempel — 03.12.2026",
+    "url": "https://shop.deutschepost.de/MEDIA/PROD_ProductCatalog/Stempel_und_Info_Nr._24_2026_Stempel_und_Informationen_24_2026_Online.pdf?_requestid=1976010&profile=original#page=1",
+    "source": "Deutsche Post – Stempel und Informationen",
+    "source_id": "deutsche-post-stempel",
+    "category": "Sonderstempel",
+    "summary": "Ersttagsstempel mit Neuausgaben Postwertzeichen (03.12.2026)",
+    "published": "",
+    "first_seen": "2026-12-08T08:49:01+00:00",
+    "review_status": "ungeprüft",
+    "priority": "hoch",
+    "pdf_page": 1,
+    "pdf_bulletin": "Germany: Frankfurt 'Familienbande' postmark (3 Dec, 24/176)",
+    "pdf_dates": [
+      "03.12.2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "pdf-b6b0aeafd54595e13634",
+    "title": "Ausgabetag — 03.12.2026",
+    "url": "https://shop.deutschepost.de/MEDIA/PROD_ProductCatalog/Stempel_und_Info_Nr._24_2026_Stempel_und_Informationen_24_2026_Online.pdf?_requestid=1976010&profile=original#page=3",
+    "source": "Deutsche Post – Stempel und Informationen",
+    "source_id": "deutsche-post-stempel",
+    "category": "New stamps",
+    "summary": "Ausgabetag 03.12.2026",
+    "published": "",
+    "first_seen": "2026-12-08T08:49:01+00:00",
+    "review_status": "ungeprüft",
+    "priority": "hoch",
+    "pdf_page": 3,
+    "pdf_bulletin": "Germany: Frankfurt 'Familienbande' postmark (3 Dec, 24/176)",
+    "pdf_dates": [
+      "03.12.2026"
+    ],
+    "pdf_date_label": "Possible issue date"
+  },
+  {
+    "id": "pdf-4956afc8a5b55bf3631f",
+    "title": "Sonderpostwertzeichen — 02.11.2026",
+    "url": "https://shop.deutschepost.de/MEDIA/PROD_ProductCatalog/Stempel_und_Info_Nr._24_2026_Stempel_und_Informationen_24_2026_Online.pdf?_requestid=1976010&profile=original#page=4",
+    "source": "Deutsche Post – Stempel und Informationen",
+    "source_id": "deutsche-post-stempel",
+    "category": "New stamps",
+    "summary": "Werteindruck Sonderpostwertzeichen „100 Jahre Friedensnobelpreis für Gustav Stresemann und Aristide Briand“(02.11.2026, 95 Cent)",
+    "published": "",
+    "first_seen": "2026-12-08T08:49:01+00:00",
+    "review_status": "ungeprüft",
+    "priority": "hoch",
+    "pdf_page": 4,
+    "pdf_bulletin": "Germany: Frankfurt 'Familienbande' postmark (3 Dec, 24/176)",
+    "pdf_dates": [
+      "02.11.2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
     "id": "pdf-185d2090987c3e501e43",
     "title": "stamp issue — 29 January",
     "url": "https://en.posta.si/PersonalSite/bulletins/Bulletin-163.pdf#page=31",

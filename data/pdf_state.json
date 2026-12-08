@@ -294,5 +294,27 @@
     "pages_read": 32,
     "total_pages": 32,
     "findings": 1
+  },
+  "https://shop.deutschepost.de/MEDIA/PROD_ProductCatalog/Stempel_und_Info_Nr._24_2026_Stempel_und_Informationen_24_2026_Online.pdf?_requestid=1976010&profile=original#page=5": {
+    "checked": "2026-12-08T08:48:59+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "7737a774bd63fa0f3b2cf3eccfa0302c878586c6591fe501b4017be18ae56685",
+    "status": "ok",
+    "pages_read": 11,
+    "total_pages": 11,
+    "findings": 3
+  },
+  "https://shop.deutschepost.de/MEDIA/PROD_ProductCatalog/Stempel_und_Info_Nr._24_2026_Stempel_und_Informationen_24_2026_Online.pdf?_requestid=1976010&profile=original#page=6": {
+    "checked": "2026-12-08T08:48:59+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "7737a774bd63fa0f3b2cf3eccfa0302c878586c6591fe501b4017be18ae56685",
+    "status": "ok",
+    "pages_read": 11,
+    "total_pages": 11,
+    "findings": 3
   }
 }
