@@ -58,5 +58,13 @@
   {
     "country": "Latvia",
     "url": "https://www.sprk.gov.lv/lv/jaunumi?category%5B195%5D=195"
+  },
+  {
+    "country": "Sweden",
+    "url": "https://www.postnord.se/foretag/priser-och-villkor/prislistor-direktbetalande"
+  },
+  {
+    "country": "Greenland",
+    "url": "https://www.tusass.gl/en/letters-stamps/"
   }
 ]
