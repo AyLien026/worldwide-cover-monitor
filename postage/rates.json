@@ -1,6 +1,6 @@
 {
   "title": "Worldwide Covers – International Postage Rates",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-08",
   "purpose": "International standard letters from the listed origin to Germany, except entries explicitly labeled for Europe or the rest of the world. Germany's rate is worldwide.",
   "disclaimer": "Indicative information; do not frank without confirming the current official tariff. Source watcher checks price text, not tariff applicability.",
   "rates": [
@@ -1647,7 +1647,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "2026 Tusass official airmail tariff: Europe (including Germany) 28.00 DKK up to 20 g; rest of world 37.00 DKK; domestic 25.00 DKK. Source is a PDF manually checked; automatic PDF source monitoring is not configured.",
+      "notes": "Tusass Prioritaire A letter up to 20 g. Europe including Germany: 28.00 DKK through 31 December 2026; 31.00 DKK from 1 January 2027. Rest of world: 37.00 DKK through 31 December 2026; 41.00 DKK from 1 January 2027. The 2026 domestic rate is 25.00 DKK.",
       "status": "verified",
       "manual_verified_at": "2026-11-17",
       "source_url": "https://www.stamps.gl/Fil?fileId=190605",
@@ -1656,7 +1656,11 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "PDF source reviewed manually; automated source checking is not configured for PDF files."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "31.00 DKK",
+      "scheduled_source_url": "https://www.tusass.gl/assets/logistics/prices/poortukkanut_akigititat-2027.pdf#page=2",
+      "scheduled_status": "announced"
     },
     {
       "id": "grenada",
@@ -3488,7 +3492,11 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official current 2026 operator tariff manually reviewed; source is not automatically checked for price changes."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "48 SEK",
+      "scheduled_source_url": "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.30312?disposition=inline#page=1",
+      "scheduled_status": "announced"
     },
     {
       "id": "switzerland",
