@@ -316,5 +316,27 @@
     "pages_read": 11,
     "total_pages": 11,
     "findings": 3
+  },
+  "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-12-2026.pdf?vs=2&sc_lang=de&hash=7419796FDC98947CE66FCF5AA09B3D4D": {
+    "checked": "2026-12-09T09:37:28+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "088e327b2872f36f80edb8805681998f6376f53f182c69bd670dda1f2c251dec",
+    "status": "ok",
+    "pages_read": 2,
+    "total_pages": 2,
+    "findings": 0
+  },
+  "https://shop.deutschepost.de/MEDIA/PROD_ProductCatalog/Stempel_und_Info_Nr._24_2026_Stempel_und_Informationen_24_2026_Online.pdf?_requestid=1976010&profile=original#page=3": {
+    "checked": "2026-12-09T09:37:28+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "7737a774bd63fa0f3b2cf3eccfa0302c878586c6591fe501b4017be18ae56685",
+    "status": "ok",
+    "pages_read": 11,
+    "total_pages": 11,
+    "findings": 3
   }
 }
