@@ -338,5 +338,23 @@
     "pages_read": 11,
     "total_pages": 11,
     "findings": 3
+  },
+  "https://shop.deutschepost.de/MEDIA/PROD_ProductCatalog/Stempel_und_Info_Nr._24_2026_Stempel_und_Informationen_24_2026_Online.pdf?_requestid=1976010&profile=original#page=4": {
+    "checked": "2026-12-10T09:42:03+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "7737a774bd63fa0f3b2cf3eccfa0302c878586c6591fe501b4017be18ae56685",
+    "status": "ok",
+    "pages_read": 11,
+    "total_pages": 11,
+    "findings": 3
+  },
+  "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Philatelietage/Philatelietage-2026.pdf?rev=1b8cd485-68bd-48a6-9ab9-0b1b97cf6712": {
+    "checked": "2026-12-10T09:42:03+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "status": "error",
+    "error": "HTTP Error 404: Page not found"
   }
 }
