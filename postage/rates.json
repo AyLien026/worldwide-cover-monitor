@@ -1,6 +1,6 @@
 {
   "title": "Worldwide Covers – International Postage Rates",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "purpose": "International standard letters from the listed origin to Germany, except entries explicitly labeled for Europe or the rest of the world. Germany's rate is worldwide.",
   "disclaimer": "Indicative information; do not frank without confirming the current official tariff. Source watcher checks price text, not tariff applicability.",
   "rates": [
@@ -1045,19 +1045,19 @@
       "country": "Cayman Islands",
       "flag": "🇰🇾",
       "region": "Americas",
-      "standard": null,
+      "standard": "0.80 KYD",
       "economy": null,
       "priority": null,
-      "weight_g": null,
-      "notes": "Cayman Islands Postal (Amendment) Regulations 2026 (effective 2 February 2026) publicly confirm a worldwide airmail POSTCARD rate of 0.82 KYD; they do not establish a normal outbound 20 g Germany LETTER rate. Separate official advisory states CIPS suspended acceptance of postal items CONTAINING GOODS destined for European Union countries from 1 July 2026; this does not establish a blanket suspension of ordinary document letters. Source: https://gov.ky/w/cips-to-temporarily-suspend-acceptance-of-postal-items-containing-goods-to-the-eu . The international letter price remains unpublished in this research, therefore no rate is displayed.",
-      "status": "unverified",
-      "manual_verified_at": null,
-      "source_url": "https://gov.ky/w/government-advances-postal-regulations",
+      "weight_g": 20,
+      "notes": "Ordinary unregistered airmail document letter from the Cayman Islands to Germany, up to 20 g. Fourth Schedule (pp. 36–37): Germany is Group B (KYD 0.80). Postal (Amendment) Regulations, 2025 (SL 75/2025, regulation 11(a)), changed the letter weight step to 20 g effective 2 February 2026: https://gov.ky/documents/35692/0/Postal%28Amendment%29Regulations2025_MADE.pdf/995a0241-9552-5741-ffad-792c5d2e8d1a?t=1766524023288#page=11 . Worldwide airmail postcards are KYD 0.82 under regulation 11(c). The EU goods suspension does not apply to documents.",
+      "status": "verified",
+      "manual_verified_at": "2026-12-10",
+      "source_url": "https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/1977/1977-0040/1977-0040_2021%20Revision.pdf#page=36",
       "watch_token": null,
       "check": {
         "state": "not_configured",
         "checked_at": null,
-        "detail": "International letter rate to Germany not confirmed; source may contain historical figures or an interactive calculator."
+        "detail": "Manually verified against the Fourth Schedule for the Group B amount and country list, and SL 75/2025 for the revised weight step and effective date."
       }
     },
     {
