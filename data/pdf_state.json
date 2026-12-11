@@ -356,5 +356,23 @@
     "ai_model": "qwen2.5-1.5b-local-v1",
     "status": "error",
     "error": "HTTP Error 404: Page not found"
+  },
+  "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Sonderpostaemter/Sonderpostaemter-2026.pdf?rev=009c9c6c-f30d-4fa1-a0f4-ce778076329b": {
+    "checked": "2026-12-11T09:27:16+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "status": "error",
+    "error": "HTTP Error 404: Page not found"
+  },
+  "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-08-2026.pdf?vs=2&sc_lang=de&hash=B0EF56BA6493E379E75F3474B8825206": {
+    "checked": "2026-12-11T09:27:16+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "ok",
+    "digest": "6b3381e54a75e400f9ae3dc726dd0dc99ed16b3c6d1ede6811b7f0700231ae2f",
+    "status": "ok",
+    "pages_read": 5,
+    "total_pages": 5,
+    "findings": 1
   }
 }
