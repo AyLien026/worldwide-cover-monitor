@@ -374,5 +374,27 @@
     "pages_read": 5,
     "total_pages": 5,
     "findings": 1
+  },
+  "https://www.royalmail.com/sites/royalmail.com/files/2026-11/2026-12-01-postmarks.pdf": {
+    "checked": "2026-12-12T09:02:30+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "0cebfe496f4845c80661c532e8726a32999b1a3ebf298166b664105437b882b8",
+    "status": "ok",
+    "pages_read": 15,
+    "total_pages": 15,
+    "findings": 0
+  },
+  "https://www.royalmail.com/sites/royalmail.com/files/2026-10/2026-10-30-postmarks.pdf": {
+    "checked": "2026-12-12T09:02:30+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "dd91747706c84997b0c4e13ab2b4dafd266d48826a4241d62e58cd6b20b57f00",
+    "status": "ok",
+    "pages_read": 16,
+    "total_pages": 16,
+    "findings": 1
   }
 }

@@ -1,5 +1,37 @@
 [
   {
+    "id": "pdf-b32f84f609b3e179221c",
+    "title": "Special Handstamp — 3 November 2026",
+    "url": "https://www.royalmail.com/sites/royalmail.com/files/2026-10/2026-10-30-postmarks.pdf#page=9",
+    "source": "Royal Mail – Postmark Bulletin",
+    "source_id": "royal-mail-postmarks",
+    "category": "Sonderstempel",
+    "summary": "All Bethlehem, Llandeilo cancellations are available from both Special Handstamp Centres. Please send",
+    "published": "",
+    "first_seen": "2026-12-12T09:04:11+00:00",
+    "review_status": "ungeprüft",
+    "priority": "hoch",
+    "pdf_page": 9,
+    "pdf_bulletin": "Download the latest Postmark Bulletin",
+    "pdf_dates": [
+      "3 November 2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "fbf19d71e3e2c4dabf02",
+    "title": "Download the latest Postmark Bulletin",
+    "url": "https://www.royalmail.com/sites/royalmail.com/files/2026-11/2026-12-01-postmarks.pdf",
+    "source": "Royal Mail – Postmark Bulletin",
+    "source_id": "royal-mail-postmarks",
+    "category": "Sonderstempel",
+    "summary": "Offizielles PDF neu oder inhaltlich geändert; einzelne Termine und Einsendefristen im Dokument prüfen.",
+    "published": "",
+    "first_seen": "2026-12-12T09:02:01+00:00",
+    "review_status": "ungeprüft",
+    "priority": "hoch"
+  },
+  {
     "id": "ai-pdf-627ff4036e5a2238c013",
     "title": "Ausgabe 03.09.2026",
     "summary": "Ausgabetagsstempel für die Schweizerische Post, Sonderstempel für die Sonderfiliale, und Logistik PN.",
