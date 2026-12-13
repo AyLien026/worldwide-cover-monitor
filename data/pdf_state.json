@@ -31,8 +31,10 @@
     "findings": 1
   },
   "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-09-2026.pdf?vs=2&sc_lang=de&hash=8662B59DA2004D5833263905C1CA8B82": {
-    "checked": "2026-12-01T21:32:07+00:00",
-    "version": 1,
+    "checked": "2026-12-13T21:29:15+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "1b6394f34e4ac67016ec8a2b8b44a9e2386156d8df36dea49ad3e49932b9aa37",
     "status": "ok",
     "pages_read": 2,
@@ -40,8 +42,10 @@
     "findings": 0
   },
   "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Sonderpostaemter/Sonderpostaemter-122026.pdf?rev=f75fb7d5-4ff7-42f1-818c-bdf70bc3a51c": {
-    "checked": "2026-12-01T21:32:07+00:00",
-    "version": 1,
+    "checked": "2026-12-13T21:29:15+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "186fdbae2b76087c4cc2e23a64b89bfa7c55585d9b95ce94b763e6898616f66d",
     "status": "ok",
     "pages_read": 14,
