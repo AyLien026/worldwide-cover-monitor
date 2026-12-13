@@ -53,8 +53,10 @@
     "findings": 1
   },
   "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Philatelietage/Philatelietage-122026.pdf?rev=32017609-f64d-40b7-ab60-b05eeed10b1d": {
-    "checked": "2026-12-01T21:32:07+00:00",
-    "version": 1,
+    "checked": "2026-12-13T21:32:57+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "c3f6126d761bafa8f6698ecff01c90e7e2d122d04f9e9c06172114cbc35afa25",
     "status": "ok",
     "pages_read": 12,
@@ -404,5 +406,16 @@
     "pages_read": 16,
     "total_pages": 16,
     "findings": 1
+  },
+  "https://www.post.ch/api/censhare/asset/11586333/master/pdf/0/11586333_master": {
+    "checked": "2026-12-13T21:32:57+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "d5bd7bb8a53f5ccdc7ef545b7e210597f000239a060d03dc274d821e84698f5f",
+    "status": "ok",
+    "pages_read": 40,
+    "total_pages": 40,
+    "findings": 6
   }
 }

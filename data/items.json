@@ -1,5 +1,133 @@
 [
   {
+    "id": "pdf-4481f57a0decbc73aba8",
+    "title": "Sonderstempel — 5.12.2026",
+    "url": "https://www.post.ch/api/censhare/asset/11586333/master/pdf/0/11586333_master#page=6",
+    "source": "Schweizer Post – Die Lupe",
+    "source_id": "swiss-lupe",
+    "category": "Sonderstempel",
+    "summary": "gestempelt mit dem Sonderstempel «3027 Bern 27 Bethlehem 4.–",
+    "published": "",
+    "first_seen": "2026-12-13T21:33:04+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 6,
+    "pdf_bulletin": "Lupe 4/2026",
+    "pdf_dates": [
+      "5.12.2026"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "pdf-08dd2f19d1e775ea8e0e",
+    "title": "Sonderstempel — 19. November",
+    "url": "https://www.post.ch/api/censhare/asset/11586333/master/pdf/0/11586333_master#page=18",
+    "source": "Schweizer Post – Die Lupe",
+    "source_id": "swiss-lupe",
+    "category": "Sonderstempel",
+    "summary": "service. Dabei kommt der abgebildete Sonderstempel zum Einsatz.",
+    "published": "",
+    "first_seen": "2026-12-13T21:33:04+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 18,
+    "pdf_bulletin": "Lupe 4/2026",
+    "pdf_dates": [
+      "19. November"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "pdf-de2b7d14be28cc0b575d",
+    "title": "Ausgabetag — 1. Januar 2027",
+    "url": "https://www.post.ch/api/censhare/asset/11586333/master/pdf/0/11586333_master#page=39",
+    "source": "Schweizer Post – Die Lupe",
+    "source_id": "swiss-lupe",
+    "category": "New stamps",
+    "summary": "Ausgabetag: 1. Januar 2027",
+    "published": "",
+    "first_seen": "2026-12-13T21:33:04+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 39,
+    "pdf_bulletin": "Lupe 4/2026",
+    "pdf_dates": [
+      "1. Januar 2027"
+    ],
+    "pdf_date_label": "Possible issue date"
+  },
+  {
+    "id": "pdf-e8da593d947b7f297231",
+    "title": "Ausgabetag — 21. Januar 2027",
+    "url": "https://www.post.ch/api/censhare/asset/11586333/master/pdf/0/11586333_master#page=39",
+    "source": "Schweizer Post – Die Lupe",
+    "source_id": "swiss-lupe",
+    "category": "New stamps",
+    "summary": "Ausgabetag: 21. Januar 2027",
+    "published": "",
+    "first_seen": "2026-12-13T21:33:04+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 39,
+    "pdf_bulletin": "Lupe 4/2026",
+    "pdf_dates": [
+      "21. Januar 2027"
+    ],
+    "pdf_date_label": "Possible issue date"
+  },
+  {
+    "id": "pdf-d9fd047b36ea6469d9db",
+    "title": "Ausgabetag — 4. März 2027",
+    "url": "https://www.post.ch/api/censhare/asset/11586333/master/pdf/0/11586333_master#page=39",
+    "source": "Schweizer Post – Die Lupe",
+    "source_id": "swiss-lupe",
+    "category": "New stamps",
+    "summary": "Ausgabetag: 4. März 2027",
+    "published": "",
+    "first_seen": "2026-12-13T21:33:04+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 39,
+    "pdf_bulletin": "Lupe 4/2026",
+    "pdf_dates": [
+      "4. März 2027"
+    ],
+    "pdf_date_label": "Possible issue date"
+  },
+  {
+    "id": "pdf-04bb84bc24d832b1ccaa",
+    "title": "Ausgabetag — 5. November / 21. November",
+    "url": "https://www.post.ch/api/censhare/asset/11586333/master/pdf/0/11586333_master#page=39",
+    "source": "Schweizer Post – Die Lupe",
+    "source_id": "swiss-lupe",
+    "category": "New stamps",
+    "summary": "Ausgabetag 4/2026",
+    "published": "",
+    "first_seen": "2026-12-13T21:33:04+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal",
+    "pdf_page": 39,
+    "pdf_bulletin": "Lupe 4/2026",
+    "pdf_dates": [
+      "5. November",
+      "21. November"
+    ],
+    "pdf_date_label": "Date mentioned (verify)"
+  },
+  {
+    "id": "0ac850397d2de7aaac3f",
+    "title": "Lupe 4/2026",
+    "url": "https://www.post.ch/api/censhare/asset/11586333/master/pdf/0/11586333_master",
+    "source": "Schweizer Post – Die Lupe",
+    "source_id": "swiss-lupe",
+    "category": "Philatelie",
+    "summary": "Schweizer Briefmarkenmagazin, ergänzend zu PhilaNews.",
+    "published": "",
+    "first_seen": "2026-12-13T21:32:37+00:00",
+    "review_status": "ungeprüft",
+    "priority": "normal"
+  },
+  {
     "id": "576d5fc5e381a4498bc0",
     "title": "SingPost Unveils Year of the Goat Stamps, With Pre-orders from 8 December",
     "url": "https://www.singpost.com/corporate/media-centre/singpost-unveils-year-goat-stamps-pre-orders-8-december",
