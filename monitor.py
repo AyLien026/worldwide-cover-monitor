@@ -3,7 +3,8 @@
 from __future__ import annotations
 
 import argparse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 import hashlib
 from html import unescape
 from html.parser import HTMLParser
@@ -23,8 +24,11 @@ JS = ROOT / "data" / "items.js"
 SOURCE_JS = ROOT / "data" / "sources.js"
 STATE = ROOT / "data" / "state.json"
 PDF_STATE = ROOT / "data" / "pdf_state.json"
+RETIRED_IDS = ROOT / "data" / "retired_ids.json"
 USER_AGENT = "WorldwideCoversMonitor/1.0 (philatelic RSS watcher; contact via site owner)"
 MAX_ITEMS = 400
+ARCHIVE_DAYS = 40
+SELECTED_NEWS_PER_WEEK = 3
 ATOM = "{http://www.w3.org/2005/Atom}"
 DC = "{http://purl.org/dc/elements/1.1/}"
 
@@ -105,8 +109,15 @@ def classify_category(category, source_id, title, summary="", kind=""):
         return category
     if source_id == "liechtenstein-philately-brochures":
         return "New stamps"
-    if re.search(r"\b(?:auction|auctions|rarities|forgery|forgeries|counterfeit|historical stamps|stamp collecting tips)\b", title, re.I):
+    if re.search(r"\b(?:auction|auctions|rarities|forgery|forgeries|counterfeit|historical stamps|stamp collecting tips|(?:18|19)\d\d (?:Christmas )?stamps?)\b", title, re.I):
         return category
+    if kind == "official_news_links":
+        if re.search(r"\b(?:postmarks?|handstamps?|special cancellations?|post office cancel)\b", title, re.I):
+            return "Sonderstempel"
+        if re.search(r"\bstamps?\s+(?:programme|program|calendar|competition|vote)\b", title, re.I):
+            return category
+        if re.search(r"\bstamps?\s+(?:will |to )?(?:celebrate|commemorate|depict|feature|honou?r)\b|\b(?:unveils?|issues?|launches|new)\b.{1,55}\bstamps?\b", title, re.I):
+            return "New stamps"
     # Official source descriptions are often generic; only use actual RSS article summaries.
     text = title + (" " + summary if kind == "rss" else "")
     if re.search(r"\b(?:new\s+(?:(?:postage|commemorative|definitive)\s+)?stamps?|stamps?\s+(?:issues?|releases?|launch(?:es|ed)?)|(?:issues?|releases?|launch(?:es|ed)?|unveils?|introduces?)\s+(?:(?:a|an|the|its|new|commemorative|definitive|postage|[0-9]+)\s+){0,4}stamps?|(?:christmas|holiday|festive)\s+stamps?|briefmarkenneuausgaben?|neue[nr]?\s+(?:briefmarken?|sondermarken?)|(?:timbres?\s+nouveaux|nouveaux\s+timbres?))\b", text, re.I):
@@ -283,31 +294,112 @@ def parse_official_bulletins(page, source):
     return results
 
 
+class NewsLinkScanner(OfficialLinkScanner):
+    """Keep a headline with its own date, even when only 'Read more' is linked."""
+    def __init__(self):
+        super().__init__()
+        self.heading = None
+        self.headline = ""
+        self.before_heading = ""
+
+    def handle_starttag(self, tag, attrs):
+        super().handle_starttag(tag, attrs)
+        if tag in ("h2", "h3"):
+            self.heading = []
+            self.before_heading = self.recent[-100:]
+        if tag == "a":
+            self.current.update(parts=[], after="", headline=self.headline, before=self.before_heading)
+            self.headline = ""
+
+    def handle_data(self, data):
+        super().handle_data(data)
+        part = " ".join(data.split())
+        if not part:
+            return
+        if self.heading is not None:
+            self.heading.append(part)
+        if self.current is not None:
+            self.current["parts"].append(part)
+        elif self.links and len(self.links[-1]["after"]) < 80:
+            self.links[-1]["after"] += " " + part[:80]
+
+    def handle_endtag(self, tag):
+        if tag in ("h2", "h3") and self.heading is not None:
+            self.headline = " ".join(self.heading)
+            self.heading = None
+        super().handle_endtag(tag)
+
+
+def dated_headline(link, layout):
+    """Only parse publication dates at known positions, never event dates in prose."""
+    title = " ".join(link["parts"])
+    if layout == "singpost":
+        title = link["headline"]
+        match = re.search(r"(\d{1,2} [A-Za-z]+ 20\d{2})\s*$", link["before"])
+        fmt = "%d %B %Y"
+    elif layout == "posti":
+        match = re.search(r"(\d{1,2}\.\d{1,2}\.20\d{2})$", title)
+        title = next(iter(link["parts"]), "")
+        fmt = "%d.%m.%Y"
+    elif layout == "month_name":
+        match = re.match(r"\s*([A-Za-z]+ \d{1,2}, 20\d{2})\b", link["after"])
+        fmt = "%B %d, %Y"
+    else:
+        match = re.match(r"\s*(\d{1,2}/\d{1,2}/20\d{2})\b", link["after"])
+        fmt = "%d/%m/%Y"
+    if match and title:
+        try:
+            return title, datetime.strptime(match[1], fmt).date().isoformat()
+        except ValueError:
+            pass
+    return "", ""
+
+
+COLLECTOR_TOPIC = re.compile(
+    r"\b(?:stamps?|postmarks?|handstamps?|special cancellations?|post office cancel|"
+    r"first[ -]day(?: covers?)?|postal stationery|franking labels?|philatel\w*|SEPAC|EUROPA|"
+    r"joint issues?|polar mail|postal history|souvenir sheets?|miniature sheets?)\b", re.I)
+PROMOTION = re.compile(
+    r"\b(?:discounts?|special offers?|clearance|sale ends|packaging rates|vote|"
+    r"most beautiful|favourite|giveaway|gift guide|opening hours)\b", re.I)
+
+
 def parse_official_news_links(page, source):
     """Read dated or thematic official press links; do not infer special-cancel availability."""
-    scanner = OfficialLinkScanner()
+    scanner = NewsLinkScanner()
     scanner.feed(page)
     url_pattern = re.compile(source["url_pattern"], re.I)
     title_pattern = re.compile(source.get("title_pattern", r".+"), re.I)
     origin = urllib.parse.urlsplit(source["url"]).netloc
     items, seen = [], set()
+    layout = source.get("news_layout")
+    dated_links = 0
     for link in scanner.links:
         url = normalize_url(urllib.parse.urljoin(source["url"], unescape(link["href"])))
-        title = re.sub(r"(?:Read More|Continue Reading)\s*$", "", re.sub(r"\s+", " ", link["text"]).strip(), flags=re.I).strip()
         if (not url or url in seen or
                 urllib.parse.urlsplit(url).netloc != origin or
-                not url_pattern.search(url) or not title_pattern.search(title)):
+                not url_pattern.search(url)):
+            continue
+        if layout:
+            title, published = dated_headline(link, layout)
+            if not published:
+                continue
+            dated_links += 1
+            if not COLLECTOR_TOPIC.search(title) or PROMOTION.search(title):
+                continue
+        else:
+            title = re.sub(r"(?:Read More|Continue Reading)\s*$", "", re.sub(r"\s+", " ", link["text"]).strip(), flags=re.I).strip()
+            published = ""
+        if not title_pattern.search(title):
             continue
         item = make_item(source, title, url, source.get(
-            "summary", "Official philatelic announcement; verify details and postmarks in the original."))
+            "summary", "Official philatelic announcement; verify details and postmarks in the original."), published)
         if item:
             items.append(item)
             seen.add(url)
-            if len(items) >= source.get("max_entries", 3):
-                break
-    if not items:
+    if not items and not dated_links:
         raise ValueError("No matching official news links; check page structure and patterns")
-    return items
+    return sorted(items, key=lambda x: x["published"], reverse=True)[:source.get("max_entries", 3)]
 
 
 def pdf_digest(url, max_bytes=25_000_000):
@@ -441,13 +533,68 @@ def notify_zulip(items):
                 raise RuntimeError(f"Zulip HTTP {r.status}")
 
 
+def added_at(item):
+    """Use the monitor timestamp, not cancellation or issue dates, for retention."""
+    try:
+        added = datetime.fromisoformat(item["first_seen"].replace("Z", "+00:00"))
+        if added.tzinfo is None:
+            added = added.replace(tzinfo=timezone.utc)
+        return added.astimezone(timezone.utc)
+    except (AttributeError, KeyError, TypeError, ValueError):
+        # An unknown date alone is not evidence that a record has expired.
+        return datetime.max.replace(tzinfo=timezone.utc)
+
+
+def current_notice(item, source, today):
+    """Do not introduce stale stories when a feed adds old material or goes live."""
+    value = item.get("published", "")
+    if not value:
+        return True
+    try:
+        if source["kind"] == "official_news_table":
+            day = datetime.strptime(value, "News published: %d/%m/%Y").date()
+        elif source["kind"] in ("rss", "official_news_links"):
+            try:
+                day = datetime.fromisoformat(value.replace("Z", "+00:00")).date()
+            except ValueError:
+                day = parsedate_to_datetime(value).date()
+        else:
+            return True
+    except (ValueError, TypeError, OverflowError):
+        return True
+    return today - timedelta(days=ARCHIVE_DAYS) <= day <= today
+
+
+def select_news(candidates, existing, selected_sources, now):
+    """Limit only the extra press sources, across runs and week boundaries."""
+    start = now - timedelta(days=7)
+    used = sum(i["source_id"] in selected_sources and added_at(i) > start for i in existing)
+    candidates.sort(key=lambda i: i["published"], reverse=True)
+    return candidates[:max(0, SELECTED_NEWS_PER_WEEK - used)]
+
+
+def rolling_archive(records, retired, now):
+    cutoff = now.date() - timedelta(days=ARCHIVE_DAYS)
+    active = [r for r in records if added_at(r).date() >= cutoff]
+    active.sort(key=lambda r: r.get("first_seen", ""), reverse=True)
+    kept = active[:MAX_ITEMS]
+    # Keep only opaque IDs outside the site. Evergreen links must not resurface.
+    live_ids = {r["id"] for r in kept}
+    retired.update(r["id"] for r in records if r["id"] not in live_ids)
+    return kept
+
+
 def run(config_path, offline_fixture=None):
     config = load_json(config_path, {})
     write_sources_js(config.get("sources", []))
     sources = [s for s in config.get("sources", []) if s.get("enabled")]
     keywords = config.get("filters", {}).get("keywords", [])
-    existing = load_json(DATA, [])
-    existing_ids = {x["id"] for x in existing}
+    now = datetime.now(timezone.utc)
+    retired = set(load_json(RETIRED_IDS, []))
+    existing = rolling_archive(load_json(DATA, []), retired, now)
+    existing_ids = retired | {x["id"] for x in existing}
+    selected_sources = {s["id"] for s in sources if s.get("selected_news")}
+    candidates = []
     new = []
     pdf_parents = []
     errors = {}
@@ -487,16 +634,20 @@ def run(config_path, offline_fixture=None):
                             if url and re.search(r"stempel[_ -]+und[_ -]+(?:info|information).*\.pdf$", path, re.I):
                                 pdf_parents.append(dict(parsed[0], url=url))
                                 break
-            useful = [x for x in parsed if is_relevant(x, s, keywords)]
-            pdf_parents.extend(useful)
+            useful = [x for x in parsed if is_relevant(x, s, keywords) and current_notice(x, s, now.date())]
+            pdf_parents.extend(i for i in useful if i["id"] not in retired)
             for i in useful:
                 if i["id"] not in existing_ids:
                     existing_ids.add(i["id"])
-                    new.append(i)
-            print(f"OK {s['name']}: {len(parsed)} Einträge, {len(useful)} passend, {len([x for x in useful if x in new])} neu")
+                    if s["id"] in selected_sources:
+                        candidates.append(i)
+                    else:
+                        new.append(i)
+            print(f"OK {s['name']}: {len(parsed)} Einträge, {len(useful)} passend")
         except Exception as e:
             errors[s["id"]] = str(e)
             print(f"WARNUNG {s['name']}: {e}", file=sys.stderr)
+    new.extend(select_news(candidates, existing, selected_sources, now))
     # Also backfill previously collected direct PDF links, independent of source failures.
     if not offline_fixture:
         try:
@@ -511,7 +662,9 @@ def run(config_path, offline_fixture=None):
         except Exception as e:
             print(f"WARNUNG PDF reader: {e}", file=sys.stderr)
     first_run = not load_json(STATE, {}).get("last_attempt")
-    result = sorted(new + existing, key=lambda r: r.get("first_seen", ""), reverse=True)[:MAX_ITEMS]
+    result = rolling_archive(new + existing, retired, now)
+    new = [i for i in new if i["id"] not in retired]
+    atomic_json(RETIRED_IDS, sorted(retired))
     atomic_json(DATA, result)
     write_js(result)
     atomic_json(STATE, {"last_attempt": datetime.now(timezone.utc).isoformat(timespec="seconds"), "active_sources": len(sources), "new_items": len(new), "source_errors": errors})

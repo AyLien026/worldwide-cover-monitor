@@ -393,14 +393,15 @@
       "name": "Guernsey Post – Guernsey, Alderney and Sark philatelic news",
       "kind": "official_news_links",
       "url": "https://www.guernseystamps.com/index.php?route=blog/posts",
-      "url_pattern": "^https://www\\.guernseystamps\\.com/(?!index\\.php|stamp-programmes(?:/|$)|new-issues(?:/|$)|guernsey-new-issues(?:/|$)|alderney-new-issues(?:/|$)|sark-new-issues(?:/|$))[^?#]+",
-      "title_pattern": "\\bstamps?\\b|postage|philatel|Guernsey Post|Sark",
+      "url_pattern": "^https://www\\.guernseystamps\\.com/(?!index\\.php|stamp-programmes$|(?:\\w+-)?new-issues$)[^/?#]+$",
+      "title_pattern": "\\bstamps?\\b|postmarks?|philatel|special cancellation|first[- ]day|SEPAC|EUROPA",
       "max_entries": 3,
       "category": "Philatelie",
       "enabled": true,
       "priority": "normal",
       "country": "GG",
-      "summary": "Official Guernsey Post news about stamp issues and related products; check original announcement for cancellations. Not a special-postmark bulletin."
+      "summary": "Guernsey Post announcement for collectors in Guernsey, Alderney and Sark.",
+      "news_layout": "day_slash"
     },
     {
       "id": "jersey-stamps-news",
@@ -457,6 +458,51 @@
       "priority": "normal",
       "country": "IM",
       "summary": "Official Isle of Man Post Office news related to stamps and coins; generic postal service releases are filtered out by title."
+    },
+    {
+      "id": "aland-post-news",
+      "name": "Åland Post – News and articles",
+      "kind": "official_news_links",
+      "url": "https://alandstamps.com/en/blogs/nyheter-och-artiklar",
+      "url_pattern": "^https://alandstamps\\.com/en/blogs/nyheter-och-artiklar/[^/?#]+$",
+      "news_layout": "month_name",
+      "selected_news": true,
+      "max_entries": 1,
+      "category": "Philatelie",
+      "enabled": true,
+      "priority": "normal",
+      "country": "AX",
+      "summary": ""
+    },
+    {
+      "id": "finland-posti-news",
+      "name": "Posti – News for collectors",
+      "kind": "official_news_links",
+      "url": "https://www.posti.fi/en/latest-news-at-posti/articles",
+      "url_pattern": "^https://www\\.posti\\.fi/en/latest-news-at-posti/[^/?#]+$",
+      "news_layout": "posti",
+      "selected_news": true,
+      "max_entries": 1,
+      "category": "Philatelie",
+      "enabled": true,
+      "priority": "normal",
+      "country": "FI",
+      "summary": ""
+    },
+    {
+      "id": "singpost-news",
+      "name": "SingPost – Media Centre",
+      "kind": "official_news_links",
+      "url": "https://www.singpost.com/corporate/media-centre",
+      "url_pattern": "^https://www\\.singpost\\.com/corporate/media-centre/[^/?#]+$",
+      "news_layout": "singpost",
+      "selected_news": true,
+      "max_entries": 1,
+      "category": "Philatelie",
+      "enabled": true,
+      "priority": "normal",
+      "country": "SG",
+      "summary": ""
     }
   ],
   "filters": {

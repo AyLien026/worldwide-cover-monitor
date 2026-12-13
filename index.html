@@ -96,10 +96,10 @@
   <p>An independent monitor for special postmarks, postal services, polar mail and philatelic announcements worldwide.</p>
   </div></header>
 <main class="container">
-  <div class="archive-head"><span><strong id="countAll">0</strong> archive entries · <strong id="countSources">0</strong> represented sources</span><span id="archiveDate" class="archive-date"></span></div>
+  <div class="archive-head"><span><strong id="countAll">0</strong> entries · <strong id="countSources">0</strong> sources · 40-day archive</span><span id="archiveDate" class="archive-date"></span></div>
   <nav class="tabs" aria-label="Archive views">
     <button type="button" data-view="all" aria-pressed="true">Latest updates <span class="tab-count" id="tab-all"></span></button>
-    <button type="button" data-view="news" aria-pressed="false">News <span class="tab-count" id="tab-news"></span></button>
+    <button type="button" data-view="news" aria-pressed="false">Philately news <span class="tab-count" id="tab-news"></span></button>
     <button type="button" data-view="bulletins" aria-pressed="false">Bulletins <span class="tab-count" id="tab-bulletins"></span></button>
     <button type="button" data-view="pdf" aria-pressed="false">PDF findings <span class="tab-count" id="tab-pdf"></span></button>
     <button type="button" data-view="saved" aria-pressed="false">☆ Saved <span class="tab-count" id="tab-saved"></span></button>
@@ -108,7 +108,7 @@
     <input type="search" id="q" placeholder="Search postmarks, stamps, places..." aria-label="Search updates">
     <select id="country" aria-label="Select country or postal territory"><option value="">All countries</option></select>
     <select id="category" aria-label="Select category"><option value="">All categories</option></select>
-    <select id="period" aria-label="Filter by date added to monitor"><option value="all">Any time added</option><option value="7">Added in last 7 days</option><option value="30">Added in last 30 days</option><option value="90">Added in last 90 days</option></select>
+    <select id="period" aria-label="Filter by date added to monitor"><option value="all">All dates</option><option value="7">Last 7 days</option><option value="14">Last 14 days</option><option value="30">Last 30 days</option></select>
   </div>
   <div class="result-head"><p class="help" id="status" role="status">Loading archive…</p><button id="clear" type="button" hidden>Clear filters</button></div>
   <p class="help" id="viewHelp" style="margin:3px 0 7px"></p>
@@ -119,7 +119,7 @@
 </main>
 <footer><div class="container">Worldwide Covers Monitor · Public source archive · Original content remains with its publishers · <span id="dataDate">No monitoring run yet</span></div></footer>
 <script src="data/items.js"></script>
-<script src="data/sources.js?v=eurozone-20261120"></script>
+<script src="data/sources.js?v=20261213"></script>
 <script>
 (function(){'use strict';
   var items=Array.isArray(window.WCM_DATA)?window.WCM_DATA:[];
@@ -127,6 +127,20 @@
   var $=function(id){return document.getElementById(id)};
   var db={};try{db=JSON.parse(localStorage.getItem('worldwide-covers-monitor-v1')||'{}')||{}}catch(e){db={}}
   function save(){try{localStorage.setItem('worldwide-covers-monitor-v1',JSON.stringify(db))}catch(e){}}
+  // Keep the original bookmark key. Upgrade existing stars while their entries are available.
+  function rememberStars(){
+    var changed=false;
+    items.forEach(function(i){
+      var state=db[i.id];
+      if(state&&state.saved&&JSON.stringify(state.item)!==JSON.stringify(i)){
+        state.item=i;changed=true;
+      }
+    });
+    if(changed)save();
+  }
+  function savedItems(){
+    return Object.values(db).filter(function(s){return s&&s.saved&&s.item}).map(function(s){return s.item});
+  }
   function e(tag,cls,content){var n=document.createElement(tag);if(cls)n.className=cls;if(content!==undefined)n.textContent=content;return n}
   function date(s){if(!s)return '';var m=/^Ausgabe\s+(\d+-\d{4})$/i.exec(s);if(m)return 'Issue '+m[1];var d=new Date(s);return isNaN(d.getTime())?s:d.toLocaleDateString('en-GB',{timeZone:'UTC'})}
   var SOURCE_COUNTRIES={
@@ -264,8 +278,10 @@
     var star=e('button','save-icon',state.saved?'★':'☆');star.type='button';
     star.setAttribute('aria-pressed',String(!!state.saved));star.setAttribute('aria-label',state.saved?'Remove from saved items':'Save for later');star.title=state.saved?'Remove from saved items':'Save for later';
     star.addEventListener('click',function(){
-      state.saved=!state.saved;db[i.id]=state;save();
-      if(mode==='saved'){update();return}
+      state.saved=!state.saved;
+      if(state.saved)state.item=i;else delete state.item;
+      db[i.id]=state;save();
+      if(mode==='saved'){populateFilters();update();return}
       star.textContent=state.saved?'★':'☆';star.setAttribute('aria-pressed',String(!!state.saved));star.setAttribute('aria-label',state.saved?'Remove from saved items':'Save for later');star.title=state.saved?'Remove from saved items':'Save for later';updateCounts();
     });
     card.append(body,star);target.append(card);
@@ -273,24 +289,24 @@
   function updateCounts(){
     $('countAll').textContent=items.length;
     $('countSources').textContent=new Set(items.map(function(i){return i.source_id||i.source})).size;
-    tabs.forEach(function(t){var v=t.dataset.view;t.setAttribute('aria-pressed',String(v===mode));$('tab-'+v).textContent=items.filter(function(i){return inView(i,v)}).length});
+    tabs.forEach(function(t){var v=t.dataset.view;t.setAttribute('aria-pressed',String(v===mode));$('tab-'+v).textContent=v==='saved'?savedItems().length:items.filter(function(i){return inView(i,v)}).length});
   }
   function update(){
     var val=$('q').value.toLocaleLowerCase('en').trim(),cat=$('category').value,country=$('country').value,period=$('period').value;
     var limit=period==='all'?null:Date.now()-Number(period)*86400000;
-    var filtered=items.filter(function(i){
+    var filtered=(mode==='saved'?savedItems():items).filter(function(i){
       return inView(i,mode)&&(!country||countryFor(i)===country)&&(!cat||(i.category||'Other')===cat)&&
         (limit===null||Date.parse(i.first_seen)>=limit)&&
         (!val||[i.title,titleLabel(i.title),i.summary,summaryLabel(i),i.source,sourceLabel(i),countryName(countryFor(i)),i.category,categoryLabel(i.category),i.pdf_bulletin,i.event_date,i.deadline,i.location,i.pdf_evidence,(i.pdf_dates||[]).join(' ')].join(' ').toLocaleLowerCase('en').includes(val));
     });
     updateCounts();
-    var help={all:'News and newly recorded bulletins. Extracted PDF findings have a separate view.',news:'Individual source announcements and philatelic news.',bulletins:'Publication records, not individual postmark confirmations.',pdf:'Automatic text matches and local AI summaries, grouped by source document. All findings require verification.',saved:'Your saved entries are private to this browser and are not synchronized.'};
+    var help={all:'Entries leave the archive 40 days after they are added. Use ☆ to keep a copy in this browser.',news:'Selected postal announcements and collector news. Dates show when stories were published and added, where available.',bulletins:'Publication records, not individual postmark confirmations.',pdf:'Automatic text matches and local AI summaries, grouped by source document. All findings require verification.',saved:'Saved copies stay in this browser after entries leave the archive. Clearing site data removes them.'};
     $('viewHelp').textContent=help[mode];
     $('status').textContent=filtered.length+' matching '+(filtered.length===1?'entry':'entries')+' · Newest added first';
     $('clear').hidden=!(val||cat||country||period!=='all');
     var out=$('results');out.replaceChildren();$('more').hidden=true;
     Array.from($('sourceList').children).forEach(function(n){n.hidden=!!country&&n.getAttribute('data-country')!==country});
-    if(!items.length){out.append(e('div','empty','No monitored updates have been stored yet.'));return}
+    if(!items.length&&mode!=='saved'){out.append(e('div','empty','No updates in the last 40 days.'));return}
     if(!filtered.length){out.append(e('div','empty',mode==='saved'&&!val&&!cat&&!country&&period==='all'?'No saved items yet. Use the star next to an entry.':'No entries match the selected view and filters.'));return}
     var groups=[], grouped=new Map();
     filtered.sort(function(a,b){return (b.first_seen||'').localeCompare(a.first_seen||'')});
@@ -322,8 +338,9 @@
   });
   function populateFilters(){
     var cs=$('country'),ts=$('category'),selectedCountry=cs.value,selectedCategory=ts.value;
-    var countries=Array.from(new Set(catalog.map(countryFor).concat(items.map(countryFor)))).sort(function(a,b){return countryName(a).localeCompare(countryName(b),'en')});
-    var categories=Array.from(new Set(['New stamps'].concat(items.map(function(i){return i.category||'Other'})))).sort(function(a,b){return categoryLabel(a).localeCompare(categoryLabel(b),'en')});
+    var entries=items.concat(savedItems());
+    var countries=Array.from(new Set(catalog.map(countryFor).concat(entries.map(countryFor)))).sort(function(a,b){return countryName(a).localeCompare(countryName(b),'en')});
+    var categories=Array.from(new Set(['New stamps'].concat(entries.map(function(i){return i.category||'Other'})))).sort(function(a,b){return categoryLabel(a).localeCompare(categoryLabel(b),'en')});
     Array.from(cs.options).slice(1).forEach(function(o){o.remove()});
     countries.forEach(function(c){var o=e('option','',flagFor({country:c})+' '+countryName(c));o.value=c;cs.append(o)});
     Array.from(ts.options).slice(1).forEach(function(o){o.remove()});
@@ -331,6 +348,7 @@
     cs.value=countries.includes(selectedCountry)?selectedCountry:'';
     ts.value=categories.includes(selectedCategory)?selectedCategory:'';
   }
+  rememberStars();
   populateFilters();
   function resetView(){shown=20;expanded.clear();update()}
   tabs.forEach(function(t){t.addEventListener('click',function(){mode=t.dataset.view;resetView()})});
@@ -352,6 +370,7 @@
         if(!Array.isArray(fresh))throw new Error('Unexpected archive format');
         if(JSON.stringify(fresh)===JSON.stringify(items))return;
         items=fresh;
+        rememberStars();
         populateFilters();
         updateArchiveDate();
         update();
