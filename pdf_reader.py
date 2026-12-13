@@ -24,7 +24,12 @@ DEADLINE = re.compile(r"\b(?:deadline|closing date|submission date|submit by|sen
 ISSUE_DATE = re.compile(r"\b(?:issue date|date of issue|release date|ausgabetag|erstausgabetag|erstverwendungstag|date d['’]émission|mise en vente)\b", re.I)
 
 def is_pdf(url):
-    return urllib.parse.urlsplit(url).path.lower().endswith(".pdf")
+    parts = urllib.parse.urlsplit(url)
+    if parts.path.lower().endswith(".pdf"):
+        return True
+    # Swiss Post serves Die Lupe through extensionless Censhare download URLs.
+    return parts.hostname == "www.post.ch" and bool(re.fullmatch(
+        r"/api/censhare/asset/(\d+)/master/pdf/0/\1_master/?", parts.path))
 
 def download_pdf(url, user_agent):
     request = urllib.request.Request(url, headers={"User-Agent": user_agent, "Accept": "application/pdf"})

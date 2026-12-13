@@ -14,6 +14,21 @@ NOW = datetime(2026, 12, 13, 9, tzinfo=timezone.utc)
 
 
 class PostalNewsTests(unittest.TestCase):
+    def test_swiss_magazine_latest_issue_and_extensionless_download(self):
+        from pdf_reader import is_pdf
+        path = "/api/censhare/asset/11586333/master/pdf/0/11586333_master"
+        page = f"""
+        <h5>Lupe 1/2026</h5><a href="/first.pdf">Herunterladen</a>
+        <h5>Lupe 4/2026</h5>PDF, 11.9 MB<a href="{path}">Herunterladen</a>
+        <h5>Lupe 4/2025</h5><a href="/old.pdf">Herunterladen</a>
+        """
+        item, = m.parse_official_bulletins(page, SOURCES["swiss-lupe"])
+        self.assertEqual(item["title"], "Lupe 4/2026")
+        self.assertEqual(item["url"], "https://www.post.ch" + path)
+        self.assertTrue(is_pdf(item["url"]))
+        self.assertFalse(is_pdf("https://example.com" + path))
+        self.assertFalse(is_pdf(item["url"].replace("/pdf/", "/image/")))
+
     def test_aland_filters_shop_links_votes_and_external_sites(self):
         src = SOURCES["aland-post-news"]
         page = """

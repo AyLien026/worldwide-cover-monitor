@@ -100,7 +100,7 @@
       "url": "https://www.post.ch/de/weitere-angebote/briefmarken-und-philatelie/die-lupe",
       "title_pattern": "(?:Die\\s+)?Lupe\\s+\\d\\s*/\\s*20\\d{2}",
       "pdf_only": true,
-      "max_entries": 2,
+      "max_entries": 1,
       "category": "Philatelie",
       "enabled": true,
       "priority": "normal",

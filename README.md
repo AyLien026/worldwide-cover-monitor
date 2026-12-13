@@ -34,7 +34,7 @@ Ein reiner Parser-Test ohne Internet geht mit `python3 -m unittest discover -s t
 | USPS, USA | Postal Bulletin | neue fortlaufende Ausgaben anhand der PDF-URLs; *Pictorial Postmarks* sind darin enthalten, werden aber nicht einzeln extrahiert |
 | Royal Mail, UK | Postmark Bulletin | verlinktes aktuelles PDF und Änderungen desselben PDFs per Prüfsumme |
 | Schweizer Post | PhilaNews | neue Monats-PDFs mit Sonder- und Letzttagsstempeln |
-| Schweizer Post | Die Lupe | neue PDF-Ausgaben des Sammlermagazins |
+| Schweizer Post | Die Lupe | das jeweils neueste Heft nach Jahr und Ausgabennummer |
 | Österreichische Post | Sonderpostämter | aktuelle Jahres-PDF und inhaltliche Aktualisierungen |
 | Österreichische Post | Philatelietage | aktuelle Jahres-PDF und inhaltliche Aktualisierungen |
 | Australia Post | Stamp Bulletin | neue Ausgaben anhand verlinkter PDFs |
@@ -45,7 +45,17 @@ Zusätzlich bleiben die vorhandenen allgemeinen RSS-Quellen aktiviert. Mehrere w
 
 **Bitte beachten:** Die neuen offiziellen Quellen sind anhand der offiziellen Webseiten recherchiert und Parser-Funktionen wurden mit lokalen Testbeispielen geprüft. Ein echter Live-Test sämtlicher Quellseiten über Python konnte in der Erstellungsumgebung nicht ausgeführt werden. Änderungen an Seitenstrukturen, Anti-Bot-Schutz oder blockierte PDF-Abrufe können Fehler erzeugen; prüfe den ersten GitHub-Actions-Lauf unter `data/state.json`. Der USPS-Nummernbereich in `sources.json` ist für Ende 2026 vorkonfiguriert und muss für Folgejahre angepasst werden. Alle Referenzquellen können auch ohne Monitor einzeln über die Oberfläche geöffnet werden.
 
-Die Nachrichten werden nach Schlagwörtern gefiltert, außer bei offiziellen Heften, die als Gesamtausgabe erfasst werden. Diese Methode kann Meldungen übersehen oder unpassende aufnehmen. Quelleninhalte werden nicht vollständig gespiegelt. Das Archiv ist auf 400 Fundstücke begrenzt.
+Die Nachrichten werden nach Schlagwörtern gefiltert, außer bei offiziellen Heften, die als Gesamtausgabe erfasst werden. Diese Methode kann Meldungen übersehen oder unpassende aufnehmen. Quelleninhalte werden nicht vollständig gespiegelt. Als zusätzliche Obergrenze gelten 400 Fundstücke.
+
+## Philatelic news und Archivdauer
+
+Die Zusatzquellen [Åland Post](https://alandstamps.com/en/blogs/nyheter-och-artiklar), [Posti](https://www.posti.fi/en/latest-news-at-posti/articles) und [SingPost](https://www.singpost.com/corporate/media-centre) liefern datierte Artikel zu Briefmarken, Ausgabeprogrammen, Sonderstempeln und verwandten Sammelthemen. Die Auswahl erfolgt nach Überschriften. Pro Abruf kommt je Quelle die jüngste passende Meldung infrage. Zusammen erhalten die in `sources.json` mit `selected_news` markierten Quellen höchstens drei neue Einträge in sieben aufeinanderfolgenden Tagen. Die übrigen Quellen und die PDF-Auswertung haben ein eigenes Verfahren.
+
+Beim täglichen Lauf entfallen Einträge, deren Aufnahme in den Monitor länger als 40 Kalendertage zurückliegt. Grundlage ist `first_seen` in UTC. Bei der Aufnahme datierter Nachrichten prüft der Monitor zusätzlich, ob die Veröffentlichung höchstens 40 Tage zurückliegt. Ein im Text genannter Stempeltermin oder Ausgabetag bestimmt die Archivdauer nicht.
+
+- `data/items.json` und `data/items.js` enthalten denselben aktuellen Bestand. Frühere Versionen bleiben in der Git-Historie.
+- `data/retired_ids.json` enthält nur Kennungen. Diese Liste verhindert, dass unveränderte Links und PDF-Treffer wieder als neu erscheinen. Sie wird nicht auf GitHub Pages ausgeliefert.
+- Unter **Saved** bleiben markierte Einträge im lokalen Browserspeicher verfügbar. Ältere Sternchen erhalten beim nächsten Aufruf eine Kopie, sofern der Eintrag dann noch im Archiv ist. Beim Löschen der Websitedaten gehen auch die lokal gespeicherten Kopien verloren.
 
 ## Optional: Zulip-Bot
 

@@ -99,7 +99,7 @@
   <div class="archive-head"><span><strong id="countAll">0</strong> entries · <strong id="countSources">0</strong> sources · 40-day archive</span><span id="archiveDate" class="archive-date"></span></div>
   <nav class="tabs" aria-label="Archive views">
     <button type="button" data-view="all" aria-pressed="true">Latest updates <span class="tab-count" id="tab-all"></span></button>
-    <button type="button" data-view="news" aria-pressed="false">Philately news <span class="tab-count" id="tab-news"></span></button>
+    <button type="button" data-view="news" aria-pressed="false">Philatelic news <span class="tab-count" id="tab-news"></span></button>
     <button type="button" data-view="bulletins" aria-pressed="false">Bulletins <span class="tab-count" id="tab-bulletins"></span></button>
     <button type="button" data-view="pdf" aria-pressed="false">PDF findings <span class="tab-count" id="tab-pdf"></span></button>
     <button type="button" data-view="saved" aria-pressed="false">☆ Saved <span class="tab-count" id="tab-saved"></span></button>
@@ -112,6 +112,7 @@
   </div>
   <div class="result-head"><p class="help" id="status" role="status">Loading archive…</p><button id="clear" type="button" hidden>Clear filters</button></div>
   <p class="help" id="viewHelp" style="margin:3px 0 7px"></p>
+  <p class="help" id="saveWarning" role="status" hidden>Browser storage unavailable. Changes to your saved entries will only last until you reload this page.</p>
   <section id="results" class="list" aria-live="polite"></section>
   <button id="more" class="more" type="button" hidden>Show more</button>
   <details class="sources"><summary>Sources and bulletins</summary><p class="help">Official postal administrations, specialist news feeds and additional reference sources. Only sources with a configured parser are monitored automatically. “Reference” means no automated importer is available yet.</p><div class="source-grid" id="sourceList"></div></details>
@@ -126,7 +127,10 @@
   if(window.self!==window.top)document.documentElement.classList.add('embedded');
   var $=function(id){return document.getElementById(id)};
   var db={};try{db=JSON.parse(localStorage.getItem('worldwide-covers-monitor-v1')||'{}')||{}}catch(e){db={}}
-  function save(){try{localStorage.setItem('worldwide-covers-monitor-v1',JSON.stringify(db))}catch(e){}}
+  function save(){
+    try{localStorage.setItem('worldwide-covers-monitor-v1',JSON.stringify(db));$('saveWarning').hidden=true}
+    catch(e){$('saveWarning').hidden=false}
+  }
   // Keep the original bookmark key. Upgrade existing stars while their entries are available.
   function rememberStars(){
     var changed=false;
@@ -142,7 +146,7 @@
     return Object.values(db).filter(function(s){return s&&s.saved&&s.item}).map(function(s){return s.item});
   }
   function e(tag,cls,content){var n=document.createElement(tag);if(cls)n.className=cls;if(content!==undefined)n.textContent=content;return n}
-  function date(s){if(!s)return '';var m=/^Ausgabe\s+(\d+-\d{4})$/i.exec(s);if(m)return 'Issue '+m[1];var d=new Date(s);return isNaN(d.getTime())?s:d.toLocaleDateString('en-GB',{timeZone:'UTC'})}
+  function date(s){if(!s)return '';var m=/^Ausgabe\s+(\d+-\d{4})$/i.exec(s);if(m)return 'Issue '+m[1];if(/^News published: /i.test(s))return s.slice(16);var d=new Date(s);return isNaN(d.getTime())?s:d.toLocaleDateString('en-GB',{timeZone:'UTC'})}
   var SOURCE_COUNTRIES={
     'deutsche-post-stempel':'DE','usps-postal-bulletin':'US','royal-mail-postmarks':'GB',
     'swiss-philanews':'CH','swiss-lupe':'CH','austria-sonderpostaemter':'AT',
@@ -228,7 +232,7 @@
   }
   function isFinding(i){return !!i.pdf_page}
   function isBulletin(i){
-    return !isFinding(i)&&(/\.pdf(?:[?#]|$)/i.test(i.url||'')||i.source_id==='deutsche-post-stempel'||i.source_id==='usps-postal-bulletin'||i.source_id==='royal-mail-postmarks'||/^Neue Ausgabe /i.test(i.title||''));
+    return !isFinding(i)&&(/\.pdf(?:[?#]|$)/i.test(i.url||'')||i.source_id==='swiss-lupe'||i.source_id==='deutsche-post-stempel'||i.source_id==='usps-postal-bulletin'||i.source_id==='royal-mail-postmarks'||/^Neue Ausgabe /i.test(i.title||''));
   }
   function inView(i,v){
     if(v==='saved')return !!(db[i.id]&&db[i.id].saved);

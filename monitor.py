@@ -262,6 +262,7 @@ def parse_official_bulletins(page, source):
     Liest nur Linktitel und Umfeld, niemals den vollständigen PDF-Text.
     PDF-Fingerprinting kann separat im Live-Lauf aktiviert werden.
     """
+    from pdf_reader import is_pdf
     scanner = OfficialLinkScanner()
     scanner.feed(page)
     pattern = re.compile(source["title_pattern"], re.I)
@@ -271,7 +272,7 @@ def parse_official_bulletins(page, source):
         url = normalize_url(urllib.parse.urljoin(source["url"], unescape(link["href"])))
         if not url or url in seen:
             continue
-        if source.get("pdf_only") and not re.search(r"\.pdf(?:$|\?)", url, re.I):
+        if source.get("pdf_only") and not is_pdf(url):
             continue
         combined = link["context"] + " " + link["text"]
         matches = list(pattern.finditer(combined))
@@ -287,10 +288,16 @@ def parse_official_bulletins(page, source):
         if item:
             results.append(item)
             seen.add(url)
-            if len(results) >= source.get("max_entries", 4):
+            if source["id"] != "swiss-lupe" and len(results) >= source.get("max_entries", 4):
                 break
     if not results:
         raise ValueError("Keine passenden Dokumentlinks gefunden; Seitenstruktur oder Selektor prüfen")
+    if source["id"] == "swiss-lupe":
+        # Years run backwards on this page, but issues within each year run forwards.
+        def issue_key(item):
+            issue, year = re.findall(r"\d+", item["title"])
+            return int(year), int(issue)
+        return [max(results, key=issue_key)]
     return results
 
 
