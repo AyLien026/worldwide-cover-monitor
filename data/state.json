@@ -1,7 +1,7 @@
 {
-  "last_attempt": "2026-12-12T09:05:52+00:00",
+  "last_attempt": "2026-12-13T09:25:40+00:00",
   "active_sources": 19,
-  "new_items": 2,
+  "new_items": 0,
   "source_errors": {
     "usps-postal-bulletin": "HTTP Error 403: Forbidden",
     "swiss-lupe": "Keine passenden Dokumentlinks gefunden; Seitenstruktur oder Selektor prüfen"
