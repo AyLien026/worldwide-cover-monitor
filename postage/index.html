@@ -95,6 +95,38 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--olive)}
 .zone{grid-template-columns:minmax(0,1fr) minmax(94px,135px)}
 }
 .foot{background:var(--cream);border:1px solid var(--line);color:#626a5f;padding:12px 14px;margin-top:12px;font-size:12px}
+.comparison{border-left:4px solid var(--olive);padding:12px 16px;font-variant-numeric:tabular-nums}
+.comparison-top,.comparison-summary{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:3px 14px}
+.comparison h2{color:#667512;letter-spacing:1.55px;font-size:12px;text-transform:uppercase;margin:0}
+.comparison-summary{justify-content:flex-start;font-size:14px;margin-top:6px}
+.comparison-summary strong{font-size:16px;color:var(--ink)}
+.comparison-plot{position:relative;display:flex;margin:6px 0 9px}
+.comparison-bar{flex:1;min-width:0;padding:0;border:0;background:transparent;color:inherit;cursor:pointer;font:inherit;touch-action:pan-y pinch-zoom}
+.comparison-bar:focus-visible{outline:2px solid #667512;outline-offset:1px}
+.comparison-column{display:flex;align-items:flex-end;justify-content:center;height:72px;margin:17px 0 4px}
+.comparison-fill{display:block;position:relative;width:82%;background:#c6cbb9;border-radius:2px 2px 0 0}
+.comparison-bar.current .comparison-fill{background:#617224}
+.comparison-bar.home .comparison-fill{background:#98a628}
+.comparison-bar.home{font-weight:bold;color:#586711}
+.comparison-value{position:absolute;bottom:calc(100% + 2px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:11px}
+.comparison-bar:first-child .comparison-value{left:0;transform:none}
+.comparison-bar:last-child .comparison-value{left:auto;right:0;transform:none}
+.comparison-tip{position:absolute;z-index:2;pointer-events:none;bottom:100%;width:min(202px,100%);left:clamp(min(101px,50%),var(--at),max(50%,100% - 101px));transform:translateX(-50%);background:#fff;border:1px solid #d5d8be;box-shadow:0 3px 12px #2930271a;padding:8px 11px;color:var(--ink);border-radius:4px}
+.comparison-tip strong,.comparison-tip span{display:block}
+.comparison-tip strong{font-size:14px}
+.comparison-tip span:last-child{color:#59691b;font-weight:bold}
+.comparison-note{border-top:1px solid var(--line);padding-top:7px}
+@media(max-width:700px){
+ .comparison{padding:10px}
+ .comparison-bar:not(.home) .comparison-value{display:none}
+ .comparison-code{visibility:hidden}
+ .comparison-bar:is(.home,:last-child) .comparison-code{visibility:visible}
+ .comparison-plot{font-size:11px}
+ .comparison-code{display:block;width:2em;margin-left:calc(50% - 1em)}
+ .comparison-bar:last-child .comparison-code{text-align:right;margin-left:calc(100% - 2em)}
+ .comparison-plot:has(.current) .comparison-bar:not(.current) .comparison-code{visibility:hidden}
+ .comparison-plot:has(.current) .current .comparison-code{visibility:visible}
+}
 .blank{color:#aaa}
 /* The host Blogger page already includes an introduction. Do not repeat it inside its iframe. */
 html.embedded .hero{background:transparent;border:0;padding:0}
@@ -158,6 +190,17 @@ html.embedded .hero>.eyebrow,html.embedded .hero>h1,html.embedded .hero>p:not(#s
 <div id="country-list"><p class="empty">Loading…</p></div>
 </div>
 <p id="shown" class="small muted" aria-live="polite"></p>
+<section class="foot comparison" id="comparison" aria-labelledby="comparison-title" hidden>
+ <div class="comparison-top">
+  <h2 id="comparison-title">European letter rates</h2>
+  <span id="comparison-meta"></span>
+ </div>
+ <div class="comparison-summary"><strong id="comparison-price"></strong><span id="comparison-rank"></span></div>
+ <div class="comparison-plot" id="comparison-plot" role="toolbar" aria-label="Letter rates from lowest to highest. Use left and right arrows to compare.">
+  <div class="comparison-tip" id="comparison-tip" aria-hidden="true" hidden></div>
+ </div>
+ <div class="comparison-note">Lowest source-reviewed euro rates for a 20 g letter to Germany, including Economy where available. Germany shows the outgoing international rate.</div>
+</section>
 <section class="foot" aria-label="Reader feedback"><strong>Corrections or new postage information?</strong> If you spot an outdated rate or have additional information, please get in touch by email: <strong>jens.84(at)gmx.net</strong> (replace <em>(at)</em> with <em>@</em>). Your contributions help keep this reference useful for collectors.</section>
 <footer class="foot"><strong>Verification notice.</strong> An automated source scan tests whether a linked postal website is accessible and still contains the expected price text. It does <strong>not</strong> prove that the price applies to the same destination, service or weight. Tariffs are never silently overwritten. For actual franking, always check the postal operator's current tariff. "Source reviewed" records a past manual inspection, not a guarantee of ongoing validity.</footer>
 </main>
@@ -412,6 +455,88 @@ if(!shown.length)fragment.appendChild(el('p','empty','No matching countries or t
 list.appendChild(fragment);
 $('shown').textContent=(polarMode?'Polar & remote mode · ':'')+'Showing '+shown.length+' of '+groups.length+' countries and territories · '+groups.reduce(function(total,g){return total+g.rates.length},0)+' published postage entries.'
 }
+// One reviewed price per postal area. Use the same destination and effective dates as the directory.
+function euroLetters(allGroups){
+ var result=[];
+ allGroups.forEach(function(g){
+  if(g.region!=='Europe')return;
+  var cents=Infinity;
+  preferred(g).forEach(function(r){
+   if(r.status!=='verified'||!(r.weight_g>=20))return;
+   [activeStandard(r),activeEconomy(r),activePriority(r)].forEach(function(value){
+    var match=/^(\d+(?:[.,]\d{1,2})?)\s*EUR$/i.exec(String(value||'').trim());
+    if(!match)return;
+    var price=Math.round(Number(match[1].replace(',','.'))*100);
+    if(price>0)cents=Math.min(cents,price)
+   })
+  });
+  if(!Number.isFinite(cents))return;
+  var code=Array.from(g.flag).map(function(c){return String.fromCharCode(c.codePointAt(0)-0x1f1e6+65)}).join('');
+  result.push({name:g.name,flag:g.flag,code:/^[A-Z]{2}$/.test(code)?code:g.name.slice(0,2).toUpperCase(),cents:cents})
+ });
+ return result.sort(function(a,b){return a.cents-b.cents||a.name.localeCompare(b.name,'en')})
+}
+function renderComparison(){
+ var rows=euroLetters(groups),n=rows.length,home=rows.find(function(r){return r.name==='Germany'});
+ if(!home||n<2)return;
+ var plot=$('comparison-plot'),tip=$('comparison-tip'),buttons=[],current=null,tabStop=null;
+ function euros(cents){return '€'+(cents/100).toFixed(2)}
+ function rank(row){return 1+rows.findIndex(function(r){return r.cents===row.cents})}
+ var ties=rows.filter(function(r){return r!==home&&r.cents===home.cents});
+ var month=new Date().toLocaleDateString('en-GB',{month:'long',year:'numeric'});
+ $('comparison-meta').textContent='20 g · '+n+' postal areas · '+month;
+ $('comparison-price').textContent=home.flag+' Germany  '+euros(home.cents);
+ $('comparison-rank').textContent=(ties.length?'Joint rank ':'Rank ')+rank(home)+' of '+n+
+  (ties.length===1?' with '+ties[0].name:'')+' · lowest first';
+ function closeTip(){
+  if(current)current.classList.remove('current');
+  current=null;tip.hidden=true
+ }
+ rows.forEach(function(r,i){
+  var button=el('button','comparison-bar'+(r===home?' home':''));
+  button.type='button';button.tabIndex=r===home?0:-1;
+  var column=el('span','comparison-column'),fill=el('span','comparison-fill');
+  fill.style.height=(100*r.cents/rows[n-1].cents)+'%';
+  if(r===home||i===0||i===n-1||r.name==='France')fill.appendChild(el('span','comparison-value',euros(r.cents)));
+  column.appendChild(fill);button.append(column,el('span','comparison-code',r.code));
+  var diff=r.cents-home.cents;
+  var delta=r===home?'International rate from Germany':diff===0?'Same rate as Germany':
+   (diff>0?'+':'−')+euros(Math.abs(diff))+' compared to Germany';
+  var title=r.flag+' '+r.name+' · '+euros(r.cents);
+  var detail='20 g letter · Rank '+rank(r)+' of '+n;
+  button.setAttribute('aria-label',title+'. '+detail+'. '+delta);
+  function showTip(){
+   if(current===button)return;
+   closeTip();current=button;button.classList.add('current');
+   tip.replaceChildren(el('strong','',title),el('span','',detail),el('span','',delta));
+   tip.style.setProperty('--at',((i+0.5)*100/n)+'%');tip.hidden=false
+  }
+  button.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')showTip()});
+  button.addEventListener('click',showTip);
+  if(r===home)tabStop=button;
+  button.addEventListener('focus',function(){
+   tabStop.tabIndex=-1;tabStop=button;button.tabIndex=0;showTip()
+  });
+  button.addEventListener('keydown',function(e){
+   var target={ArrowLeft:i-1,ArrowRight:i+1,Home:0,End:n-1}[e.key];
+   if(target===undefined)return;
+   e.preventDefault();buttons[Math.max(0,Math.min(n-1,target))].focus()
+  });
+  buttons.push(button);plot.appendChild(button)
+ });
+ // Let touch users slide across narrow bars without blocking vertical scrolling.
+ plot.addEventListener('pointermove',function(e){
+  if(e.pointerType!=='touch')return;
+  var rect=plot.getBoundingClientRect();
+  var index=Math.floor(n*(e.clientX-rect.left)/rect.width);
+  if(buttons[index]&&buttons[index]!==current)buttons[index].focus({preventScroll:true})
+ });
+ plot.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')closeTip()});
+ plot.addEventListener('focusout',function(e){if(!plot.contains(e.relatedTarget))closeTip()});
+ document.addEventListener('pointerdown',function(e){if(current&&!plot.contains(e.target))closeTip()});
+ document.addEventListener('keydown',function(e){if(current&&e.key==='Escape')closeTip()});
+ $('comparison').hidden=false
+}
 function init(data){
 db=Array.isArray(data.rates)?data.rates:[];
 var published=db.filter(function(r){return hasDisplayableRate(r)||r.show_pending===true});
@@ -424,7 +549,8 @@ $('alerts').textContent=published.filter(hasAlert).length;
 $('scan').textContent='Last edited: '+(data.updated_at||'unknown')+' · Last automated source scan: '+(data.last_scan_at||'not yet run');
 renderUpcoming();
 $('polar-help').textContent=groups.filter(isPolarRelated).length+' polar-linked countries and remote territories available (Arctic, Antarctic/Subantarctic, polar-linked countries, other remote) · Category assignments do not imply special postage rates.';
-draw()
+ draw();
+ try{renderComparison()}catch(err){console.error('Postage comparison unavailable',err)}
 }
 ['search','region','status','polar-category'].forEach(function(id){$(id).addEventListener(id==='search'?'input':'change',draw)});
 $('polar-toggle').addEventListener('click',function(){
