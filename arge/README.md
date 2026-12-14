@@ -1,19 +1,13 @@
 # ARGE Polarphilatelie e.V.
 
-Die drei deutschen Ansichten haben zwei eigene HTML-Dateien. Der bestehende Veröffentlichungsablauf liefert beide Dateien aus.
+Die beiden deutschsprachigen Ansichten für WordPress werden vom bestehenden Veröffentlichungsablauf bereitgestellt. Die Vereinsseite bindet die Portoliste unter `arge/portoliste/` und den Polar-Atlas unter `arge/polar/` ein. Die Redaktion pflegt Nachrichten und Neuausgaben direkt in WordPress.
 
-| WordPress-Seite | Pfad relativ zum Projekt auf GitHub Pages |
-| --- | --- |
-| Portoliste | `arge/portoliste/` |
-| Polarphilatelie-Monitor | `arge/portoliste/?ansicht=monitor` |
-| Karte | `arge/polar/` |
+## Tarifpflege
 
-## Redaktion
+Nur Dateien in diesem Ordner bearbeiten. Die Ansicht liest die bereits veröffentlichten Briefdaten. Sie schreibt weder in die gemeinsame Tarifdatei noch in die anderen Seiten.
 
-Änderungen für die Vereinsseite gehören ausschließlich in diesen Ordner. Der Browser liest die bereits veröffentlichten Tarif-, Stations-, Karten- und Meldungsdaten. Keines der Module schreibt Daten oder ändert die Darstellung außerhalb dieses Ordners.
+In `arge/portoliste/index.html` stehen die 33 gemeinsamen Gebiete in `countries` und Indien als Ergänzung in `argeOnly`. Die deutschen Erläuterungen stehen in `notes`. In `rateRows` sind lokale Briefkorrekturen an den veralteten Betrag und den Prüfstand gebunden.
 
-Die Auswahl der 33 Gebiete steht in `countries`, die deutschen Tarifhinweise in `notes`. Eine abweichende Angabe für die ARGE direkt in `rateRows` an die alte Preisangabe und den Prüfstand binden. Beispiele sind die Europa-Zone von Correo Argentino (14. Dezember 2026) und BAT mit der Tarifübersicht des Falkland Post Service vom 1. Juli 2026. Diese Anpassung entfällt bei neueren Daten. Ankündigungen wechseln am Stichtag nach deutscher Ortszeit zu einem vorläufigen Hinweis.
+Die Postkartentarife in `cards` sind unabhängig von der gemeinsamen Briefdatei. Pro Schlüssel werden Betrag oder null, Erläuterung, Bestätigung, optional die abweichende Quelle und optional der angekündigte Kartenpreis zum 1. Januar 2027 gepflegt. Ohne abweichende Quelle wird auf die Post des Brieftarifs verwiesen. Unbestätigte Vergleichswerte aus den Vereinsunterlagen sind gekennzeichnet. Die Kartenprüfung vom 14.12.2026 muss bei weiteren Preisänderungen erneuert werden. Nach einem Stichtag bleiben angekündigte Beträge bis zur Bestätigung vorläufig. Danach Grundbetrag, Status, Quelle und Datum ändern und die Ankündigung entfernen.
 
-Der Monitor mischt drei Arten von Einträgen. Die Liste `editorial` enthält redaktionell ausgewählte Termine und Markenausgaben mit Datum und Quelle. Die Portomeldungen werden aus den hinterlegten Tarifwechseln der 33 Gebiete erzeugt. Als Quellenfund erscheinen neue Treffer aus dem öffentlichen Meldungsbestand nur mit Polarstichwort und zugelassener Quellendomäne. Die Prüfung der Quelle, die Aktualisierung des Redaktionsdatums und die Pflege der Termine bleiben redaktionelle Aufgaben. Bei einem Wechsel der Vereinsdomain die Links auf das bisherige Archiv mit umstellen.
-
-Die Karte übersetzt Ortsdaten im Browser. Sie enthält eine externe Wetterabfrage bei Open-Meteo und kann Stationskameras laden. Die WordPress-Einbindung sollte die externen Abrufe erklären. Die Größenmeldungen ARGE_POSTAGE_HEIGHT und ARGE_ATLAS_HEIGHT dürfen nur vom eingebetteten Fenster und dessen konkreter Herkunft übernommen werden.
+Der Polar-Atlas kann Wetterdaten von Open-Meteo und externe Kamerabilder laden. WordPress sollte die externen Abrufe erklären und Größenmeldungen nur vom eingebetteten Fenster mit der entsprechenden Herkunft annehmen.

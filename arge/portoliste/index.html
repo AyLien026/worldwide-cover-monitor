@@ -11,25 +11,30 @@ h1,h2{color:var(--deep);font:500 clamp(30px,4.2vw,45px)/1.13 Georgia,serif;margi
 .toolbar{display:grid;grid-template-columns:1fr minmax(190px,32%) auto;gap:14px;align-items:end;margin:22px 0 14px}
 :focus-visible{outline:3px solid #cb640f;outline-offset:2px}.meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#436074;font-size:.92em;margin:12px 0}.head,summary{display:grid;align-items:center;gap:10px;grid-template-columns:minmax(0,1.8fr) minmax(76px,.62fr) minmax(120px,1fr) minmax(148px,.92fr) 20px;padding:13px 15px}.head{background:var(--deep);color:#fff;font-weight:650;font-size:.91rem}
 summary{list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:22px;line-height:1;text-align:center;color:#0a6280}details[open] summary:after{content:'−'}details{border-bottom:1px solid var(--line)}details:nth-child(even):not([open]){background:#f6fafc}details[open]{background:#eaf6fa}.name{display:flex;gap:12px;align-items:center;font-weight:650;line-height:1.32}.flag{font-size:1.24em}.price,.status{font-variant-numeric:tabular-nums}.price strong{display:block}.price small{font-weight:400;display:block}.status,.weight{font-size:.92em}.status{color:#176550}.warn{color:#934400;font-weight:650}.later{color:#094c80;font-weight:650}.status span{display:block}.more{padding:2px 6% 20px 56px;max-width:90ch}.more small{display:block;color:#385871}.more a,.news a{display:inline-block;margin:7px 17px 0 0;font-weight:650}footer,.empty{background:#f2f7fa;padding:18px;margin-top:22px;font-size:.94rem}footer p:last-child{margin-bottom:0}.news{border-bottom:1px solid var(--line);padding:22px 3px}.news h2{font-size:clamp(23px,3vw,29px);margin:7px 0}.news p{max-width:76ch}.news .date{font-size:.92rem;color:#436074}.kind{display:inline-block;margin-right:13px}.error{color:#893e0a} [hidden]{display:none!important}
-@media(max-width:760px){.toolbar{grid-template-columns:1fr auto;gap:10px}.toolbar label:first-child{grid-column:1/-1}.head{display:none}summary{grid-template-columns:minmax(0,1.3fr) minmax(91px,1fr) 16px;gap:6px 9px;padding:14px 6px}.name{align-items:flex-start;gap:7px;grid-column:1}.flag{font-size:1em}.price{grid-column:2;grid-row:1;text-align:right}.weight{grid-row:2;grid-column:1}.status{grid-row:2;grid-column:2;text-align:right;font-size:.86em}summary:after{grid-column:3;grid-row:1/3}.more{padding:5px 13px 16px}.name,.price{font-size:.96rem}.meta{font-size:.86rem}header small{font-size:.73rem}}
-@media(max-width:390px){.toolbar{grid-template-columns:1fr}.toolbar button{justify-self:stretch}.flag{display:none}.meta{display:block}.meta span{display:block}}
-@media print{.toolbar,footer a,summary:after{display:none}main,header{padding:0}.head,.head *{background:white;color:black}summary,.head{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;font-size:10pt;padding:4px}.head{border-bottom:2px solid}summary>*{grid-column:auto!important;grid-row:auto!important;text-align:left!important}details,article{break-inside:avoid}.price,.name,.weight,.status{font-size:10pt}}
+
+.toolbar{grid-template-columns:1.3fr 1fr 1.1fr auto}.head,summary{grid-template-columns:1.55fr 1fr 1fr 19px}
+.one :is(.head,summary){grid-template-columns:1.55fr 1fr 19px}.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:18px;max-width:none;padding:12px 5% 22px;font-size:.95rem}.price .unit{color:#426379}.price .warn,.price .later{font-weight:640}.price strong{font-size:1.1em}.price{line-height:1.4}.price small{font-size:13px}.one .more{max-width:76ch}
+@media(max-width:940px){.toolbar{grid-template-columns:1fr 1fr}}
+@media(max-width:735px){.head{display:none}summary,.one summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 18px;gap:8px;padding:15px 11px;align-items:start}.name{grid-column:1/3;gap:8px}.price{font-size:.92em}.one .price{grid-column:1/3}summary:after{grid-column:3;grid-row:1/3;align-self:center}.meta{font-size:.84em}.more{padding:9px 13px 15px}.toolbar{grid-template-columns:1fr 1fr;gap:10px}.toolbar label:first-child,.toolbar button{grid-column:1/-1}.toolbar select{font-size:.9rem;padding-inline:5px}}
+@media(max-width:440px){.toolbar{grid-template-columns:1fr}.meta{gap:4px}header small{font-size:11px}}
+@media print{.toolbar,footer a,summary:after{display:none}main,header{padding:0}.head,.head *{background:white;color:black}details{break-inside:avoid}summary{font-size:10pt;padding:5px}}
 </style>
 </head>
 <body>
 <main>
 <header><small>ARGE Polarphilatelie e.V.</small><h1>Internationale Portoliste</h1>
-<p id="intro">Was kostet ein einfacher Brief nach Deutschland? Wählen Sie ein Absendeland oder Postgebiet. Ein Klick auf die Zeile öffnet Tarifhinweise und Quellen.</p></header>
+<p id="intro">Briefe und Postkarten nach Deutschland im Vergleich. Wählen Sie ein Gebiet aus, um Versandarten, weitere Preise und Quellen zu sehen.</p></header>
 <div class="toolbar">
 <label><span id="label">Absendeland oder Postgebiet</span><input id="q" type="search" placeholder="z. B. Grönland oder TAAF" autocomplete="off"></label>
-<label><span id="selection">Tarife anzeigen</span><select id="filter"><option value="">Alle Tarife</option><option value="change">Angekündigte Änderungen</option><option value="check">Prüfung offen</option><option value="ok">Quelle geprüft</option></select></label>
+<label>Sendungsart<select id="kind"><option value="">Brief und Postkarte</option><option value="letter">Brief</option><option value="card">Postkarte</option></select></label>
+<label><span id="selection">Prüfstand</span><select id="filter"><option value="">Alle Tarife</option><option value="change">Angekündigte Änderungen</option><option value="check">Prüfung offen</option><option value="ok">Quelle geprüft</option></select></label>
 <button id="clear" type="button">Zurücksetzen</button>
 </div>
 <div class="meta"><span id="count" role="status">Die Daten werden geladen …</span><span id="stand"></span></div>
-<div class="head" id="head" aria-hidden="true"><span>Absendergebiet</span><span>Brief bis</span><span>Porto</span><span>Hinweis</span></div>
+<div class="head" id="head" aria-hidden="true"><span>Absendergebiet</span><span>Brief</span><span>Postkarte</span></div>
 <div id="items"></div><p id="error" class="error" role="alert"></p>
 <noscript>Bitte aktivieren Sie JavaScript, um die Daten anzuzeigen.</noscript>
-<footer id="foot"><strong>Vor dem Frankieren</strong><p>Das Porto gilt für die angegebene Versandart und Gewichtsstufe. Rückumschläge, Sonderformate, Postkarten und Einschreiben können andere Tarife haben. Bitte prüfen Sie vor dem Versand, ob die Station Sammlerpost annimmt.</p><p>Alle Angaben ohne Gewähr. Korrekturen mit Quellenangabe bitte an <a href="mailto:Hoehne.Fuchstal@t-online.de">Andreas Hoehne</a>.</p></footer>
+<footer id="foot"><strong>Vor dem Frankieren</strong><p>Das Porto gilt für die angegebene Versandart und Gewichtsstufe. Unbestätigte Richtwerte bitte bei der Post prüfen. Rückumschläge, Sonderformate und Einschreiben können andere Tarife haben. Bitte prüfen Sie vor dem Versand, ob die Station Sammlerpost annimmt.</p><p>Alle Angaben ohne Gewähr. Korrekturen mit Quellenangabe bitte an <a href="mailto:Hoehne.Fuchstal@t-online.de">Andreas Hoehne</a>.</p></footer>
 </main>
 <script>
 (()=>{
@@ -114,94 +119,114 @@ function link(box,title,url){
  try{let u=new URL(url);if(u.protocol!=='https:'||u.username||u.password)return;
  let a=mk('a',title+' ↗');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';box.append(a)}catch(e){}
 }
-const args=new URLSearchParams(location.search),monitor=args.get('ansicht')==='monitor';
-let rows=[],news=[],fail=[];
+// Das gemeinsame Polarsortiment und die Ergänzung der ARGE werden getrennt gepflegt.
+const argeOnly=[['Indien','🇮🇳','india']];
+const islands='https://www.falklandstamps.com/img/postal_rates_web.png';
+const ua='https://www.ukrposhta.ua/en/taryfy';
+const cards={
+ 'argentina-europe':[null,'Für die Postkarte liegt keine aktuelle Bestätigung vor. Der ältere Vereinswert weicht vom heutigen Briefpreis ab.',false],
+ aat:['3.50 AUD','Richtwert der australischen Post für Auslandskarten. Die Geltung an den Antarktisstationen bleibt offen.',false,'https://auspost.com.au/personal/sending/letters/sending-internationally'],
+ bat:['1.60 GBP','Luftpost ab BAT. Bei Seepost kostet die Karte 1,00 GBP.',true,islands],
+ brazil:['8.95 BRL','Die gemeinsame Tariftabelle für Briefe und Postkarten nennt in Gruppe 4 den Preis bis 20 g.',true],
+ 'bulgaria-eu':['1.65 EUR','Vorrangige Beförderung laut Vereinsunterlagen. Bitte die Preisstufe für Karten prüfen.',false],
+ chile:['520 CLP','Luftpost laut Vereinsunterlagen. Die amtliche Tabelle führt den internationalen Brief auf.',false],
+ china:['5.00 CNY','Internationale Luftpostkarte ohne Zusatzleistungen.',true,'https://iframe.chinapost.com.cn/en/report/2404/4754-1.htm'],
+ ecuador:[null,'Für internationale Karten liegt kein ausreichend aktueller Beleg vor.',false],
+ 'falkland-islands':['1.60 GBP','Luftpost ab den Falklandinseln. Seepost kostet 1,00 GBP.',true,islands],
+ 'faroe-islands':['37 DKK','Der Vereinswert entspricht der Briefstufe bis 100 g. Eine ausdrückliche Zuordnung für Karten fehlt.',false],
+ finland:['3.00 EUR','Economy. Mit Vorrang kostet die Karte 3,35 EUR.',true],
+ taaf:['2.10 EUR','Der Tarif für die erste Gewichtsstufe umfasst auch Postkarten.',true,null,'2.25 EUR'],
+ greenland:['28 DKK','Vereinsangabe für Europa. Tusass weist die Gewichtsstufe für Briefe aus. Die Einordnung von Karten bleibt offen.',false,null,'31 DKK'],
+ india:['15 INR','Internationale Luftpostkarte nach Deutschland.',true],
+ 'iceland-europe':[null,'Der ältere Wert für Postkarten weicht vom aktuellen Briefpreis ab. Bitte vor Ort erfragen.',false],
+ italy:['1.35 EUR','Vereinsangabe für die Zone 1. Die Post nennt die erste Briefstufe, Karten sind dort nicht gesondert ausgewiesen.',false],
+ japan:['100 JPY','Internationale Luftpostkarte. Für eine Karte per Seepost gelten 90 JPY.',true],
+ canada:['3.65 CAD','Internationales Standardformat. Gegebenenfalls kommen Steuern hinzu.',true],
+ 'south-korea':['430 KRW','Korea Post nennt für die Luftpostkarte 430 KRW und für die Seepostkarte 310 KRW.',true],
+ 'norway-europe':['37 NOK','Kleine Sendung nach Europa im Format „Lite“.',true,'https://www.posten.no/en/sending/sending-abroad/letters-abroad','39 NOK'],
+ 'poland-europe':['10.00 PLN','Vorrangige Postkarte nach Europa.',true],
+ portugal:['1.30 EUR','Standardformat für Postkarten nach Europa, Versand als Correio Normal.',true],
+ 'ross-europe-world':['2.90 NZD','Neuseeländischer Kartentarif bis 10 g und 130 × 235 mm. Annahme und Gültigkeit an der Scott Base bitte klären.',false,'https://www.nzpost.co.nz/about-us/international-may-2026'],
+ romania:['10.00 RON','Internationale Postkarte bis 20 g.',true],
+ russia:['160 RUB','Luftpost laut Vereinsangabe. Vor dem Versand den Tarif und die Postverbindung prüfen.',false],
+ 'south-africa':['14.35 ZAR','Luftpostkarte. Für Seepost gelten 8,73 ZAR.',true],
+ 'south-georgia':['1.25 GBP','Luftpost ab Südgeorgien. Für die Karte per Seepost gelten 0,70 GBP.',true,islands],
+ 'spain-europe':['2.00 EUR','Normgerechte Karte, europäische Zone.',true],
+ sweden:['44 SEK','Mit Briefmarken frankierte Karte nach Deutschland. Onlinepreise können abweichen.',true,'https://www.postnord.se/en/private/preparations/dimensions-and-weights/','48 SEK'],
+ czechia:['48 CZK','Vereinsangabe für EU-Ziele. Der Einzelpreis für die Postkarte muss noch bestätigt werden.',false],
+ 'tristan-da-cunha':['1.00 GBP','Luftpostkarte. Für die Karte per Seepost gelten 0,65 GBP.',true],
+ ukraine:['2.50 USD','Ukrposhta führt internationale Briefe und Postkarten zusammen. Abrechnung vor Ort in Landeswährung.',true,ua],
+ uruguay:['100 UYU','Vereinswert für Zone 6. Für Karten ist die Anwendung des Dokumententarifs noch zu bestätigen.',false],
+ 'united-states':['1.75 USD','Internationale Standardpostkarte mit einer Global-Forever-Marke.',true]
+};
+notes.india='Luftpostbrief nach Deutschland bis 10 g. Für schwerere Briefe gilt eine andere Tarifstufe.';
+let rows=[],fail=[];
 function rateRows(data){
  let byId=new Map(data.rates.map(r=>[r.id,r]));
- rows=countries.map(([name,flag,id])=>{
+ rows=[...countries,...argeOnly].map(([name,flag,id])=>{
  let r={...byId.get(id)};
- // Lokale redaktionelle Korrektur ausschließlich für den veralteten Datensatz.
  if(id==='argentina-europe'&&r.standard==='10,900 ARS'&&r.manual_verified_at<='2026-12-14'){r.standard='11,600 ARS';r.manual_verified_at='2026-12-14';}
  if(id==='bat'&&r.standard==='0.86 GBP'&&(!r.manual_verified_at||r.manual_verified_at<='2026-12-14')){
- Object.assign(r,{standard:'1.70 GBP',weight_g:20,status:'verified',source_url:'https://www.falklandstamps.com/img/postal_rates_web.png',manual_verified_at:'2026-12-14'});}
+ Object.assign(r,{standard:'1.70 GBP',weight_g:20,status:'verified',source_url:islands,manual_verified_at:'2026-12-14'});}
+ if(id==='ukraine'&&r.standard==='5.40 UAH'&&(!r.manual_verified_at||r.manual_verified_at<='2026-12-14')){
+ Object.assign(r,{standard:'2.50 USD',weight_g:50,status:'verified',source_url:ua,manual_verified_at:'2026-12-14'});
+ notes.ukraine='Internationale Dokumentensendung bis 50 g. Tarif in US-Dollar, vor Ort in Landeswährung zahlbar.';}
  let plan=!!(fmt(r.scheduled_from)&&r.scheduled_standard),future=plan&&today<r.scheduled_from,started=plan&&!future;
  let vals=[['',started?r.scheduled_standard:r.standard],['Sparversand',r.economy],['Vorrang',r.priority]].filter(v=>v[1]);
  let ok=!!(vals.length&&r.status==='verified'&&!started&&r.source_url&&!(id==='argentina-europe'&&r.standard==='10,900 ARS'));
- return {name,flag,id,r,vals,ok,future,started,key:norm([name,id,notes[id],...vals.map(v=>v[1])].join(' '))};
+ const [base,info,verified,src,next]=cards[id],after=!!next&&today>='2027-01-01',card=after?next:base;
+ return {name,flag,id,r,vals,ok,future,started,card,info,cardOK:verified&&!after,source:src||r.source_url,next:after?null:next,after,key:norm([name,id,notes[id],card,...vals.map(v=>v[1])].join(' '))};
  }).sort((a,b)=>a.name.localeCompare(b.name,'de'));
- $('stand').textContent=fmt(data.updated_at)?'Tarifdaten vom '+fmt(data.updated_at):'';
+ $('stand').textContent=(fmt(data.updated_at)?'Briefdaten '+fmt(data.updated_at)+'  ·  ':'')+'Kartenabgleich 14.12.2026';
 }
-function rateCard({name,id,flag,r,ok,future,started,vals}){
- let d=mk('details'),s=mk('summary'),n=mk('span',null,'name'),f=mk('span',flag,'flag');f.setAttribute('aria-hidden','true');n.append(f,mk('span',name));
- let w=r.weight_g?String(r.weight_g).replace('.',',')+' g':id==='norway-europe'?'Format Lite':'offen',price=mk('span',null,'price'),status=mk('span',null,'status');
- vals.forEach(([kind,value])=>{if(kind)price.append(mk('small',kind));price.append(mk('strong',cash(value)))});
- if(!vals.length)price.textContent='Offen';
- if(future){status.append(mk('span','Ab '+fmt(r.scheduled_from),'later'),mk('span',cash(r.scheduled_standard),'later'))}
- if(!future||!ok)status.append(mk('span',ok?'Quelle geprüft':started?'Seit '+fmt(r.scheduled_from)+' vorgesehen':'Prüfung offen',ok?'':'warn'));
- s.append(n,mk('span',w,'weight'),price,status);let body=mk('div',null,'more');
- if(!ok)body.append(mk('strong','Nicht abschließend verifiziert','warn'));
- body.append(mk('p',id==='argentina-europe'&&ok?'Einfacher Auslandsbrief nach Europa.':notes[id]));
- if(started)body.append(mk('p','Der angekündigte Betrag wird ab dem vorgesehenen Termin angezeigt. Bitte die tatsächliche Umstellung prüfen.'));
- if(r.manual_verified_at&&!started)body.append(mk('small','Letzter Quellenabgleich am '+fmt(r.manual_verified_at)));
- if(r.source_url)link(body,started?'Bisherige Tarifquelle':'Tarifquelle',r.source_url);else body.append(mk('p','Keine Tarifquelle hinterlegt.'));
- if(started||future)link(body,'Tarifankündigung',r.scheduled_source_url);
+const showsLetter=()=>$('kind').value!=='card',showsCard=()=>$('kind').value!=='letter';
+function rateCard({name,id,flag,r,ok,future,started,vals,card,info,cardOK,source,next,after}){
+ let d=mk('details'),s=mk('summary'),n=mk('span',null,'name'),f=mk('span',flag,'flag');f.setAttribute('aria-hidden','true');n.append(f,mk('span',name));s.append(n);
+ let body=mk('div',null,'more');
+ function cell(label,values,isOK,change,day,passed){
+  let c=mk('span',null,'price');c.append(mk('small',label,'unit'));
+  values.forEach(([kind,value])=>{if(kind)c.append(mk('small',kind));c.append(mk('strong',cash(value)))});
+  if(!values.length)c.append(mk('strong','Offen','warn'));
+  if(!isOK&&values.length)c.append(mk('small',passed?'Umstellung prüfen':'Richtwert · prüfen','warn'));
+  if(change)c.append(mk('small','Ab '+day+' · '+cash(change),'later'));
+  s.append(c);
+ }
+ if(showsLetter()){
+ let w=r.weight_g?'bis '+String(r.weight_g).replace('.',',')+' g':id==='norway-europe'?'Format Lite':'Gewicht offen';
+ cell('Brief · '+w,vals,ok,future?r.scheduled_standard:null,fmt(r.scheduled_from),started);
+ let a=mk('div');a.append(mk('strong','Brief · '+(ok?'Quelle geprüft':'Nicht abschließend verifiziert'),ok?'':'warn'));
+ a.append(mk('p',id==='argentina-europe'&&ok?'Einfacher Auslandsbrief nach Europa.':notes[id]));
+ if(started)a.append(mk('p','Der angekündigte Betrag wird ab dem vorgesehenen Termin angezeigt. Bitte die tatsächliche Umstellung prüfen.'));
+ if(r.manual_verified_at&&!started)a.append(mk('small','Quellenabgleich am '+fmt(r.manual_verified_at)));
+ if(r.source_url)link(a,started?'Bisherige Tarifquelle':'Brieftarif',r.source_url);
+ if(started||future)link(a,'Tarifankündigung',r.scheduled_source_url);
+ body.append(a);
+ }
+ if(showsCard()){
+ cell('Postkarte',card?[['',card]]:[],cardOK,next,'01.01.2027',after);
+ let a=mk('div');a.append(mk('strong','Postkarte · '+(cardOK?'Quelle geprüft':'Nicht abschließend verifiziert'),cardOK?'':'warn'),mk('p',info));
+ if(source)link(a,cardOK?'Tarif der Post':'Zum Abgleich',source);
+ if((next||after)&&r.scheduled_from==='2027-01-01')link(a,'Preisübersicht 2027',r.scheduled_source_url);
+ if(id==='sweden'||id==='portugal')link(a,'Preistabelle',r.source_url);
+ body.append(a);
+ }
  d.append(s,body);return d
 }
-const arge='https://www.arge-polarphilatelie.de/';
-const editorial=[
- ['2027-05-22','Vereinsleben','Mitgliederversammlung in Mülheim an der Ruhr','Am 22. Mai ist ab 13.30 Uhr Zeit für den Tausch. Die Mitgliederversammlung beginnt um 15 Uhr in der VereinBar, Zeppelinstraße 286. Im Anschluss ist eine Vereinsauktion geplant. Am 21. und 22. Mai ist die ARGE auf der Ruhrphila vertreten.',arge+'verein-ruhrposta2027.htm','Vereinsankündigung'],
- ['2027-01','Briefmarken','TAAF kündigen die Januarausgaben an','Zu den angekündigten Motiven gehören die Antarktische Sturmschwalbe und ein Lavastrom auf der Insel Amsterdam. Ein Dreierstreifen widmet sich dem Tauchen unter extremen Bedingungen.',arge+'aktuell-antarktis27.htm','Ausgaben ansehen'],
- ['2026-11-18','Briefmarken','Eselspinguine auf Südgeorgien','Vier Einzelwerte und ein Block zeigen den Eselspinguin. Für die Suche in englischen Katalogen hilft der Artname „Gentoo Penguin“.',arge+'aktuell-antarktis26.htm','Ausgaben ansehen'],
- ['2026-11-12','Briefmarken','70 Jahre Halley-Station','Die Jubiläumsausgabe des Britischen Antarktis-Territoriums erinnert an die Gründung der Forschungsstation im Jahr 1956. ','https://www.falklandstamps.com/british-antarctic-territory-70th-anniversary-halley-base-z-1956-2026.irc','Ausgabe beim Postdienst'],
- ['2026-11-06','Briefmarken','Grönland zwischen Alltag und Weihnachten','Die vierte Folge der Reihe „Helden des Alltags“ würdigt Nuka Carmen Bisgard und Josef Tarrak-Petrussen. Zum selben Termin erschienen zwei Weihnachtsmarken.',arge+'aktuell-arktis26.htm','Grönlands Ausgaben'],
- ['2026-11-04','Briefmarken','Ross Dependency zeigt die Unterwasserwelt','Vier Briefmarken und ein Block widmen sich dem Leben unter der Wasseroberfläche. Zu den vier Nennwerten gehört eine Marke zu 4,90 NZD.','https://collectables.nzpost.co.nz/shop-collectables/stamps/ross-dependency-stamps/','Ausgabe bei der neuseeländischen Post'],
- ['2026-04-11','Vereinsleben','Treffen in der Philatelistischen Bibliothek Hamburg','Drei Mitglieder, die selbst in der Antarktis überwintert haben, waren unter den 13 Teilnehmenden. Der zum Treffen herausgegebene Plusbrief zur Georg-Forster-Station ist vergriffen.',arge+'hamburg2026.htm','Rückblick der ARGE']
-];
-function reports(items){
- news=editorial.slice();
- for(let {name,r,future,started,vals} of rows){
- if(!future&&!started)continue;
- news.push([r.scheduled_from,'Porto',name+' · '+cash(r.scheduled_standard),'Für den einfachen Brief nach Deutschland '+(future?'ist dieser Betrag angekündigt. Bis zur Umstellung gilt laut Tarifübersicht '+cash(r.standard)+'.':'war dieser Betrag angekündigt. Bitte die Gültigkeit vor dem Versand prüfen.'),r.scheduled_source_url,'Tarifankündigung']);
- }
- const terms=[[/\b(antarc|antark|antarctique|südpol|south pole)/i,'Antarktis'],[/\b(arctic|arktis|arktisch|arctique|north pole|nordpol)/i,'Arktis'],[/\b(ross dependency|rossmeer)/i,'Ross Dependency'],[/\b(taaf|terres australes)/i,'Französische Süd- und Antarktisgebiete'],[/\b(svalbard|spitsbergen|spitzbergen)/i,'Spitzbergen'],[/\b(grönland|greenland|groenland|kalaallit)/i,'Grönland'],[/\b(falkland|malvinas)/i,'Falklandinseln'],[/\b(south georgia|südgeorgien)/i,'Südgeorgien'],[/\b(polarstern|neumayer|polarpost|polar mail|polar philately)/i,'Polarforschung und Polarpost']];
- const sources=new Set(["alandstamps.com", "assets.post.at", "canadianstampnews.com", "collectables.auspost.com.au", "en.posta.si", "en.stamps.fo", "jerseystamps.com", "pasts.lv", "shop.deutschepost.de", "www.correos.es", "www.guernseystamps.com", "www.iompost.com", "www.lecarredencre.fr", "www.maltapost.com", "www.philatelie.li", "www.philotelismos.gr", "www.post.ch", "www.post.lt", "www.posti.fi", "www.postphilately.lu", "www.royalmail.com", "www.singpost.com"]);
- let seen=new Set(news.map(n=>n[4]));
- for(let i of items){
- const match=terms.find(([pattern])=>pattern.test([i.title,i.summary].join(' ')));
- if(!match||!i.url||seen.has(i.url)||!/^https:\/\//i.test(i.url))continue;
- try{if(!sources.has(new URL(i.url).hostname))continue}catch(e){continue}
- seen.add(i.url);let stamp=(i.first_seen||'').slice(0,10),kind=({'Sonderstempel':'Sonderstempel','New stamps':'Briefmarken','Poststellen':'Poststellen'})[i.category]||'Philatelie';
- news.push([stamp,'Quellenfund',match[1]+' · '+kind,'Automatisch erkannter Hinweis. Das Datum bezeichnet den Fund. Bitte prüfen Sie Anlass und Ausgabetag in der Originalquelle.'+(i.pdf_page&&Number.isInteger(i.pdf_page)?' Siehe Seite '+i.pdf_page+'.':''),i.url,'Originalquelle']);
- }
- news.sort((a,b)=>b[0].localeCompare(a[0]));
-}
-function article([date,kind,name,info,url,label]){
- const n=mk('article',null,'news'),when=date.length===7?new Date(date+'-01T12:00:00Z').toLocaleDateString('de-DE',{month:'long',year:'numeric'}):fmt(date);
- n.append(mk('span',kind,'kind'),mk('span',(kind==='Porto'?'Stichtag · ':kind==='Quellenfund'?'Gefunden · ':date>today?'Vorschau · ':'')+when,'date'),mk('h2',name),mk('p',info));
- if(url)link(n,label,url);
- return n
-}
 function render(){
- let q=norm($('q').value.trim()),f=$('filter').value,list=monitor?news:rows,shown=monitor?list.filter(n=>(!f||n[1]===f)&&norm(n.slice(0,4).join(' ')).includes(q)):list.filter(x=>x.key.includes(q)&&(!f||(f==='change'?x.future:f==='ok'?x.ok:!x.ok)));
- $('count').textContent=shown.length+' von '+list.length+(monitor?' Meldungen':' Postgebieten');
- $('items').replaceChildren(...shown.map(monitor?article:rateCard));
- if(!shown.length)$('items').append(mk('p',list.length?'Keine passenden Einträge. Bitte ändern Sie die Suche oder den Filter.':'Derzeit sind keine Einträge verfügbar.','empty'));
- $('head').hidden=monitor||!shown.length;
+ let q=norm($('q').value.trim()),f=$('filter').value,l=showsLetter(),c=showsCard();
+ let shown=rows.filter(x=>x.key.includes(q)&&(!f||(f==='change'?l&&x.future||c&&x.next:f==='ok'?(!l||x.ok)&&(!c||x.cardOK):l&&!x.ok||c&&!x.cardOK)));
+ $('count').textContent=shown.length+' von '+rows.length+' Postgebieten';
+ $('head').replaceChildren(mk('span','Absendergebiet'),...(l?[mk('span','Brief')]:[]),...(c?[mk('span','Postkarte')]:[]));
+ document.body.classList.toggle('one',!l||!c);
+ $('items').replaceChildren(...shown.map(rateCard));
+ if(!shown.length)$('items').append(mk('p','Keine passenden Einträge. Bitte ändern Sie die Suche oder den Filter.','empty'));
+ $('head').hidden=!shown.length;
 }
-if(monitor){
- document.querySelector('h1').textContent='Polarphilatelie-Monitor';document.title='Polarphilatelie-Monitor · ARGE Polarphilatelie';
- $('label').textContent='Thema oder Gebiet';$('q').placeholder='z. B. Halley oder TAAF';$('intro').textContent='Neuerscheinungen, Portowechsel und Termine der Arbeitsgemeinschaft. Die Liste ist nach Ausgabe-, Veranstaltungs- und Tarifdaten sortiert.';
- $('selection').textContent='Rubrik';$('filter').replaceChildren(...['Alle Meldungen','Briefmarken','Porto','Vereinsleben','Quellenfund'].map((l,i)=>new Option(l,i?l:'')));
- $('head').hidden=true;$('foot').textContent='Die Redaktion wählt Ausgaben und Vereinstermine aus. Tarifmeldungen stammen aus der Portoliste. Automatische Quellenfunde sind ungeprüft und werden gesondert gekennzeichnet. Die Übersicht erhebt keinen Anspruch auf Vollständigkeit.';
-}
-$('q').addEventListener('input',render);$('filter').addEventListener('change',render);
-$('clear').onclick=()=>{$('filter').value='';$('q').value='';render();$('q').focus()};
-const read=r=>{if(!r.ok)throw Error();return r.json()};
-Promise.allSettled([fetch('../../postage/rates.json',{cache:'no-store'}).then(read),monitor?fetch('../../data/items.json',{cache:'no-store'}).then(read):Promise.resolve([])]).then(([tar,feed])=>{
- if(Array.isArray(tar.value?.rates))rateRows(tar.value);else fail.push('Die Tarifdaten konnten nicht geladen werden.');
- if(monitor){if(!Array.isArray(feed.value))fail.push('Die automatische Quellensuche ist vorübergehend nicht verfügbar.');reports(Array.isArray(feed.value)?feed.value:[]);$('stand').textContent='Redaktionsstand 14.12.2026'}
- $('error').textContent=fail.join(' ');render();
-}).catch(()=>{$('count').textContent='Die Daten konnten nicht verarbeitet werden. Bitte versuchen Sie es später erneut.'});
+$('q').addEventListener('input',render);$('filter').addEventListener('change',render);$('kind').addEventListener('change',render);
+$('clear').onclick=()=>{$('filter').value='';$('kind').value='';$('q').value='';render();$('q').focus()};
+fetch('../../postage/rates.json',{cache:'no-store'}).then(x=>{if(!x.ok)throw Error();return x.json()}).then(t=>{
+ if(!Array.isArray(t.rates))throw Error();rateRows(t);render();
+}).catch(()=>{$('count').textContent='Die Daten konnten nicht geladen werden. Bitte versuchen Sie es später erneut.'});
 function resize(){if(window.parent!==window)parent.postMessage({type:'ARGE_POSTAGE_HEIGHT',height:Math.ceil(document.body.getBoundingClientRect().height)+6},'*')}
 if(typeof ResizeObserver!=='undefined')new ResizeObserver(resize).observe(document.body);
 window.addEventListener('load',resize);
