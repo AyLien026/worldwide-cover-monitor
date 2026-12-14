@@ -64,16 +64,26 @@
     "findings": 0
   },
   "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-404/stamp-bulletin-404.pdf": {
-    "checked": "2026-12-01T21:32:07+00:00",
-    "version": 1,
-    "status": "error",
-    "error": "cryptography>=3.1 is required for AES algorithm"
+    "checked": "2026-12-14T10:02:23+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "3b1f8fd663f4d8e63950aae0dac73daff19cabb1372dc4cb667c98550f0de25c",
+    "status": "ok",
+    "pages_read": 24,
+    "total_pages": 24,
+    "findings": 1
   },
   "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-403/stamp-bulletin-403.pdf": {
-    "checked": "2026-12-01T21:32:07+00:00",
-    "version": 1,
-    "status": "error",
-    "error": "cryptography>=3.1 is required for AES algorithm"
+    "checked": "2026-12-14T10:02:23+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "b07947c0f683bc67c18d6b8d759325442ccbe82f9f745aedaad610e368596d68",
+    "status": "ok",
+    "pages_read": 32,
+    "total_pages": 32,
+    "findings": 0
   },
   "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-402/stamp-bulletin-402.pdf": {
     "checked": "2026-12-01T21:36:59+00:00",
