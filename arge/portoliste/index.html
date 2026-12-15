@@ -77,7 +77,7 @@ const countries=[
 const notes={
 'argentina-europe':'Einfacher Auslandsbrief nach Europa, ohne Einschreiben. Die ARGE-Liste und die Tarifseite nennen unterschiedliche Preise. Bitte vor dem Versand abgleichen.',
 aat:'Aus dem australischen Auslandstarif abgeleitet. Die Anwendung auf Briefe aus den australischen Antarktisgebieten ist offen.',
-bat:'Luftpostbrief aus dem Britischen Antarktis-Territorium. In der Preistabelle gilt die Spalte BAT.',
+bat:'Letzter separat dokumentierter BAT-Tarif (2025): 0,86 GBP bis 20 g. Die Tariferhöhung der Falklandinseln 2026 ist nicht ohne Weiteres auf BAT übertragbar. Aktuelle Bestätigung für BAT steht aus.',
 brazil:'Internationaler Brief in die Ländergruppe 4.',
 'bulgaria-eu':'Preis für einen einfachen Brief in die EU. Bitte die Zuordnung im Preisrechner prüfen.',
 chile:'Auslandsbrief per Luftpost nach Deutschland. Für Post von einer Station ist der Beförderungsweg zu klären.',
@@ -97,7 +97,7 @@ canada:'Standardformat für internationale Briefe, gegebenenfalls zuzüglich Ste
 'poland-europe':'Vorrangiger Auslandsbrief nach Europa ohne Einschreiben.',
 portugal:'Standardbrief mit Dokumenten nach Europa. Für andere Formate und Waren gelten andere Preise.',
 'ross-europe-world':'Vom neuseeländischen Auslandstarif abgeleitet. Die Annahme durch Scott Base und die Gültigkeit der Frankatur bitte vorab klären.',
-romania:'Vorrangiger Auslandsbrief im Standardformat ohne Einschreiben.',
+romania:'Vorrangiger Auslandsbrief im Standardformat ohne Einschreiben. Ab 01.01.2027 kostet der standardisierte Brief bis 100 g 18,00 RON; nicht standardisierte Formate 19,00 RON.',
 russia:'Mit Briefmarken frankierter Brief. Bitte die aktuelle Beförderungsmöglichkeit nach Deutschland prüfen.',
 'south-africa':'Kleiner Luftpostbrief nach Deutschland.',
 'south-georgia':'Luftpostbrief aus Südgeorgien und den Südlichen Sandwichinseln. Die Südlichen Shetlandinseln gehören zu einem anderen Postgebiet.',
@@ -105,7 +105,7 @@ russia:'Mit Briefmarken frankierter Brief. Bitte die aktuelle Beförderungsmögl
 sweden:'Frankierter Auslandsbrief. Für Europa und die übrige Welt gilt derselbe Tarif.',
 czechia:'Gewöhnliche Sendung in ein EU-Land.',
 'tristan-da-cunha':'Luftpostbrief über 10 bis 20 g. Bis 10 g gilt eine eigene Preisstufe.',
-ukraine:'Zum genannten Betrag fehlen verlässliche Angaben zu Zielland, Gewicht und Versandart. Bitte vor dem Frankieren direkt bei der Post nachfragen.',
+ukraine:'Internationaler Standardbrief bis 50 g. Tarif in US-Dollar, vor Ort in Landeswährung zum NBU-Wechselkurs zahlbar.',
 uruguay:'Einfacher Brief nach Deutschland in der Tarifgruppe 6.',
 'united-states':'Eine US-Unze entspricht rund 28,35 g. Für das Ausland gilt die Global-Forever-Marke.'
 };
@@ -126,15 +126,15 @@ const ua='https://www.ukrposhta.ua/en/taryfy';
 const cards={
  'argentina-europe':[null,'Für die Postkarte liegt keine aktuelle Bestätigung vor. Der ältere Vereinswert weicht vom heutigen Briefpreis ab.',false],
  aat:['3.50 AUD','Richtwert der australischen Post für Auslandskarten. Die Geltung an den Antarktisstationen bleibt offen.',false,'https://auspost.com.au/personal/sending/letters/sending-internationally'],
- bat:['1.60 GBP','Luftpost ab BAT. Bei Seepost kostet die Karte 1,00 GBP.',true,islands],
+ bat:['0.80 GBP','Letzter separat dokumentierter BAT-Tarif (2025). Bitte aktuelle Gültigkeit bestätigen; nicht mit den Falklandinseln gleichsetzen.',false,'https://www.britishantarcticterritory.org.uk/about/gazette/gazette-2025/'],
  brazil:['8.95 BRL','Die gemeinsame Tariftabelle für Briefe und Postkarten nennt in Gruppe 4 den Preis bis 20 g.',true],
  'bulgaria-eu':['1.65 EUR','Vorrangige Beförderung laut Vereinsunterlagen. Bitte die Preisstufe für Karten prüfen.',false],
  chile:['520 CLP','Luftpost laut Vereinsunterlagen. Die amtliche Tabelle führt den internationalen Brief auf.',false],
  china:['5.00 CNY','Internationale Luftpostkarte ohne Zusatzleistungen.',true,'https://iframe.chinapost.com.cn/en/report/2404/4754-1.htm'],
  ecuador:[null,'Für internationale Karten liegt kein ausreichend aktueller Beleg vor.',false],
- 'falkland-islands':['1.60 GBP','Luftpost ab den Falklandinseln. Seepost kostet 1,00 GBP.',true,islands],
+ 'falkland-islands':['1.60 GBP','Luftpost ab den Falklandinseln. Seepost kostet 1,00 GBP. Amtlicher Tarif ab 01.07.2026.',true,'https://www.gov.fk/legalservices/wp-content/uploads/sites/31/2026/10/Falkland-Islands-Gazette-Supplement-No-9-dated-12-June-2026.pdf'],
  'faroe-islands':['37 DKK','Der Vereinswert entspricht der Briefstufe bis 100 g. Eine ausdrückliche Zuordnung für Karten fehlt.',false],
- finland:['3.00 EUR','Economy. Mit Vorrang kostet die Karte 3,35 EUR.',true],
+ finland:['3.00 EUR','Economy. Mit Vorrang kostet die Karte 3,35 EUR. Beide Tarife gelten bis 20 g und bleiben ab 01.01.2027 unverändert.',true,'https://www.posti.fi/en/sending/letters-and-postcards/letter-price-lists'],
  taaf:['2.10 EUR','Der Tarif für die erste Gewichtsstufe umfasst auch Postkarten.',true,null,'2.25 EUR'],
  greenland:['28 DKK','Vereinsangabe für Europa. Tusass weist die Gewichtsstufe für Briefe aus. Die Einordnung von Karten bleibt offen.',false,null,'31 DKK'],
  india:['15 INR','Internationale Luftpostkarte nach Deutschland.',true],
@@ -147,15 +147,15 @@ const cards={
  'poland-europe':['10.00 PLN','Vorrangige Postkarte nach Europa.',true],
  portugal:['1.30 EUR','Standardformat für Postkarten nach Europa, Versand als Correio Normal.',true],
  'ross-europe-world':['2.90 NZD','Neuseeländischer Kartentarif bis 10 g und 130 × 235 mm. Annahme und Gültigkeit an der Scott Base bitte klären.',false,'https://www.nzpost.co.nz/about-us/international-may-2026'],
- romania:['10.00 RON','Internationale Postkarte bis 20 g.',true],
+ romania:['10.00 RON','Internationale Postkarte bis 20 g; ab 01.01.2027 unverändert.',true,'https://www.posta-romana.ro/cnpr-data/_editor/files/01.%20TARIFE%20UNIVERSALE%20INTERNE%20%C8%98I%20INTERNA%C8%9AIONALE_01.03.2026(2)%20(1)(1).pdf'],
  russia:['160 RUB','Luftpost laut Vereinsangabe. Vor dem Versand den Tarif und die Postverbindung prüfen.',false],
  'south-africa':['14.35 ZAR','Luftpostkarte. Für Seepost gelten 8,73 ZAR.',true],
  'south-georgia':['1.25 GBP','Luftpost ab Südgeorgien. Für die Karte per Seepost gelten 0,70 GBP.',true,islands],
  'spain-europe':['2.00 EUR','Normgerechte Karte, europäische Zone.',true],
- sweden:['44 SEK','Mit Briefmarken frankierte Karte nach Deutschland. Onlinepreise können abweichen.',true,'https://www.postnord.se/en/private/preparations/dimensions-and-weights/','48 SEK'],
+ sweden:['44 SEK','Mit Briefmarken frankierte Karte nach Deutschland. Der Dienst Riktiga Vykort (49 SEK ab 2027) ist eine digital bestellte, von PostNord gedruckte Karte und kein normaler Frankaturtarif.',true,'https://www.postnord.se/en/private/preparations/dimensions-and-weights/','48 SEK'],
  czechia:['48 CZK','Vereinsangabe für EU-Ziele. Der Einzelpreis für die Postkarte muss noch bestätigt werden.',false],
  'tristan-da-cunha':['1.00 GBP','Luftpostkarte. Für die Karte per Seepost gelten 0,65 GBP.',true],
- ukraine:['2.50 USD','Ukrposhta führt internationale Briefe und Postkarten zusammen. Abrechnung vor Ort in Landeswährung.',true,ua],
+ ukraine:['1.00 USD','Internationale Standardpostkarte bis 20 g. Abrechnung vor Ort in Landeswährung zum NBU-Wechselkurs.',true,ua],
  uruguay:['100 UYU','Vereinswert für Zone 6. Für Karten ist die Anwendung des Dokumententarifs noch zu bestätigen.',false],
  'united-states':['1.75 USD','Internationale Standardpostkarte mit einer Global-Forever-Marke.',true]
 };
@@ -166,8 +166,7 @@ function rateRows(data){
  rows=[...countries,...argeOnly].map(([name,flag,id])=>{
  let r={...byId.get(id)};
  if(id==='argentina-europe'&&r.standard==='10,900 ARS'&&r.manual_verified_at<='2026-12-14'){r.standard='11,600 ARS';r.manual_verified_at='2026-12-14';}
- if(id==='bat'&&r.standard==='0.86 GBP'&&(!r.manual_verified_at||r.manual_verified_at<='2026-12-14')){
- Object.assign(r,{standard:'1.70 GBP',weight_g:20,status:'verified',source_url:islands,manual_verified_at:'2026-12-14'});}
+ if(id==='bat'){r.status='unverified';}
  if(id==='ukraine'&&r.standard==='5.40 UAH'&&(!r.manual_verified_at||r.manual_verified_at<='2026-12-14')){
  Object.assign(r,{standard:'2.50 USD',weight_g:50,status:'verified',source_url:ua,manual_verified_at:'2026-12-14'});
  notes.ukraine='Internationale Dokumentensendung bis 50 g. Tarif in US-Dollar, vor Ort in Landeswährung zahlbar.';}
@@ -177,7 +176,7 @@ function rateRows(data){
  const [base,info,verified,src,next]=cards[id],after=!!next&&today>='2027-01-01',card=after?next:base;
  return {name,flag,id,r,vals,ok,future,started,card,info,cardOK:verified&&!after,source:src||r.source_url,next:after?null:next,after,key:norm([name,id,notes[id],card,...vals.map(v=>v[1])].join(' '))};
  }).sort((a,b)=>a.name.localeCompare(b.name,'de'));
- $('stand').textContent=(fmt(data.updated_at)?'Briefdaten '+fmt(data.updated_at)+'  ·  ':'')+'Kartenabgleich 14.12.2026';
+ $('stand').textContent=(fmt(data.updated_at)?'Briefdaten '+fmt(data.updated_at)+'  ·  ':'')+'Kartenabgleich 15.12.2026';
 }
 const showsLetter=()=>$('kind').value!=='card',showsCard=()=>$('kind').value!=='letter';
 function rateCard({name,id,flag,r,ok,future,started,vals,card,info,cardOK,source,next,after}){
@@ -203,7 +202,7 @@ function rateCard({name,id,flag,r,ok,future,started,vals,card,info,cardOK,source
  body.append(a);
  }
  if(showsCard()){
- cell('Postkarte',card?[['',card]]:[],cardOK,next,'01.01.2027',after);
+ cell('Postkarte',id==='finland'?[['Sparversand',card],['Vorrang','3.35 EUR']]:card?[['',card]]:[],cardOK,next,'01.01.2027',after);
  let a=mk('div');a.append(mk('strong','Postkarte · '+(cardOK?'Quelle geprüft':'Nicht abschließend verifiziert'),cardOK?'':'warn'),mk('p',info));
  if(source)link(a,cardOK?'Tarif der Post':'Zum Abgleich',source);
  if((next||after)&&r.scheduled_from==='2027-01-01')link(a,'Preisübersicht 2027',r.scheduled_source_url);
