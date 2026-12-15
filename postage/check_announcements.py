@@ -17,8 +17,8 @@ from pdf_reader import extract_pages, MAX_BYTES
 BASE = Path(__file__).parent
 AGENT = "WorldwideCoversPostageWatcher/2.0 (+https://www.worldwidecovers.com/)"
 PRICE = re.compile(r"preis|porto|tarif|entgelt|postage|prices?|rates?|timbre|affranchissement|franqueo|tarifa|pre[cç]o|tariff[ae]|francoboll|portotakst|postavgift|portoänder|verdskr[aá]|cenn[ií]k|cenik|邮资|郵便料金|우편요금", re.I)
-CHANGE = re.compile(r"anpass|änder|erhöh|neu[e nrs]*|gültig|ab\s+\d|effective|chang|increas|revis|new\b|from\s+\d|nouve|nuev|hausse|augmentation|modific|vig[eo]r|ajust|aument|actualiz|nuov|aggiorn|ændr|ändr|ny[a e]?\b|från|fra\s+\d|zmian|改定|変更|调整|변경", re.I)
-MAIL = re.compile(r"brief|post|letter|mail|courrier|lettre|timbre|carta|correspond|document|stamp|franqueo|francoboll|brev|listovn|邮|郵便|우편", re.I)
+CHANGE = re.compile(r"anpass|änder|erhöh|neu[e nrs]*|gültig|ab\s+\d|effective|chang|increas|revis|new\b|from\s+\d|nouve|nuev|hausse|augmentation|modific|vig[eo]r|ajust|aument|actualiz|nuov|aggiorn|ændr|ändr|ny[a e]?\b|från|fra\s+\d|zmian|改定|変更|调整|변경|tarife?\s+noi|noil[eo]r?\s+tarif|valabil|[îi]ncep[âa]nd|[îi]n\s+vigoare|major[aă]|scumpir", re.I)
+MAIL = re.compile(r"brief|post|letter|mail|courrier|lettre|timbre|carta|correspond|document|stamp|franqueo|francoboll|brev|listovn|邮|郵便|우편|po[șşs]t|coresponden|scrisor|plicur", re.I)
 
 class Page(HTMLParser):
     def __init__(self):
@@ -39,12 +39,16 @@ class Page(HTMLParser):
             self.parts.append(data)
             if self.anchor: self.anchor[1].append(data)
 
+def contains_year(text, year):
+    # Dates in PDF filenames often use underscores, not word boundaries.
+    return bool(re.search(r"(?<!\d)" + str(year) + r"(?!\d)", text))
+
 def candidate(text, year):
     return bool(PRICE.search(text) and CHANGE.search(text) and MAIL.search(text)
-                and re.search(r"\b(?:" + str(year) + "|" + str(year+1) + r")\b", text))
+                and (contains_year(text, year) or contains_year(text, year + 1)))
 
 def fetch(url):
-    request = Request(url, headers={"User-Agent": AGENT, "Accept-Language":"de,en,fr,it,es,pt"})
+    request = Request(url, headers={"User-Agent": AGENT, "Accept-Language":"de,en,fr,it,es,pt,ro"})
     with urlopen(request, timeout=15) as response:
         body = response.read(MAX_BYTES + 1)
         kind = response.headers.get("Content-Type","").lower()
@@ -79,6 +83,7 @@ def scan(entry, year, hosts, follow=True):
                     if len(findings)>=3: break
             if len(findings)>=3: break
         if follow:
+            ranked_links = {}
             for href, label in anchors:
                 dest = urldefrag(urljoin(final, href))[0]
                 parsed = urlsplit(dest)
@@ -86,8 +91,14 @@ def scan(entry, year, hosts, follow=True):
                 context = label + " " + dest
                 if candidate(context, year) or (PRICE.search(context) and
                      (CHANGE.search(context) or ".pdf" in context.lower())):
-                    links.append((dest,countries))
-            links = links[:6]
+                    # Prefer forthcoming tariff sheets over older links/navigation,
+                    # keeping the existing per-source limit to bound network work.
+                    rank = (contains_year(context, year + 1), candidate(context, year),
+                            contains_year(context, year), ".pdf" in context.lower())
+                    if dest not in ranked_links or rank > ranked_links[dest]:
+                        ranked_links[dest] = rank
+            links = [(dest, countries) for dest in
+                     sorted(ranked_links, key=ranked_links.get, reverse=True)[:6]]
         return findings, links, None
     except Exception as exc:
         return [], [], {"url":url,"countries":sorted(countries),"error":type(exc).__name__+": "+str(exc)[:150]}
