@@ -70,5 +70,13 @@
   {
     "country": "Lithuania",
     "url": "https://www.post.lt/lt/pasto-naujienos"
+  },
+  {
+    "country": "Romania",
+    "url": "https://www.posta-romana.ro/a119/termeni-de-utilizare/termeni-si-conditii.html"
+  },
+  {
+    "country": "Romania",
+    "url": "https://www.posta-romana.ro/a321/tarife/scrisori-carti-postale/in-afara-romaniei/corespondenta-internaional.html"
   }
 ]
