@@ -1,12 +1,10 @@
 {
   "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-12-2026.pdf?vs=1&sc_lang=de&hash=7419796FDC98947CE66FCF5AA09B3D4D": {
-    "checked": "2026-12-01T21:32:07+00:00",
-    "version": 1,
-    "digest": "d155c9e99c47fcd15060c7cad4f4e7dc54e6c78130bc72e35f9c9ee2606b562f",
-    "status": "ok",
-    "pages_read": 2,
-    "total_pages": 2,
-    "findings": 0
+    "checked": "2026-12-15T09:39:51+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "status": "error",
+    "error": "The read operation timed out"
   },
   "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-11-2026.pdf?vs=2&sc_lang=de&hash=1149841436B59BFB4685C80DD838CC38": {
     "checked": "2026-12-13T09:22:50+00:00",
@@ -86,9 +84,10 @@
     "findings": 0
   },
   "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-402/stamp-bulletin-402.pdf": {
-    "checked": "2026-12-01T21:36:59+00:00",
-    "version": 2,
-    "ai_model": "",
+    "checked": "2026-12-15T09:39:51+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "dea03b1192121ba459f7b0920ca9a551a461e9dd884e446ace1e24c8f00785ee",
     "status": "ok",
     "pages_read": 20,
