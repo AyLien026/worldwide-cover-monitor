@@ -21,6 +21,10 @@ jobs:
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Queued scans must start at the latest branch head, not an earlier push SHA.
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -36,6 +40,12 @@ jobs:
           git add postage/announcement_report.json
           if ! git diff --cached --quiet; then
             git commit -m 'Weekly postage announcement review report'
-            git pull --rebase
-            git push
+            # Concurrent unrelated commits can arrive between pull and push.
+            for attempt in 1 2 3; do
+              git pull --rebase
+              if git push; then exit 0; fi
+              sleep $((attempt * 2))
+            done
+            echo 'Could not publish review report after three attempts.' >&2
+            exit 1
           fi
