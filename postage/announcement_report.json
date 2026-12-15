@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-15T21:24:20+00:00",
-  "seed_sources": 172,
-  "linked_sources_checked": 44,
+  "checked_at": "2026-12-15T21:29:55+00:00",
+  "seed_sources": 174,
+  "linked_sources_checked": 49,
   "linked_sources_deferred": 0,
   "findings": [
     {
@@ -670,33 +670,6 @@
       "already_linked": false
     },
     {
-      "url": "https://www.tristandc.com/po/postage-rates-2026.php",
-      "countries": [
-        "Tristan da Cunha"
-      ],
-      "excerpt": "﻿ Tristan da Cunha Post Office: Tristan da Cunha Postage Rates 2026 ﻿ Home About Tristan ▼ Visit Tristan ▼ Wild Tristan ▼ Community ▼ Online Store ▼ More... ▼ Take a tour > Tristan da Cunha Post Office Post Office ▼ Handicrafts ▼ Gift Shop ▼ Available Stamps Postcards Maxi cards Sundries Buy Stamps Stamps Archive Coins Table of postage rates from mail from Tristan da Cunha, effective from 1st May 2026. Post Office News Last Withdrawal of 2023 Commemorative Stamp Issues , 6‑Nov‑2026 Stamp issue: ",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
-      "url": "https://www.tristandc.com/po/postage-rates-2026.php",
-      "countries": [
-        "Tristan da Cunha"
-      ],
-      "excerpt": "ail from Tristan da Cunha, effective from 1st May 2026. Post Office News Last Withdrawal of 2023 Commemorative Stamp Issues , 6‑Nov‑2026 Stamp issue: Dogs Part 2 , 29‑Sep‑2026 Stamp issue: 10th Anniversary of the Blue Belt Programme , 9‑Sep‑2026 Stamp issue: Gough Island Meteorological Station Part 1 , 31‑Aug‑2026 Stamp issue: 250th Anniversary of US Declaration of Independence , 26‑Jun‑2026 Withdrawal of 2023 Commemorative Stamps , 19‑May‑2026 More Post Office News ... • Other News ... Other Ne",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
-      "url": "https://www.tristandc.com/po/postage-rates-2026.php",
-      "countries": [
-        "Tristan da Cunha"
-      ],
-      "excerpt": "US Declaration of Independence , 26‑Jun‑2026 Withdrawal of 2023 Commemorative Stamps , 19‑May‑2026 More Post Office News ... • Other News ... Other News ... Tristan da Cunha Postage Rates 2026 Applicable from 1st May 2026 Airmail Letters: - For the first 10g or part thereof 65p - over 10g up to 20g 75p - over 20g up to 30g £1.10 - for each additional 10g or part thereof 35p Postcards: £1.00 Aerogramme: £1.00 Surface Letters: - For the first 20g or part thereof 55p - over 20g up to 100g £1.10 - o",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
       "url": "https://www.correo.com.uy/documents/20182/2118550/Tarifario%2BVentanilla%2Bvigente%2Bdesde%2Bel%2B1%2Bde%2Bnoviembre%2Bde%2B%2B2026.pdf/71495f63-d3e2-4987-9abc-132bf4ab98c1#page=2",
       "countries": [
         "Uruguay"
@@ -823,6 +796,33 @@
       "already_linked": false
     },
     {
+      "url": "https://www.posta-romana.ro/a119/termeni-de-utilizare/termeni-si-conditii.html",
+      "countries": [
+        "Romania"
+      ],
+      "excerpt": "a Rwanda Saint Christopher(St Kitts) San Marino Santa Lucia Senegal Serbia Seychelles Singapore Siria Slovacia Slovenia Spania Statele Unite ale Americii Sudan Suedia Swaziland Tadjikistan Taiwan Tanzania Thailanda Trinidad și Tobago Turcia Ucraina Ungaria Uruguay Uzbekistan Vanuatu Vatican Venezuela Vietnam Yemen Zambia Zimbabwe H. Tarife noi Tarife valabile începând cu 01 ianuarie 2027 Serviciul universal 📄 Anexa 1 – Tariful public al serviciilor poștale (interne și internaționale) - 01.01.202",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.posta-romana.ro/a119/termeni-de-utilizare/termeni-si-conditii.html",
+      "countries": [
+        "Romania"
+      ],
+      "excerpt": "fe valabile începând cu 01 ianuarie 2027 Serviciul universal 📄 Anexa 1 – Tariful public al serviciilor poștale (interne și internaționale) - 01.01.2027 📄 Anexa 5 – Tarife pentru colete internaționale cu greutate până la 10 kg (cu semnătură la destinație) - 01.01.2027 📄 Anexa 5.1 – Tarife pentru colete internaționale cu urmărire, cu greutate până la 10 kg (fără semnătură la destinație) - 01.01.2027 Serviciul neuniversal 📄 Anexa 2 – Tariful public al serviciilor poștale din afara serviciului unive",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.posta-romana.ro/a119/termeni-de-utilizare/termeni-si-conditii.html",
+      "countries": [
+        "Romania"
+      ],
+      "excerpt": " 10 kg (fără semnătură la destinație) - 01.01.2027 Serviciul neuniversal 📄 Anexa 2 – Tariful public al serviciilor poștale din afara serviciului universal - 01.01.2027 📄 Anexa 3 – Tariful public al serviciilor poștale care nu sunt în sfera serviciului universal – Ghișeu Universal - 01.01.2027 📄 Anexa 6 – Tarife pentru colete internaționale peste 10 kg și colete expediate „în număr mare” (cu semnătură la destinație) - 01.01.2027 📄 Anexa 6.1 – Tarife pentru colete internaționale cu urmărire peste ",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
       "url": "https://www.laposte.fr/pp/c/produits-collectionneurs",
       "countries": [
         "Andorra",
@@ -858,7 +858,7 @@
         "Andorra",
         "France"
       ],
-      "excerpt": "Nos engagements sociétaux et environnementaux Applications La Poste Toutes nos applications Restons connectés Linkedin Instagram X Tiktok Facebook Youtube Threads Nos Services Envoyer sans vous déplacer Envois urgents Déménagement, Absence Services Seniors Digiposte L'identité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarif",
+      "excerpt": "es Ajouter au panier Livraison offerte Nouveauté Philantologie Catalogue des monnaies Royales Françaises en 2 tomes éditions Gadoury. 95 ,00€ Prix 95,00€ Ajouter au panier Nouveauté Philantologie Le Franc Les Essais Les Archives Charles X 1824-1830. 59 ,00€ Prix 59,00€ Ajouter au panier Nouveauté Philantologie COB Catalogue de cotation timbres Belgique et colonies 2027 en 2 volumes. 39 ,90€ Prix 39,90€ Ajouter au panier Yvert et Tellier Recharges FUTURA : C50 (x5) 9,90€ Prix barré 9,90€ -10% 8 ,",
       "status": "needs_review",
       "already_linked": false
     },
@@ -868,7 +868,17 @@
         "Andorra",
         "France"
       ],
-      "excerpt": " Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral Grille de tarifs Courrier Grille de tarifs Colis Affiches tarifaires courrier colis Tarifs La Poste 2027 La Poste vous accompagne Aides et contact Les avantages de Mon Compte La Poste Espace sourds et malentendants Emplois et carrières des métiers bancaires Emplois et carrières autres métiers 17Cyber Accédez ici aux d",
+      "excerpt": "s et hors produits marketplace Nos engagements sociétaux et environnementaux Applications La Poste Toutes nos applications Restons connectés Linkedin Instagram X Tiktok Facebook Youtube Threads Nos Services Envoyer sans vous déplacer Envois urgents Déménagement, Absence Services Seniors Digiposte L'identité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs C",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/boutique/c/accessoirescollectionneurs?q=%3Acategory%3Aalbumspourtimbre%3Acategory%3Alivresdecotation%3Acategory%3Aaccessoiresphilateliques%3Acategory%3Alivrespourtimbres",
+      "countries": [
+        "Andorra",
+        "France"
+      ],
+      "excerpt": "ste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral Grille de tarifs Courrier Grille de tarifs Colis Affiches tarifaires courrier colis Tarifs La Poste 2027 La Poste vous accompagne Aides et contact Les avantages de Mon Compte La Poste Espace sourds et malentendants Emplois et carrières des métiers bancaires Emplois et carrières autres mé",
       "status": "needs_review",
       "already_linked": false
     },
@@ -970,6 +980,33 @@
       "excerpt": "Wir verbinden und bewegen alles – flexibel, zuverlässig, Tag für Tag. 3 / 3 Die Liechtensteinische Post AG passt per 1. Januar 2027 die Preise für verschiedene Brief-, Paket- und Post- dienstleistungen an. Die wichtigsten Anpassungen per 1. Januar 2027 Nationale Briefe (FL/CH) • A-Post Standard neu CHF 1.40 (bisher CHF 1.20) • B-Post Standard neu CHF 1.10 (bisher CHF 1.00) • A-Post Plus neu +20 Rp. • Einschreiben neu +20 Rp. Bei A-Post und B-Post wird die Gewichtsstufe «Standard» von bisher 1 bi",
       "status": "needs_review",
       "already_linked": false
+    },
+    {
+      "url": "https://www.posta-romana.ro/cnpr-data/_editor/files/02_ANEXA_-TARIFE_NEUNIVERSALE_INTERNE_SI_INTERNATIONALE_01_01_2027.pdf#page=1",
+      "countries": [
+        "Romania"
+      ],
+      "excerpt": "COMPANIA NAȚIONALĂ POȘTA ROMÂNĂ S.A. Anexa 2 VALABILE ÎNCEPÂND CU 01 ianuarie 2027 TARIFUL PUBLIC AL SERVICIILOR POSTALE DIN AFARA SERVICIULUI UNIVERSAL I. INTERNE RAPID - CLASA EXPRESS Categoria Trepte de greutate standardizate nestandardizate 1 PLIC /COLET Până la 500 g (inclusiv) 18.00 19.50 Peste 500 g până la 1000 g (inclusiv) 19.00 20.50 Tarif/kg sau fracţie de kg 1.70 1.70 SERVICII / OPȚIUNI SUPLIMENTARE 2 Valoare declarată 1.00% 1.00% 3 4.00 4.00 4 Ramburs prin mandat poștal a) tarif fix",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.posta-romana.ro/cnpr-data/_editor/files/03_ANEXA_-TARIFE_NEUNIVERSALE_INTERNE_SI_INTERNATIONALE_01_01_2027.pdf",
+      "countries": [
+        "Romania"
+      ],
+      "excerpt": "Compania Națională Poșta Română S.A. Anexa 3 VALABILE ÎNCEPÂND CU 01 ianuarie 2027 DENUMIREA SERVICIULUI Tarif cu TVA (lei) 1 a) Abonament la o căsuță poștală nominală, pentru persoane fizice și juridice, lunar 40.00 b) Abonament la o căsuță poștală nenominală, pentru persoane fizice și juridic, lunar 50.00 50.00 2 Post-restant (se aplică la serviciile: plic, colet, mandate) 4.00 3 Distribuirea abonamentelor de presă, de fiecare exemplar 0.45 4 5 Tariful de prezentare la vamă – pentru orice trim",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.posta-romana.ro/cnpr-data/_editor/files/09__TARIFE_NEUNIVERSALE_INTERNE_PE_BAZA_DE_CONTRACT_01_01_2027.pdf#page=1",
+      "countries": [
+        "Romania"
+      ],
+      "excerpt": "COMPANIA NAȚIONALĂ POȘTA ROMÂNĂ ANEXA 9 VALABILE ÎNCEPÂND CU 1 IANUARIE 2027 DENUMIREA PRESTAȚIEI Tarif cu TVA (lei) standardizate nestandardizate 1 PUBLICITATE PRIN POȘTĂ - ADRESATĂ Până la 100g 5.00 5.50 Peste 100 până la 500g inclusiv 6.00 6.50 Peste 500 până la 2000g inclusiv 8.00 8.50 2 până la 50 grame, inclusiv 0.20 0.30 0.60 0.90 nu se aplică Peste 50 de grame până la 100 grame, inclusiv 0.40 0.50 0.80 1.40 nu se aplică Peste 100 grame până la 500 grame, inclusiv 0.80 0.90 1.40 1.90 nu s",
+      "status": "needs_review",
+      "already_linked": false
     }
   ],
   "unavailable": [
@@ -981,11 +1018,25 @@
       "error": "URLError: <urlopen error timed out>"
     },
     {
+      "url": "https://www.bermudapost.bm/postal-services/",
+      "countries": [
+        "Bermuda"
+      ],
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
       "url": "https://tracking.cambodiapost.post/documents/pdf/2025_PRICE_LIST.pdf",
       "countries": [
         "Cambodia"
       ],
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'tracking.cambodiapost.post"
+    },
+    {
+      "url": "https://www.ceskaposta.cz/documents/d/guest/cenik_01_04_2026_final_cistopis-pdf?download=true",
+      "countries": [
+        "Czechia"
+      ],
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "url": "https://www.egyptpost.org/",
