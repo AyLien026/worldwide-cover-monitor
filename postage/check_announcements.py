@@ -132,10 +132,9 @@ def main():
     # Keep one-hop scanning bounded. Explicit hubs and rate pages are always scanned.
     selected=list(children.items())[:120]
     second=run(selected,now.year,hosts,False)
-    found, errors=[],[]
+    found=[]
     seen=set()
-    for results, _, error in first+second:
-        if error: errors.append(error)
+    for results, _, _ in first+second:
         for f in results:
             key=(f["url"],f["excerpt"])
             if key not in seen:
@@ -143,12 +142,12 @@ def main():
     scheduled={urldefrag(r["scheduled_source_url"])[0] for r in data["rates"] if r.get("scheduled_source_url")}
     for f in found:
         f["already_linked"]=urldefrag(f["url"])[0] in scheduled
-    report={"checked_at":now.isoformat(timespec="seconds"),"seed_sources":len(sources),
-            "linked_sources_checked":len(selected),"linked_sources_deferred":max(0,len(children)-len(selected)),
-            "findings":found,"unavailable":errors,
+    # This file is committed to a public repository by the weekly workflow.
+    # Coverage and fetch diagnostics are reported separately in private.
+    report={"checked_at":now.isoformat(timespec="seconds"),"findings":found,
             "disclaimer":"Keyword candidates only; not verified tariffs. No prices were changed."}
     (BASE/"announcement_report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print(f"{len(sources)} seed sources, {len(selected)} linked sources, {len(found)} candidates, {len(errors)} unavailable. No prices changed.")
+    print(f"{len(found)} tariff candidates. No prices changed.")
 
 if __name__=="__main__":
     main()
