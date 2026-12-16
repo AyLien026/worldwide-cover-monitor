@@ -105,9 +105,10 @@
     "findings": 1
   },
   "https://www.lecarredencre.fr/wp-content/uploads/2026/11/12-26-Philinfo-NFT10-BD.pdf": {
-    "checked": "2026-12-01T21:36:59+00:00",
-    "version": 2,
-    "ai_model": "",
+    "checked": "2026-12-16T08:28:01+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "c00558a7adce05554cf2ff2d92e1456be44afe5f35f5362d43de5ce8564958bf",
     "status": "ok",
     "pages_read": 17,
@@ -115,9 +116,10 @@
     "findings": 1
   },
   "https://www.lecarredencre.fr/wp-content/uploads/2026/10/11-26-Philinfo-HD-2-avec-compression.pdf": {
-    "checked": "2026-12-01T21:36:59+00:00",
-    "version": 2,
-    "ai_model": "",
+    "checked": "2026-12-16T08:28:01+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "65c9c076851c432c1fa3badab80e9014056cfa2cad0b407f34f3b7b26320caa3",
     "status": "ok",
     "pages_read": 58,
