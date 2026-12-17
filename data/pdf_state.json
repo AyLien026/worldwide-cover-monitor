@@ -127,9 +127,10 @@
     "findings": 0
   },
   "https://www.lecarredencre.fr/wp-content/uploads/2026/09/10-26-Philinfo-BD_V4.pdf": {
-    "checked": "2026-12-01T21:36:59+00:00",
-    "version": 2,
-    "ai_model": "",
+    "checked": "2026-12-17T08:25:48+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "ffdd1219d63147abdd3fa735ee6030c97fffa7aeebc52321be828d1796289529",
     "status": "ok",
     "pages_read": 34,
@@ -137,9 +138,10 @@
     "findings": 0
   },
   "https://www.lecarredencre.fr/wp-content/uploads/2026/08/09-26-Philinfo-HD-V2.pdf": {
-    "checked": "2026-12-01T21:36:59+00:00",
-    "version": 2,
-    "ai_model": "",
+    "checked": "2026-12-17T08:25:48+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "53464a3e43f950283b75bdaccce2c3ca2781d3974e649abd83f4bdfc9369aece",
     "status": "ok",
     "pages_read": 51,
