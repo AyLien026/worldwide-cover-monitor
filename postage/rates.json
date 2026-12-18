@@ -1582,7 +1582,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "2026 Deutsche Post Brief International (standard letter, documents only), same price for Europe and all other worldwide destinations: 1.25 EUR up to 20 g; max 235 × 125 × 5 mm. Announced change to 1.45 EUR for 1 Jan 2027 is still subject to final Bundesnetzagentur approval; see the official 2027 page under scheduled_source_url. No separate international Economy tariff.",
+      "notes": "Deutsche Post Brief International: worldwide standard document letter up to 20 g (max 235 × 125 × 5 mm) and international postcard cost 1.25 EUR each through 31 December 2026 and 1.45 EUR each from 1 January 2027. The Bundesnetzagentur provisionally ordered the new tariff (BK5-26/023, 18 December 2026); the final decision is still pending. No separate international Economy tariff.",
       "status": "verified",
       "manual_verified_at": "2026-11-18",
       "source_url": "https://www.deutschepost.de/de/b/briefe-ins-ausland/brief-postkarte-international.html",
@@ -1594,9 +1594,11 @@
       },
       "scheduled_standard": "1.45 EUR",
       "scheduled_from": "2027-01-01",
-      "scheduled_source_url": "https://www.deutschepost.de/de/a/aenderungen2027.html",
-      "scheduled_status": "pending_approval",
-      "scheduled_note": "Germany's 2027 international Standardbrief (up to 20 g) has been announced at 1.45 EUR, rising from 1.25 EUR, effective 1 January 2027, pending final Bundesnetzagentur approval. Do not switch the displayed current rate automatically until approval is confirmed. The 2027 standard-letter size/weight limits remain unchanged. International postcard rate likewise 1.25 -> 1.45 EUR; Kompaktbrief 1.80 -> 2.10 EUR (not separate entries in this database)."
+      "scheduled_source_url": "https://www.bundesnetzagentur.de/DE/Beschlusskammern/1_GZ/BK5-GZ/2026/BK5-26-0023/BK5-26-0023_Beschluss.html?nn=873028",
+      "scheduled_status": "announced",
+      "scheduled_note": "The Bundesnetzagentur's provisional order BK5-26/023 takes effect on 1 January 2027. Annex 1, page 19, lists 1.45 EUR each for the international standard letter and postcard. Standard-letter size and weight limits are unchanged. The final decision is still pending.",
+      "scheduled_source_label": "Bundesnetzagentur decision ↗",
+      "scheduled_notice": "Worldwide standard letter (up to 20 g) and postcard: 1.45 EUR each. Provisionally ordered; final decision pending."
     },
     {
       "id": "gibraltar",
