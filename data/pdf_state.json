@@ -149,9 +149,10 @@
     "findings": 1
   },
   "https://www.postphilately.lu/getmedia/c084cdef-25a8-4c4e-909d-5833b315764e/Philatelux_2026_02_EN.pdf": {
-    "checked": "2026-12-01T21:36:59+00:00",
-    "version": 2,
-    "ai_model": "",
+    "checked": "2026-12-18T14:20:46+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "a569166f007912bf101096253cb1c473a20351cb9a131cdce7fa4e57d4b65457",
     "status": "ok",
     "pages_read": 16,
@@ -159,9 +160,10 @@
     "findings": 0
   },
   "https://www.postphilately.lu/getmedia/3c7a6808-2c45-4d0d-9057-14448e0ba5b2/Philatelux_2026_05_EN.pdf": {
-    "checked": "2026-12-01T21:36:59+00:00",
-    "version": 2,
-    "ai_model": "",
+    "checked": "2026-12-18T14:20:46+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "f6c9f97ab8c59cc5f0f810592caebde9d69e690fa5f4f411b484877b66922773",
     "status": "ok",
     "pages_read": 20,
