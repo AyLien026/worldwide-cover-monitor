@@ -78,5 +78,9 @@
   {
     "country": "Romania",
     "url": "https://www.posta-romana.ro/a321/tarife/scrisori-carti-postale/in-afara-romaniei/corespondenta-internaional.html"
+  },
+  {
+    "country": "Japan",
+    "url": "https://www.post.japanpost.jp/service/send/oversea/information/"
   }
 ]
