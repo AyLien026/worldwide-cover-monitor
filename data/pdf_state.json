@@ -95,9 +95,10 @@
     "findings": 0
   },
   "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-401/stamp-bulletin-401.pdf": {
-    "checked": "2026-12-01T21:36:59+00:00",
-    "version": 2,
-    "ai_model": "",
+    "checked": "2026-12-19T13:32:03+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
     "digest": "87a32ceb61b82ce22588dc063c689c0076c54a1de3c0963292dd6871fca3372a",
     "status": "ok",
     "pages_read": 20,
@@ -171,7 +172,7 @@
     "findings": 0
   },
   "https://www.postphilately.lu/getmedia/5d78d485-becb-4ad9-b8c5-ef277a58e3a6/Philatelux_2026_09_EN.pdf": {
-    "checked": "2026-12-01T21:43:37+00:00",
+    "checked": "2026-12-19T13:32:03+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",

@@ -1,9 +1,8 @@
 {
-  "last_attempt": "2026-12-18T14:24:16+00:00",
+  "last_attempt": "2026-12-19T13:35:31+00:00",
   "active_sources": 22,
   "new_items": 1,
   "source_errors": {
-    "usps-postal-bulletin": "HTTP Error 403: Forbidden",
-    "canadian-stamp-news": "HTTP Error 415: Unsupported Media Type"
+    "usps-postal-bulletin": "HTTP Error 403: Forbidden"
   }
 }
