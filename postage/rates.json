@@ -2017,7 +2017,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 25,
-      "notes": "Japan Post official Zone 3 (Europe including Germany) standard-sized international AIRMAIL letter up to 25 g: 140 JPY; up to 50 g: 220 JPY. International airmail postcards are 100 JPY each, a different postal category. Not domestic postage.",
+      "notes": "Japan Post standard-size airmail letter to Germany (Zone 3): up to 25 g, 140 JPY through 31 January 2027, then 190 JPY. Worldwide airmail postcard: 100 JPY through 31 January, then 140 JPY. Both changes take effect on 1 February 2027.",
       "status": "verified",
       "manual_verified_at": "2026-11-19",
       "source_url": "https://www.post.japanpost.jp/send/oversea/charge/list-normal/zone3_en.html",
@@ -2026,7 +2026,14 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official rate table manually reviewed; automated scanning not configured."
-      }
+      },
+      "scheduled_standard": "190 JPY",
+      "scheduled_from": "2027-02-01",
+      "scheduled_source_url": "https://files.japanpost.jp/assets/34d9d11432734cfaa759e78fe395b688/ecf9be474e7847a9a27096f42a9e6e1d/20261009_01_04.pdf#page=1",
+      "scheduled_source_label": "Japan Post tariff table ↗",
+      "scheduled_status": "announced",
+      "scheduled_notice": "Standard airmail letter to Germany (up to 25 g). Worldwide airmail postcard: 100 JPY → 140 JPY.",
+      "scheduled_note": "Japan Post's official comparative tariff table, p. 1: Zone 3 standard-size airmail letter up to 25 g and worldwide airmail postcard. Effective 1 February 2027."
     },
     {
       "id": "jersey-europe",
