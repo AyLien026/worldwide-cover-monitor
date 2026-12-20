@@ -183,14 +183,14 @@
     "findings": 2
   },
   "https://www.postphilately.lu/getmedia/f06d1d22-7c0e-4fc7-9f8d-85f0332f182d/Philatelux_2025-03_EN.pdf": {
-    "checked": "2026-12-01T21:43:37+00:00",
+    "checked": "2026-12-20T13:44:09+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "status": "error",
     "error": "Reached maximum number of tokens per stream."
   },
   "https://en.posta.si/PersonalSite/bulletins/Bulletin-162.pdf": {
-    "checked": "2026-12-02T10:05:38+00:00",
+    "checked": "2026-12-20T13:44:09+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
