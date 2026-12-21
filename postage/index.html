@@ -361,6 +361,11 @@ rates.forEach(function(r){
  left.appendChild(el('div','zone-name',name));
  var badge=displayStatus([r]);left.appendChild(el('span','pill '+badge[1],badge[0]));
  if(r.notes)left.appendChild(el('p','zone-notes',r.notes));
+ if(r.show_pending && !hasDisplayableRate(r) && /^https:\/\//i.test(r.estimate_url)){
+  var estimate=el('a','zone-notes','Independent rate estimate ↗');
+  estimate.href=r.estimate_url;estimate.target='_blank';estimate.rel='noopener noreferrer';
+  left.appendChild(estimate)
+ }
  if(r.manual_verified_at)left.appendChild(el('div','zone-meta','Source reviewed: '+r.manual_verified_at));
  if(r.check&&r.check.checked_at)left.appendChild(el('div','zone-meta','Source scan: '+r.check.checked_at));
  if(hasAlert(r)&&r.check.detail)left.appendChild(el('div','zone-meta','Attention: '+r.check.detail));
@@ -558,6 +563,22 @@ function renderComparison(){
  document.addEventListener('keydown',function(e){if(current&&e.key==='Escape')closeTip()});
  $('comparison').hidden=false
 }
+function jumpToRate(){
+ var hash=location.hash;
+ if(!hash.startsWith('#rates-'))return;
+ var group=groups.find(function(g){return g.rates.some(function(r){return '#rates-'+r.id===hash})});
+ if(!group)return;
+ var id='rates-'+group.rates[0].id;
+ if(!$(id)){
+  ['search','region','status','polar-category'].forEach(function(key){$(key).value=''});
+  if(polarMode)$('polar-toggle').click();
+ }
+ expanded.add(group.name);
+ draw();
+ var target=$(id).parentElement;
+ target.querySelector('button').focus({preventScroll:true});
+ target.scrollIntoView({block:'center'});
+}
 function init(data){
 db=Array.isArray(data.rates)?data.rates:[];
 var published=db.filter(function(r){return hasDisplayableRate(r)||r.show_pending===true});
@@ -582,6 +603,8 @@ document.addEventListener('visibilitychange',refreshDate);
 $('polar-help').textContent=groups.filter(isPolarRelated).length+' polar-linked countries and remote territories available (Arctic, Antarctic/Subantarctic, polar-linked countries, other remote) · Category assignments do not imply special postage rates.';
  draw();
  try{renderComparison()}catch(err){console.error('Postage comparison unavailable',err)}
+ window.addEventListener('hashchange',jumpToRate);
+ jumpToRate();
 }
 ['search','region','status','polar-category'].forEach(function(id){$(id).addEventListener(id==='search'?'input':'change',draw)});
 $('polar-toggle').addEventListener('click',function(){
