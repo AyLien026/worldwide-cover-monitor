@@ -1,6 +1,6 @@
 {
   "title": "Worldwide Covers – International Postage Rates",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-21",
   "purpose": "International standard letters from the listed origin to Germany, except entries explicitly labeled for Europe or the rest of the world. Germany's rate is worldwide.",
   "disclaimer": "Indicative information; do not frank without confirming the current official tariff. Source watcher checks price text, not tariff applicability.",
   "rates": [
@@ -2351,21 +2351,19 @@
       "country": "Malaysia",
       "flag": "🇲🇾",
       "region": "Asia",
-      "standard": null,
+      "standard": "8.16 MYR",
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "show_pending": true,
-      "estimate_url": "https://postalcalculator.com/my/en/international/germany",
-      "notes": "Ordinary airmail to Germany, Zone 3, up to 20 g. PostalCalculator estimates RM 8.16 including a 70% surcharge on RM 4.80. This is an independent estimate, not a confirmed Pos Malaysia rate or proof of the postage required in April 2026. Please check with Pos Malaysia before posting.",
-      "status": "unverified",
-      "manual_verified_at": null,
+      "notes": "Ordinary airmail to Germany, Zone 3 (Other Countries). First 20 g: RM 4.80 + 70% surcharge (RM 3.36) = RM 8.16. Each additional 10 g costs RM 2.72 including the surcharge. These amounts are calculated from the current Pos Malaysia table, before any rounding of the total bill. Historical rates may differ.",
+      "status": "verified",
+      "manual_verified_at": "2026-12-21",
       "source_url": "https://www.pos.com.my/send/mail/international/air-mail",
       "watch_token": null,
       "check": {
         "state": "not_configured",
         "checked_at": null,
-        "detail": "Unconfirmed November 2026 final fare: historical 4.80 MYR legal base, commercial 5.80 MYR + 60% surcharge, personal 2025 report of 8.20 MYR. Verify official all-in rate before publishing."
+        "detail": "Pos Malaysia International Air Mail Service: Zone 3 row and surcharge footnote reviewed manually. No automated scan."
       }
     },
     {
