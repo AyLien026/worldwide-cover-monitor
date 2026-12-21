@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>International Postage Rates · Worldwide Covers</title>
-<meta name="description" content="Country-by-country international letter postage reference with flags, source links and monthly source-check alerts.">
+<meta name="description" content="Country-by-country international letter postage reference with flags, source links and monthly source alerts.">
 <style>
 :root{--olive:#aab123;--dark:#788714;--ink:#293027;--muted:#697065;--line:#e5e2d6;--cream:#f9f7f0}
 *{box-sizing:border-box}
@@ -133,25 +133,51 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--olive)}
 html.embedded .hero{background:transparent;border:0;padding:0}
 html.embedded .hero>.eyebrow,html.embedded .hero>h1,html.embedded .hero>p:not(#scan){display:none}
 @media(max-width:620px){.wrap{padding:6px}.hero{padding:13px}.metric{flex:1;min-width:90px}.filters{gap:5px}}
+body{background:#f8f7f3;--ink:#293b3a;--muted:#586762;--line:#e4e6df;--cream:#f3f4ec}
+.wrap{max-width:950px;background:#fff;padding:22px clamp(10px,3vw,32px);min-height:100vh}
+.eyebrow{color:#697240}.intro{font-size:14px;color:#51605e}
+.pin{position:sticky;top:0;z-index:5;background:white;padding:10px 0;border-bottom:1px solid var(--line)}
+.filters{margin:0}.filters>*{border-radius:7px;min-width:0}.filters input{background:#f8f9f6;flex-grow:3}
+.modebar{gap:7px;margin:10px 0}.modebar button{font-weight:600;background:white;color:#365650;border:1px solid #d6ddd4;border-radius:20px;min-height:34px;padding:5px 12px}.modebar button[aria-pressed=true]{background:#285e54;color:white;border-color:#285e54}
+#recent[aria-pressed=true]{background:#ac3424;border-color:#ac3424}
+#reset{order:6;border:0;text-decoration:underline;color:#56605e;font-weight:400}
+#polar-help{display:none}#polar-toggle[aria-pressed=true]~#polar-help{display:block;flex-basis:100%}
+.info{font-size:13px;margin:12px 0}.info summary{cursor:pointer;color:#436256}
+.directory{border-radius:7px}.directory-head{background:#304d47;color:white}
+.letter{font-weight:700;font-size:13px;color:#55612f;background:#f3f4ec;padding:3px 15px;border-top:1px solid var(--line)}
+.entry-toggle[aria-expanded=true]{box-shadow:inset 4px 0 #829238;background:#f6f7ee}
+.entry-toggle:hover{background:#f8f9f4}.entry-price strong{color:#204e45}
+.dense .entry-toggle{padding-block:8px}.dense .entry-meta,.dense .entry-toggle .pill.ok{display:none}
+.dense .entry-price small{font-size:11px}.dense .entry-price .price-line{margin:0}
+.dense .entry-flag{font-size:21px}.dense .entry-toggle .pill{white-space:normal;font-size:9px}
+@media(max-width:620px){.filters input{flex-basis:100%}.filters select{flex:1 1 43%;max-width:none;font-size:12px;padding:5px}.entry-toggle{grid-template-columns:24px minmax(0,1fr) minmax(100px,37%) 12px}.modebar button{font-size:12px;padding:5px 9px}.entry-price{overflow-wrap:anywhere}.metric{min-width:95px}}
+
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid #e4e6d9;border-radius:9px;overflow:hidden;margin:13px 0}
+.cards .metric{min-width:0;background:#f8f8f1;border:0;text-align:center;padding:10px 4px}
+.metric+.metric{border-left:1px solid #e0e4d7}
+.metric strong{font-size:26px;line-height:1.15;letter-spacing:-.6px;color:#234e44;font-variant-numeric:tabular-nums}
+.metric small{font-size:12px;margin-top:3px}
+.upcoming{padding:10px 14px;margin:10px 0 2px}
+.upcoming details{margin-top:4px}
+.info{float:right;margin:0;font-size:12px}
+.info[open]{float:none}
+.directory{clear:both}
+.modebar{margin:8px 0}
+@media(max-width:610px){.cards{grid-template-columns:1fr 1fr}.metric:nth-child(3){border-left:0}.metric:nth-child(n+3){border-top:1px solid #e0e4d7}.metric strong{font-size:22px}.cards .metric{padding:6px}.info{float:none}}
+.metric-value{display:flex;align-items:center;justify-content:center;gap:8px}.metric small{overflow-wrap:anywhere}@media(max-width:610px){.metric-value{gap:6px}.metric-value svg{width:18px;height:18px}}
+html.embedded header > :not(.cards){display:none}html.embedded .wrap{padding-top:0}
 </style>
 <script>if(window.self!==window.top){document.documentElement.classList.add('embedded');}</script>
 </head>
 <body>
 <main class="wrap">
-<header class="hero">
-<div class="eyebrow">Worldwide Covers · Philatelic reference</div>
-<h1>International Postage Rates</h1>
-<p>Browse international letter rates by country or postal territory. The usual rate to Germany is shown first; expand any entry for other destination zones, services and official sources.</p>
-<p class="small muted">Most rates are for ordinary international letters to Germany. Entries explicitly labeled Europe or Rest of World, as well as Germany's worldwide rate, use the stated destination zone. Tariffs depend on the destination, size, weight and service; many collector-supplied figures remain unverified.</p>
-<div class="cards">
-<div class="metric"><strong id="total">–</strong><small>countries &amp; territories</small></div>
-<div class="metric"><strong id="tariffs">–</strong><small>postage rate entries</small></div>
-<div class="metric"><strong id="verified">–</strong><small>source-reviewed rates</small></div>
-<div class="metric"><strong id="alerts">–</strong><small>source-check alerts</small></div>
+<header><div class="eyebrow">Worldwide Covers &nbsp; / &nbsp; Philatelic reference</div><h1>International Postage Rates</h1><div class="intro">Rates to Germany unless otherwise indicated.</div><div class="cards">
+<div class="metric"><div class="metric-value"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#34759b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg><strong id="total">–</strong></div><small>countries &amp; territories</small></div>
+<div class="metric"><div class="metric-value"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#98602e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6M3 18l6.5-6.5M21 18l-6.5-6.5"/></svg><strong id="tariffs">–</strong></div><small>postal rates</small></div>
+<div class="metric"><div class="metric-value"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#498140" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6.3-6.4" stroke-width="2.2"/></svg><strong id="verified">–</strong></div><small>rates reviewed</small></div>
+<div class="metric"><div class="metric-value"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#c06119" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10.25 4a2 2 0 0 1 3.5 0L22 18a2 2 0 0 1-1.75 3H3.75A2 2 0 0 1 2 18Z" fill="#fff1d2"/><path d="M12 9v4.5M12 17v.1" stroke-width="2.3"/></svg><strong id="alerts">–</strong></div><small>source alerts</small></div>
 </div>
-<p class="small muted" id="scan">Loading database…</p>
-</header>
-<section class="upcoming" id="upcoming" aria-labelledby="upcoming-title" hidden>
+</header><section class="upcoming" id="upcoming" aria-labelledby="upcoming-title" hidden>
 <h2 id="upcoming-title">Upcoming &amp; announced postage changes <span class="change-badge">NEW</span></h2>
 <p class="upcoming-intro" id="upcoming-intro"></p>
 <details><summary id="upcoming-summary">Show scheduled tariff changes</summary>
@@ -159,8 +185,7 @@ html.embedded .hero>.eyebrow,html.embedded .hero>h1,html.embedded .hero>p:not(#s
 </details>
 </section>
 
-<div class="destination-note"><strong>Important: postage depends on the destination.</strong> The main rate is usually for a letter sent to Germany. If a postal operator has different destination zones, check the additional rates shown or expand the country. For example, a letter from Liechtenstein to China uses the <strong>Rest of World</strong> rate, not the Europe rate. A single listed rate does not necessarily mean worldwide postage is the same.</div>
-<div class="filters" role="search" aria-label="Filter postage database">
+<div class="pin"><div class="filters" role="search" aria-label="Filter postage database">
 <input type="search" id="search" aria-label="Search countries" placeholder="Search country or territory…">
 <select id="region" aria-label="Region"><option value="">All regions</option></select>
 <select id="status" aria-label="Verification status">
@@ -170,7 +195,7 @@ html.embedded .hero>.eyebrow,html.embedded .hero>h1,html.embedded .hero>p:not(#s
 <option value="alert">Source check alerts</option>
 </select>
 </div>
-<div class="modebar">
+</div><div class="modebar"><button id="recent" aria-pressed="false">NEW only</button><button id="reset">Reset filters</button>
 <button type="button" id="polar-toggle" aria-pressed="false">❄ Polar &amp; remote territories</button>
 <select id="polar-category" aria-label="Polar territory category" hidden>
 <option value="">All polar &amp; remote</option>
@@ -181,16 +206,18 @@ html.embedded .hero>.eyebrow,html.embedded .hero>h1,html.embedded .hero>p:not(#s
 </select>
 <span class="mode-help" id="polar-help">Geographical and philatelic grouping, not a claim of distinct postage tariffs.</span>
 </div>
+<details class="info"><summary>Sources &amp; rate information</summary><p class="small muted" id="scan">Loading database…</p>
+<div class="destination-note"><strong>Important: postage depends on the destination.</strong> The main rate is usually for a letter sent to Germany. If a postal operator has different destination zones, check the additional rates shown or expand the country. For example, a letter from Liechtenstein to China uses the <strong>Rest of World</strong> rate, not the Europe rate. A single listed rate does not necessarily mean worldwide postage is the same.</div>
 <div class="legend">
 <span><span class="pill ok">SOURCE REVIEWED</span> manually inspected official source</span>
 <span><span class="pill">UNVERIFIED</span> collector-supplied rate</span>
 <span><span class="pill warn">REVIEW NEEDED</span> automated source alert</span>
 </div>
-<div class="directory" aria-label="International postage by country">
+</details><p id="shown" class="small muted" aria-live="polite"></p><div class="directory dense" aria-label="International postage by country">
 <div class="directory-head"><span>Country / Territory</span><span>Destination &amp; postage</span><span></span></div>
 <div id="country-list"><p class="empty">Loading…</p></div>
 </div>
-<p id="shown" class="small muted" aria-live="polite"></p>
+
 <section class="foot comparison" id="comparison" aria-labelledby="comparison-title" hidden>
  <div class="comparison-top">
   <h2 id="comparison-title">European letter rates</h2>
@@ -465,21 +492,27 @@ button.addEventListener('click',function(){
 });
 item.appendChild(button);item.appendChild(body);return item
 }
+var onlyNew=false;
+$('recent').onclick=function(){onlyNew=!onlyNew;this.setAttribute('aria-pressed',String(onlyNew));draw()};
+
+$('reset').onclick=function(){onlyNew=false;$('recent').setAttribute('aria-pressed','false');['search','region','status','polar-category'].forEach(function(id){$(id).value=''});if(polarMode)$('polar-toggle').click();else draw()};
 function draw(){
 var query=norm($('search').value),region=$('region').value,status=$('status').value;
 var shown=groups.filter(function(g){
  if(polarMode&&(!isPolarRelated(g)||($('polar-category').value&&polarCategory(g)!==$('polar-category').value)))return false;
  if(region&&region!==g.region)return false;
  if(status&&!(status==='alert'?g.rates.some(hasAlert):g.rates.some(function(r){return r.status===status})))return false;
- if(query&&!g.rates.some(function(r){return norm(g.name+' '+g.region+' '+r.country+' '+r.notes).indexOf(query)>=0}))return false;
+ if(onlyNew&&!g.rates.some(showChange))return false;
+ if(query&&!g.rates.some(function(r){return norm(g.name+' '+r.country).indexOf(query)>=0}))return false;
  return true
 });
 var list=$('country-list');list.replaceChildren();
 var fragment=document.createDocumentFragment();
-shown.forEach(function(g){fragment.appendChild(renderGroup(g))});
+var initial='';
+shown.forEach(function(g){var next=norm(g.name).charAt(0).toUpperCase();if(next!==initial&&shown.length>8)fragment.appendChild(el('div','letter',next));initial=next;fragment.appendChild(renderGroup(g))});
 if(!shown.length)fragment.appendChild(el('p','empty','No matching countries or territories.'));
 list.appendChild(fragment);
-$('shown').textContent=(polarMode?'Polar & remote mode · ':'')+'Showing '+shown.length+' of '+groups.length+' countries and territories · '+groups.reduce(function(total,g){return total+g.rates.length},0)+' published postage entries.'
+$('shown').textContent=shown.length+' of '+groups.length+' countries & territories';
 }
 // One reviewed price per postal area. Use the same destination and effective dates as the directory.
 function euroLetters(allGroups){
@@ -570,6 +603,7 @@ function jumpToRate(){
  if(!group)return;
  var id='rates-'+group.rates[0].id;
  if(!$(id)){
+  onlyNew=false;$('recent').setAttribute('aria-pressed','false');
   ['search','region','status','polar-category'].forEach(function(key){$(key).value=''});
   if(polarMode)$('polar-toggle').click();
  }
