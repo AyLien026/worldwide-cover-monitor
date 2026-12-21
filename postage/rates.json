@@ -287,19 +287,19 @@
       "country": "Argentina – Neighbouring Countries",
       "flag": "🇦🇷",
       "region": "Americas",
-      "standard": "8,600 ARS",
+      "standard": "9,100 ARS",
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Correo Argentino Carta Simple internacional, ordinary unregistered letter up to 20 g, neighbouring countries; official tariff table zone \"Limítrofes\". Not Carta Certificada (registered mail): registered 20 g to Europe costs 24,900 ARS on https://www.correoargentino.com.ar/servicios/postales/carta-certificada-0 . Official website checked 18 November 2026; effective date is not stated on the product page. Mail transit quoted as 7–15 days; no tracking.",
+      "notes": "Correo Argentino Carta Simple internacional, ordinary untracked letter up to 20 g in the official \"Limítrofes\" zone. Live tariff table checked 20 December 2026; effective date not stated. Not Carta Certificada (registered) or a postcard tariff.",
       "status": "verified",
-      "manual_verified_at": "2026-11-18",
+      "manual_verified_at": "2026-12-20",
       "source_url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
-      "watch_token": "8.600",
+      "watch_token": "9.100",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
-        "detail": "Listed number found on official page (not full tariff confirmation)."
+        "checked_at": "2026-12-20",
+        "detail": "Official Carta Simple table, \"Limítrofes\", up to 20 g: 9,100 ARS."
       }
     },
     {
@@ -307,19 +307,19 @@
       "country": "Argentina – Rest of Americas",
       "flag": "🇦🇷",
       "region": "Americas",
-      "standard": "9,500 ARS",
+      "standard": "10,100 ARS",
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Correo Argentino Carta Simple internacional, ordinary unregistered letter up to 20 g, American destinations outside the two preceding zones; official tariff table zone \"Resto de América\". Not Carta Certificada (registered mail): registered 20 g to Europe costs 24,900 ARS on https://www.correoargentino.com.ar/servicios/postales/carta-certificada-0 . Official website checked 18 November 2026; effective date is not stated on the product page. Mail transit quoted as 7–15 days; no tracking.",
+      "notes": "Correo Argentino Carta Simple internacional, ordinary untracked letter up to 20 g in the official \"Resto de América\" zone. Live tariff table checked 20 December 2026; effective date not stated. Not Carta Certificada (registered) or a postcard tariff.",
       "status": "verified",
-      "manual_verified_at": "2026-11-18",
+      "manual_verified_at": "2026-12-20",
       "source_url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
-      "watch_token": "9.500",
+      "watch_token": "10.100",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
-        "detail": "Listed number found on official page (not full tariff confirmation)."
+        "checked_at": "2026-12-20",
+        "detail": "Official Carta Simple table, \"Resto de América\", up to 20 g: 10,100 ARS."
       }
     },
     {
@@ -327,19 +327,19 @@
       "country": "Argentina – Rest of South America",
       "flag": "🇦🇷",
       "region": "Americas",
-      "standard": "9,100 ARS",
+      "standard": "9,600 ARS",
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Correo Argentino Carta Simple internacional, ordinary unregistered letter up to 20 g, South American destinations outside the neighbouring-country zone; official tariff table zone \"Resto de Sudamérica\". Not Carta Certificada (registered mail): registered 20 g to Europe costs 24,900 ARS on https://www.correoargentino.com.ar/servicios/postales/carta-certificada-0 . Official website checked 18 November 2026; effective date is not stated on the product page. Mail transit quoted as 7–15 days; no tracking.",
+      "notes": "Correo Argentino Carta Simple internacional, ordinary untracked letter up to 20 g in the official \"Resto de Sudamérica\" zone. Live tariff table checked 20 December 2026; effective date not stated. Not Carta Certificada (registered) or a postcard tariff.",
       "status": "verified",
-      "manual_verified_at": "2026-11-18",
+      "manual_verified_at": "2026-12-20",
       "source_url": "https://www.correoargentino.com.ar/servicios/postales/carta-simple-2",
-      "watch_token": "9.100",
+      "watch_token": "9.600",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
-        "detail": "Listed number found on official page (not full tariff confirmation)."
+        "checked_at": "2026-12-20",
+        "detail": "Official Carta Simple table, \"Resto de Sudamérica\", up to 20 g: 9,600 ARS."
       }
     },
     {
@@ -1713,20 +1713,26 @@
       "country": "Guadeloupe",
       "flag": "🇬🇵",
       "region": "Americas",
-      "standard": null,
+      "standard": "2.30 EUR",
       "economy": null,
       "priority": null,
-      "weight_g": null,
-      "notes": "French overseas department served within La Poste's network, not an independent sovereign postal administration. Outgoing mail from Guadeloupe to Germany may follow French overseas-specific tariffs; do not copy metropolitan France's standard rate without official confirmation.",
-      "status": "unverified",
-      "manual_verified_at": null,
-      "source_url": null,
+      "weight_g": 20,
+      "notes": "La Poste Lettre internationale, ordinary letter accepted at the post office from Guadeloupe to international destinations including Germany, up to 20 g. 2.30 EUR through 31 December 2026; 2.40 EUR from 1 January 2027. Not the metropolitan France rate or the online print-at-home tariff.",
+      "status": "verified",
+      "manual_verified_at": "2026-12-21",
+      "source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h18/h93/31034407747614/web-Affiche-tarifaire-Guadeloupe-Martinique_2026-11-18/web-Affiche-tarifaire-Guadeloupe-Martinique-2026-11-18.pdf#page=1",
       "watch_token": null,
       "check": {
         "state": "not_configured",
         "checked_at": null,
-        "detail": "International letter rate to Germany not confirmed; source may contain historical figures or an interactive calculator."
-      }
+        "detail": "Official origin-specific retail tariff manually checked; automatic price scanning is not configured for this PDF."
+      },
+      "scheduled_standard": "2.40 EUR",
+      "scheduled_from": "2027-01-01",
+      "scheduled_source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h20/h66/33417433972766/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Guadeloupe/Tarifs-courrier-et-colis-2027-D-part-Guadeloupe.pdf#page=2",
+      "scheduled_status": "announced",
+      "scheduled_source_label": "La Poste 2027 tariff table ↗",
+      "scheduled_note": "La Poste 2027 retail tariff for Guadeloupe, page 2: Lettre internationale up to 20 g, from 1 January 2027."
     },
     {
       "id": "guatemala",
@@ -2385,20 +2391,26 @@
       "country": "Martinique",
       "flag": "🇲🇶",
       "region": "Americas",
-      "standard": null,
+      "standard": "2.30 EUR",
       "economy": null,
       "priority": null,
-      "weight_g": null,
-      "notes": "French overseas department served by La Poste, not an independent sovereign postal administration. Official outbound overseas-to-Germany letter tariff not checked; do not assume the mainland France rate.",
-      "status": "unverified",
-      "manual_verified_at": null,
-      "source_url": null,
+      "weight_g": 20,
+      "notes": "La Poste Lettre internationale, ordinary letter accepted at the post office from Martinique to international destinations including Germany, up to 20 g. 2.30 EUR through 31 December 2026; 2.40 EUR from 1 January 2027. Not the metropolitan France rate or the online print-at-home tariff.",
+      "status": "verified",
+      "manual_verified_at": "2026-12-21",
+      "source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h18/h93/31034407747614/web-Affiche-tarifaire-Guadeloupe-Martinique_2026-11-18/web-Affiche-tarifaire-Guadeloupe-Martinique-2026-11-18.pdf#page=1",
       "watch_token": null,
       "check": {
         "state": "not_configured",
         "checked_at": null,
-        "detail": "International letter rate to Germany not confirmed; source may contain historical figures or an interactive calculator."
-      }
+        "detail": "Official origin-specific retail tariff manually checked; automatic price scanning is not configured for this PDF."
+      },
+      "scheduled_standard": "2.40 EUR",
+      "scheduled_from": "2027-01-01",
+      "scheduled_source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h4a/h6a/33417433808926/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Martinique/Tarifs-courrier-et-colis-2027-D-part-Martinique.pdf#page=2",
+      "scheduled_status": "announced",
+      "scheduled_source_label": "La Poste 2027 tariff table ↗",
+      "scheduled_note": "La Poste 2027 retail tariff for Martinique, page 2: Lettre internationale up to 20 g, from 1 January 2027."
     },
     {
       "id": "mauritius",
@@ -4065,6 +4077,84 @@
         "checked_at": null,
         "detail": "No territory-specific postage rate provided; reference-only listing."
       }
+    },
+    {
+      "id": "french-guiana",
+      "country": "French Guiana",
+      "flag": "🇬🇫",
+      "region": "Americas",
+      "standard": "2.30 EUR",
+      "economy": null,
+      "priority": null,
+      "weight_g": 20,
+      "notes": "La Poste Lettre internationale, ordinary letter accepted at the post office from French Guiana to international destinations including Germany, up to 20 g. 2.30 EUR through 31 December 2026; 2.40 EUR from 1 January 2027. Not the metropolitan France rate or the online print-at-home tariff.",
+      "status": "verified",
+      "manual_verified_at": "2026-12-21",
+      "source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h3d/h9d/31034407452702/2026-04-07_Particuliers-Guyane/2026-04-07-Particuliers-Guyane.pdf#page=2",
+      "watch_token": null,
+      "check": {
+        "state": "not_configured",
+        "checked_at": null,
+        "detail": "Official origin-specific retail tariff manually checked; automatic price scanning is not configured for this PDF."
+      },
+      "scheduled_standard": "2.40 EUR",
+      "scheduled_from": "2027-01-01",
+      "scheduled_source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h0e/h18/33417434136606/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Guyane/Tarifs-courrier-et-colis-2027-D-part-Guyane.pdf#page=2",
+      "scheduled_status": "announced",
+      "scheduled_source_label": "La Poste 2027 tariff table ↗",
+      "scheduled_note": "La Poste 2027 retail tariff for French Guiana, page 2: Lettre internationale up to 20 g, from 1 January 2027."
+    },
+    {
+      "id": "reunion",
+      "country": "Réunion",
+      "flag": "🇷🇪",
+      "region": "Africa",
+      "standard": "2.30 EUR",
+      "economy": null,
+      "priority": null,
+      "weight_g": 20,
+      "notes": "La Poste Lettre internationale, ordinary letter accepted at the post office from Réunion to international destinations including Germany, up to 20 g. 2.30 EUR through 31 December 2026; 2.40 EUR from 1 January 2027. Not the metropolitan France rate or the online print-at-home tariff.",
+      "status": "verified",
+      "manual_verified_at": "2026-12-21",
+      "source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h3f/h9a/31034407518238/2026-04-07_Particuliers-LaR%C3%A9union/2026-04-07-Particuliers-LaR-union.pdf#page=2",
+      "watch_token": null,
+      "check": {
+        "state": "not_configured",
+        "checked_at": null,
+        "detail": "Official origin-specific retail tariff manually checked; automatic price scanning is not configured for this PDF."
+      },
+      "scheduled_standard": "2.40 EUR",
+      "scheduled_from": "2027-01-01",
+      "scheduled_source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h95/h11/33417434300446/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20La%20R%C3%A9union/Tarifs-courrier-et-colis-2027-D-part-La-R-union.pdf#page=2",
+      "scheduled_status": "announced",
+      "scheduled_source_label": "La Poste 2027 tariff table ↗",
+      "scheduled_note": "La Poste 2027 retail tariff for Réunion, page 2: Lettre internationale up to 20 g, from 1 January 2027."
+    },
+    {
+      "id": "mayotte",
+      "country": "Mayotte",
+      "flag": "🇾🇹",
+      "region": "Africa",
+      "standard": "2.30 EUR",
+      "economy": null,
+      "priority": null,
+      "weight_g": 20,
+      "notes": "La Poste Lettre internationale, ordinary letter accepted at the post office from Mayotte to international destinations including Germany, up to 20 g. 2.30 EUR through 31 December 2026; 2.40 EUR from 1 January 2027. Not the metropolitan France rate or the online print-at-home tariff.",
+      "status": "verified",
+      "manual_verified_at": "2026-12-21",
+      "source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h7e/h99/31034407583774/2026-04-07_Particuliers-Mayotte/2026-04-07-Particuliers-Mayotte.pdf#page=2",
+      "watch_token": null,
+      "check": {
+        "state": "not_configured",
+        "checked_at": null,
+        "detail": "Official origin-specific retail tariff manually checked; automatic price scanning is not configured for this PDF."
+      },
+      "scheduled_standard": "2.40 EUR",
+      "scheduled_from": "2027-01-01",
+      "scheduled_source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h7f/h0d/33417434464286/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Mayotte/Tarifs-courrier-et-colis-2027-D-part-Mayotte.pdf#page=2",
+      "scheduled_status": "announced",
+      "scheduled_source_label": "La Poste 2027 tariff table ↗",
+      "scheduled_note": "La Poste 2027 retail tariff for Mayotte, page 2: Lettre internationale up to 20 g, from 1 January 2027."
     }
   ],
   "last_scan_at": "2026-12-01"
