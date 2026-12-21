@@ -433,5 +433,27 @@
     "pages_read": 40,
     "total_pages": 40,
     "findings": 6
+  },
+  "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Sonderpostaemter/Sonderpostaemter-2027.pdf?rev=1582ca3b-0928-48fc-95c4-91b0a7201679": {
+    "checked": "2026-12-21T17:09:15+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "46667aa87b1a1a751de0ccb960313bf6d37db9f8f234305545dea7aa56fb9033",
+    "status": "ok",
+    "pages_read": 1,
+    "total_pages": 1,
+    "findings": 0
+  },
+  "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Philatelietage/Philatelietage-2027.pdf?rev=cde82102-6530-470d-9c75-9f1bbc0cdb62": {
+    "checked": "2026-12-21T17:09:15+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "0a4fe98021039c3bd38281c7345542403573bab22c3839e0227a4efa279c92cc",
+    "status": "ok",
+    "pages_read": 2,
+    "total_pages": 2,
+    "findings": 0
   }
 }
