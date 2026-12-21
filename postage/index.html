@@ -166,6 +166,8 @@ body{background:#f8f7f3;--ink:#293b3a;--muted:#586762;--line:#e4e6df;--cream:#f3
 @media(max-width:610px){.cards{grid-template-columns:1fr 1fr}.metric:nth-child(3){border-left:0}.metric:nth-child(n+3){border-top:1px solid #e0e4d7}.metric strong{font-size:22px}.cards .metric{padding:6px}.info{float:none}}
 .metric-value{display:flex;align-items:center;justify-content:center;gap:8px}.metric small{overflow-wrap:anywhere}@media(max-width:610px){.metric-value{gap:6px}.metric-value svg{width:18px;height:18px}}
 html.embedded header > :not(.cards){display:none}html.embedded .wrap{padding-top:0}
+header .cards{margin-bottom:6px}
+#scan{margin:0 0 10px;text-align:center;color:#455e56;font-size:13px;font-weight:600;line-height:1.55;text-wrap:balance}
 </style>
 <script>if(window.self!==window.top){document.documentElement.classList.add('embedded');}</script>
 </head>
@@ -177,7 +179,9 @@ html.embedded header > :not(.cards){display:none}html.embedded .wrap{padding-top
 <div class="metric"><div class="metric-value"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#498140" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6.3-6.4" stroke-width="2.2"/></svg><strong id="verified">–</strong></div><small>rates reviewed</small></div>
 <div class="metric"><div class="metric-value"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#c06119" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10.25 4a2 2 0 0 1 3.5 0L22 18a2 2 0 0 1-1.75 3H3.75A2 2 0 0 1 2 18Z" fill="#fff1d2"/><path d="M12 9v4.5M12 17v.1" stroke-width="2.3"/></svg><strong id="alerts">–</strong></div><small>source alerts</small></div>
 </div>
-</header><section class="upcoming" id="upcoming" aria-labelledby="upcoming-title" hidden>
+</header>
+<p class="small muted" id="scan">Loading database…</p>
+<section class="upcoming" id="upcoming" aria-labelledby="upcoming-title" hidden>
 <h2 id="upcoming-title">Upcoming &amp; announced postage changes <span class="change-badge">NEW</span></h2>
 <p class="upcoming-intro" id="upcoming-intro"></p>
 <details><summary id="upcoming-summary">Show scheduled tariff changes</summary>
@@ -206,7 +210,7 @@ html.embedded header > :not(.cards){display:none}html.embedded .wrap{padding-top
 </select>
 <span class="mode-help" id="polar-help">Geographical and philatelic grouping, not a claim of distinct postage tariffs.</span>
 </div>
-<details class="info"><summary>Sources &amp; rate information</summary><p class="small muted" id="scan">Loading database…</p>
+<details class="info"><summary>Sources &amp; rate information</summary>
 <div class="destination-note"><strong>Important: postage depends on the destination.</strong> The main rate is usually for a letter sent to Germany. If a postal operator has different destination zones, check the additional rates shown or expand the country. For example, a letter from Liechtenstein to China uses the <strong>Rest of World</strong> rate, not the Europe rate. A single listed rate does not necessarily mean worldwide postage is the same.</div>
 <div class="legend">
 <span><span class="pill ok">SOURCE REVIEWED</span> manually inspected official source</span>
