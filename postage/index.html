@@ -152,7 +152,7 @@ body{background:#f8f7f3;--ink:#293b3a;--muted:#586762;--line:#e4e6df;--cream:#f3
 .dense .entry-flag{font-size:21px}.dense .entry-toggle .pill{white-space:normal;font-size:9px}
 @media(max-width:620px){.filters input{flex-basis:100%}.filters select{flex:1 1 43%;max-width:none;font-size:12px;padding:5px}.entry-toggle{grid-template-columns:24px minmax(0,1fr) minmax(100px,37%) 12px}.modebar button{font-size:12px;padding:5px 9px}.entry-price{overflow-wrap:anywhere}.metric{min-width:95px}}
 
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid #e4e6d9;border-radius:9px;overflow:hidden;margin:13px 0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid #e4e6d9;border-radius:9px;overflow:hidden;margin:13px 0}
 .cards .metric{min-width:0;background:#f8f8f1;border:0;text-align:center;padding:10px 4px}
 .metric+.metric{border-left:1px solid #e0e4d7}
 .metric strong{font-size:26px;line-height:1.15;letter-spacing:-.6px;color:#234e44;font-variant-numeric:tabular-nums}
@@ -163,9 +163,12 @@ body{background:#f8f7f3;--ink:#293b3a;--muted:#586762;--line:#e4e6df;--cream:#f3
 .info[open]{float:none}
 .directory{clear:both}
 .modebar{margin:8px 0}
-@media(max-width:610px){.cards{grid-template-columns:1fr 1fr}.metric:nth-child(3){border-left:0}.metric:nth-child(n+3){border-top:1px solid #e0e4d7}.metric strong{font-size:22px}.cards .metric{padding:6px}.info{float:none}}
+@media(max-width:610px){.metric small{font-size:11px;line-height:1.3;text-wrap:balance}.metric strong{font-size:22px}.cards .metric{padding:6px}.info{float:none}}
 .metric-value{display:flex;align-items:center;justify-content:center;gap:8px}.metric small{overflow-wrap:anywhere}@media(max-width:610px){.metric-value{gap:6px}.metric-value svg{width:18px;height:18px}}
 html.embedded header > :not(.cards){display:none}html.embedded .wrap{padding-top:0}
+html.embedded body{background:#fff}
+html.embedded header .cards{margin-top:0}
+@media(max-width:380px){.cards .metric{padding:7px 2px}.metric-value{gap:4px}.metric strong{font-size:20px}}
 header .cards{margin-bottom:6px}
 #scan{margin:0 0 10px;text-align:center;color:#455e56;font-size:13px;font-weight:600;line-height:1.55;text-wrap:balance}
 </style>
@@ -177,7 +180,6 @@ header .cards{margin-bottom:6px}
 <div class="metric"><div class="metric-value"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#34759b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg><strong id="total">–</strong></div><small>countries &amp; territories</small></div>
 <div class="metric"><div class="metric-value"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#98602e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6M3 18l6.5-6.5M21 18l-6.5-6.5"/></svg><strong id="tariffs">–</strong></div><small>postal rates</small></div>
 <div class="metric"><div class="metric-value"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#498140" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6.3-6.4" stroke-width="2.2"/></svg><strong id="verified">–</strong></div><small>rates reviewed</small></div>
-<div class="metric"><div class="metric-value"><svg aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#c06119" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10.25 4a2 2 0 0 1 3.5 0L22 18a2 2 0 0 1-1.75 3H3.75A2 2 0 0 1 2 18Z" fill="#fff1d2"/><path d="M12 9v4.5M12 17v.1" stroke-width="2.3"/></svg><strong id="alerts">–</strong></div><small>source alerts</small></div>
 </div>
 </header>
 <p class="small muted" id="scan">Loading database…</p>
@@ -625,7 +627,6 @@ Array.from(new Set(groups.map(function(g){return g.region}))).sort().forEach(fun
 $('total').textContent=groups.length;
 $('tariffs').textContent=published.filter(hasDisplayableRate).length;
 $('verified').textContent=published.filter(function(r){return r.status==='verified'}).length;
-$('alerts').textContent=published.filter(hasAlert).length;
 $('scan').textContent='Last edited: '+(data.updated_at||'unknown')+' · Last automated source scan: '+(data.last_scan_at||'not yet run');
 renderUpcoming();
 var renderedDate=localDate();
