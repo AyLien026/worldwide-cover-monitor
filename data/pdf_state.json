@@ -212,7 +212,7 @@
     "findings": 0
   },
   "https://en.posta.si/PersonalSite/bulletins/Bulletin-160.pdf": {
-    "checked": "2026-12-03T10:17:04+00:00",
+    "checked": "2026-12-23T15:08:50+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
@@ -223,7 +223,7 @@
     "findings": 2
   },
   "https://en.stamps.fo/media/3151/faldari-2026-02_eng.pdf": {
-    "checked": "2026-12-03T10:17:04+00:00",
+    "checked": "2026-12-23T15:08:50+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
