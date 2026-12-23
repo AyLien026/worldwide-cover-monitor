@@ -140,6 +140,16 @@ html[data-theme="polar"] .about strong{color:#254e65}
 .map-label-leader{stroke:#86aebf;stroke-width:1;stroke-dasharray:2 2;vector-effect:non-scaling-stroke;pointer-events:none}
 .map-label.map-label-feature{font-size:11px;fill:#315d72;stroke:#eef7f8;stroke-width:3.5px}
 @media(max-width:860px){.map-label.map-label-feature{display:block;font-size:12px}}
+.eparses-map .island-name{font:700 19px Arial,sans-serif;fill:#214954;stroke:#f5fbfb;paint-order:stroke;stroke-width:4px;stroke-linejoin:round}
+.eparses-map .context-name{font:italic 17px Georgia,serif;letter-spacing:1px;fill:#567886;pointer-events:none}
+.eparses-map .grid-label{font:13px Arial,sans-serif;fill:#567886}
+.eparses-map [role=button]{cursor:pointer}
+.eparses-map [role=button]:focus-visible .island-name{fill:#0c5279;text-decoration:underline}
+.map-pin.atoll,.map-pin.atoll.active{fill:white;stroke:#7e5796;stroke-width:3}
+.status-circle.atoll,.dot.atoll{background:white;border:2px solid #7e5796}
+.pill.atoll{background:#f0e9f4;color:#69417c}
+.legend[hidden],.map-note[hidden]{display:none}
+@media(max-width:620px){.tabs .tab{flex:1 1 43%}}
 </style>
 <script>
 /* Keep Worldwide Covers olive; use polar blue when embedded on the ARGE WordPress site.
@@ -175,10 +185,11 @@ html[data-theme="polar"] .about strong{color:#254e65}
   <button type="button" class="tab" data-view="antarctic" aria-pressed="true">🐧 Antarctica</button>
   <button type="button" class="tab" data-view="arctic" aria-pressed="false">❄ Arctic</button>
   <button type="button" class="tab" data-view="subantarctic" aria-pressed="false">🌊 Subantarctic</button>
+  <button type="button" class="tab" data-view="eparses" aria-pressed="false">🇫🇷 TAAF – Îles Éparses</button>
  </div>
  <div class="inputs">
   <div class="field"><label for="search">Find a station, post office or region</label><input type="search" id="search" placeholder="Station, postmark, place..." autocomplete="off"></div>
-  <div class="field"><label for="status-filter">Station operation</label><select id="status-filter"><option value="">All operating patterns</option><option value="year-round">Year-round</option><option value="seasonal">Seasonal</option></select></div>
+  <div class="field"><label for="status-filter">Station operation</label><select id="status-filter"><option value="">All operating patterns</option><option value="year-round">Year-round</option><option value="seasonal">Seasonal</option><option value="staffed" hidden>Staffed island</option><option value="uninhabited" hidden>Uninhabited atoll</option></select></div>
   <div class="field"><label for="operator-filter">Country / operator</label><select id="operator-filter"><option value="">All operators</option></select></div>
  </div>
  <div class="quick"><span>Postal history:</span><button id="postal-only" type="button" aria-pressed="false">✉ Documented postal information</button><span>Territories:</span><button id="quick-taaf" type="button" aria-pressed="false">🇫🇷 TAAF</button><button id="quick-aat" type="button" aria-pressed="false">🇦🇺 AAT</button><span id="filter-note">Postal sites are shown with olive-green squares.</span></div>
@@ -190,8 +201,10 @@ html[data-theme="polar"] .about strong{color:#254e65}
    <title>Polar research station locations</title>
    <circle cx="280" cy="280" r="235" fill="#eaf5f9" stroke="#9ebac1" stroke-width="1.5"></circle>
   </svg>
-  <div class="legend"><span><i class="dot perm"></i> Year-round research</span><span><i class="dot seasonal"></i> Seasonal research</span><span><i class="dot postal"></i> Postal / heritage site</span><span>Temperatures are model estimates, not station observations</span></div>
-  <p class="map-note">Polar stereographic projection, with Natural Earth coastlines and place labels. Coordinates are approximate. Close markers are offset for selection; the map is not suitable for navigation.</p>
+  <div class="legend" id="island-key" hidden><span><i class="dot postal"></i> Island mail officer</span><span><i class="dot atoll"></i> Uninhabited atoll</span></div>
+  <p class="map-note" id="island-note" hidden>These tropical islands form the fifth district of the TAAF. Markers show approximate island positions, not individual post offices. The weather figures are model estimates.</p>
+  <div class="legend" id="polar-key"><span><i class="dot perm"></i> Year-round research</span><span><i class="dot seasonal"></i> Seasonal research</span><span><i class="dot postal"></i> Postal / heritage site</span><span>Temperatures are model estimates, not station observations</span></div>
+  <p class="map-note" id="polar-note">Polar stereographic projection, with Natural Earth coastlines and place labels. Coordinates are approximate. Close markers are offset for selection; the map is not suitable for navigation.</p>
  </section>
  <div class="side">
   <section class="panel" aria-labelledby="detail-title">
@@ -234,10 +247,19 @@ function localizeStatic(){
   ['aria-label','placeholder'].forEach(function(attr){var value=element.getAttribute(attr);if(value&&localText(value)!==value)element.setAttribute(attr,localText(value))})
  });
 }
+Object.assign(dePhraseMap,{
+ 'Staffed island':'Besetzte Insel','Uninhabited atoll':'Unbewohntes Atoll','Island mail officer':'Insel mit Postbeauftragtem',
+ 'These tropical islands form the fifth district of the TAAF. Markers show approximate island positions, not individual post offices. The weather figures are model estimates.':'Diese tropischen Inseln bilden den fünften Distrikt der TAAF. Die Symbole zeigen die ungefähre Lage der Inseln. Temperaturangaben beruhen auf Modellwerten.',
+ 'Approximate island or reef position, rounded to the nearest arcminute.':'Ungefähre Position der Insel oder des Riffs auf eine Bogenminute genau.'
+});
 localizeStatic();
 function localizeStationData(){
  if(!argeGerman)return;
  S.stations.forEach(function(s){
+  if(s.de){
+   s.info=s.de.info;
+   ['title','description','marks','access'].forEach(function(k){s.postal[k]=s.de[k]});
+  }
   s.info=deInfoMap[s.id]||localText(s.info);
   ['area','location_note','coordinate_precision','webcam_note'].forEach(function(key){if(s[key])s[key]=localText(s[key])});
   if(s.operator){var parts=s.operator.split(' · ');parts[0]=localText(parts[0]);s.operator=localText(parts.join(' · '))}
@@ -248,7 +270,7 @@ function localizeStationData(){
 var weatherById=new Map(),weatherState={},weatherLoading=new Set(),weatherChecked={},weatherTTL=15*60*1000;
 var S=null,L=null,view='antarctic',selected=null,territory='',postalOnly=false,filtered=[],initializing=true,listLimit=12;
 function pageSize(){return window.innerWidth<=620?6:12}
-var meta={antarctic:{title:'Antarctica',pole:-1,min:56,rings:[60,70,80]},arctic:{title:'Arctic',pole:1,min:61,rings:[65,70,80]},subantarctic:{title:'Subantarctic islands',pole:-1,min:32,rings:[40,50,60,70]}};
+var meta={eparses:{title:'TAAF · Îles Éparses',regional:true},antarctic:{title:'Antarctica',pole:-1,min:56,rings:[60,70,80]},arctic:{title:'Arctic',pole:1,min:61,rings:[65,70,80]},subantarctic:{title:'Subantarctic islands',pole:-1,min:32,rings:[40,50,60,70]}};
 var NS='http://www.w3.org/2000/svg';
 function el(tag,className,text){var n=document.createElement(tag);if(className)n.className=className;if(text!==undefined)n.textContent=localText(text);return n}
 function svg(tag,attrs){var n=document.createElementNS(NS,tag);Object.keys(attrs||{}).forEach(function(k){n.setAttribute(k,attrs[k])});return n}
@@ -261,6 +283,7 @@ function radiusAt(absLat,m){
  return 235*Math.tan((90-Math.min(90,Math.abs(absLat)))*Math.PI/360)/edge
 }
 function project(lat,lon,m){
+ if(m.regional)return [280+(lon-46)*24.5,245-(lat+17.5)*25.6];
  var radius=radiusAt(lat,m),a=lon*Math.PI/180,orient=m.pole===1?-1:1;
  return [280+radius*Math.sin(a),280+orient*radius*Math.cos(a)]
 }
@@ -271,8 +294,64 @@ function landPath(code,m){
  return c.rings.map(function(r){return polarPolygon(r,m)}).join(' ')
 }
 function padAngle(deg){return deg*Math.PI/180}
+// North-up equirectangular view centred on Madagascar, standard parallel 17.5°S.
+function islandMap(out,m){
+ var defs=svg('defs'),clip=svg('clipPath',{id:'island-clip'});
+ clip.appendChild(svg('rect',{x:3,y:3,width:554,height:484,rx:14}));
+ defs.appendChild(clip);out.appendChild(defs);
+ var chart=svg('g',{'clip-path':'url(#island-clip)'});
+ out.appendChild(chart);
+ chart.appendChild(svg('rect',{width:560,height:490,fill:'#e5f3f7'}));
+ function caption(x,y,str,cls){
+  var t=svg('text',{x:x,y:y,class:cls,'text-anchor':'middle'});
+  t.textContent=str;chart.appendChild(t);return t
+ }
+ [35,40,45,50,55].forEach(function(lon){
+  var x=project(0,lon,m)[0];
+  chart.appendChild(svg('line',{x1:x,x2:x,y1:0,y2:490,class:'map-graticule'}));
+ });
+ [10,15,20,25].forEach(function(lat){
+  var y=project(-lat,0,m)[1];
+  chart.appendChild(svg('line',{x1:0,x2:560,y1:y,y2:y,class:'map-graticule'}));
+ });
+ ['MOZ','TZA','MDG'].forEach(function(id){
+  var d=landPath(id,m);if(d)chart.appendChild(svg('path',{d:d,class:'map-land'}))
+ });
+ [40,45,50,55].forEach(function(lon){caption(project(0,lon,m)[0],24,lon+'°E','grid-label')});
+ [10,15,20,25].forEach(function(lat){caption(531,project(-lat,0,m)[1]+5,lat+'°S','grid-label')});
+ caption(283,279,loc('Madagascar','Madagaskar'),'context-name').setAttribute('transform','rotate(-68 283 279)');
+ caption(453,352,loc('Indian Ocean','Indischer Ozean'),'context-name');
+ caption(51,78,loc('Mozambique','Mosambik'),'context-name').setAttribute('transform','rotate(-65 51 78)');
+ var offsets={tromelin:[0,-24],glorieuses:[0,-24],'juan-de-nova':[-12,-25],europa:[18,37],'bassas-da-india':[-20,-30]};
+ filtered.forEach(function(s){
+  var pos=project(s.lat,s.lon,m),delta=offsets[s.id]||[0,-24],active=selected===s.id,reef=s.kind==='atoll';
+  var g=svg('g',{transform:'translate('+pos.join(' ')+')',role:'button',tabindex:'0','aria-label':s.name+', '+localText(reef?'Uninhabited atoll':'Island mail officer'),'aria-pressed':String(active)});
+  if(active)g.appendChild(svg('circle',{r:15,fill:'none',stroke:'#214954','stroke-width':2.5}));
+  g.appendChild(reef?svg('circle',{r:8,class:'map-pin atoll'}):svg('rect',{x:-9,y:-9,width:18,height:18,rx:3,class:'map-pin postal-site'}));
+  var label=svg('text',{x:delta[0],y:delta[1],'text-anchor':'middle',class:'island-name'});
+  label.textContent=s.name;g.appendChild(label);
+  g.appendChild(svg('circle',{r:15,fill:'transparent'}));
+  g.addEventListener('click',function(){choose(s.id,true)});
+  g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(s.id,true);out.querySelector('[aria-pressed=true]').focus()}});
+  out.appendChild(g)
+ });
+ $('map-heading').textContent=m.title;
+ $('map-count').textContent=filtered.length+loc(' of 5 locations',' von 5 Orten')
+}
 function renderMap(){
  var m=meta[view],out=$('polar-map');out.replaceChildren();
+ var island=!!m.regional;
+ out.classList.toggle('eparses-map',island);
+ out.setAttribute('viewBox',island?'0 0 560 490':'0 0 560 560');
+ out.setAttribute('role','group');
+ var desc=island?loc('Îles Éparses in the western Indian Ocean','Îles Éparses im westlichen Indischen Ozean'):localText(m.title);
+ out.setAttribute('aria-label',desc);out.parentElement.setAttribute('aria-label',desc);
+ $('polar-key').hidden=$('polar-note').hidden=island;
+ $('island-key').hidden=$('island-note').hidden=!island;
+ Array.from($('status-filter').options).forEach(function(o){
+  if(o.value)o.hidden=island!==['staffed','uninhabited'].includes(o.value)
+ });
+ if(island){islandMap(out,m);return}
  out.appendChild(svg('title',{})).textContent=localText(m.title)+loc(' station positions',' – Stationsstandorte');
  var defs=svg('defs'),clip=svg('clipPath',{id:'polar-clipping'});
  clip.appendChild(svg('circle',{cx:280,cy:280,r:235}));defs.appendChild(clip);out.appendChild(defs);
@@ -344,9 +423,12 @@ function renderMap(){
  $('map-heading').textContent=localText(m.title);$('map-count').textContent=loc(filtered.length+' plotted stations',filtered.length+' Stationen auf der Karte')
 }
 
+function siteNames(s){return [s.name].concat(s.alternate_names||[]).map(norm)}
 function searchData(){
- var q=norm($('search').value),status=$('status-filter').value,op=$('operator-filter').value;
+ var q=norm($('search').value).trim(),status=$('status-filter').value,op=$('operator-filter').value;
+ var exactIsland=q&&view==='eparses'&&S.stations.some(function(s){return s.region===view&&siteNames(s).includes(q)});
  return S.stations.filter(function(s){
+  if(exactIsland&&!siteNames(s).includes(q))return false;
   if(s.region!==view)return false;
   if(territory&&s.territory!==territory)return false;
   if(postalOnly&&(!s.postal||s.postal.level==='not-assessed'))return false;
@@ -363,7 +445,14 @@ function writeUrl(){
 function choose(id,write){selected=id;renderMap();renderList();renderDetails();if(write)writeUrl()}
 function setView(v,reset){if(!meta[v])return;view=v;listLimit=pageSize();if(reset){selected=null;territory='';$('search').value='';$('status-filter').value='';$('operator-filter').value=''}refresh()};
 function refresh(){
- if(!S)return;filtered=searchData();
+ if(!S)return;
+ var q=norm($('search').value).trim();
+ // A unique island name must also work from the default Antarctic tab.
+ if(q.length>=3&&territory!=='AAT'&&!$('status-filter').value&&(!$('operator-filter').value||$('operator-filter').value==='🇫🇷')&&view!=='eparses'){
+  var matches=S.stations.filter(function(s){return siteNames(s).some(function(n){return n.startsWith(q)})});
+  if(matches.length&&matches.every(function(s){return s.region==='eparses'}))view='eparses'
+ }
+ filtered=searchData();
  if(!filtered.some(function(s){return s.id===selected}))selected=filtered[0]?filtered[0].id:null;
  document.querySelectorAll('[data-view]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.view===view))});
  ['TAAF','AAT'].forEach(function(t){$('quick-'+t.toLowerCase()).setAttribute('aria-pressed',String(territory===t))});
@@ -378,7 +467,7 @@ function ensureWeather(region){
  if(!S||weatherLoading.has(region))return;
  if(weatherChecked[region]&&Date.now()-weatherChecked[region]<weatherTTL)return;
  weatherLoading.add(region);weatherState[region]='loading';
- var sts=S.stations.filter(function(s){return s.region===region&&s.lat!==-90});
+ var sts=S.stations.filter(function(s){return s.region===region&&s.lat!==-90&&s.kind!=='atoll'});
  var batches=[];for(var i=0;i<sts.length;i+=12)batches.push(sts.slice(i,i+12));
  Promise.allSettled(batches.map(function(chunk){
   var lat=chunk.map(function(s){return s.lat}).join(','),lon=chunk.map(function(s){return s.lon}).join(',');
@@ -412,10 +501,10 @@ function renderList(){
   var b=el('button','stationbutton'+(s.id===selected?' active':''));b.type='button';b.setAttribute('aria-pressed',String(s.id===selected));
   b.appendChild(el('span','status-circle '+(s.kind==='postal-site'?'postal-site':s.status)));
   var content=el('span','');
-  content.append(el('span','st-name',s.flag+' '+s.name),el('span','st-sub',s.area+' · '+localText(s.kind==='postal-site'?'Postal / heritage location':(s.status==='year-round'?'Year-round':'Seasonal'))));
+  content.append(el('span','st-name',s.flag+' '+s.name),el('span','st-sub',s.area+' · '+localText(s.kind==='atoll'?'Uninhabited atoll':s.region==='eparses'?'Island mail officer':s.kind==='postal-site'?'Postal / heritage location':(s.status==='year-round'?'Year-round':'Seasonal'))));
   b.appendChild(content);
   var temperature=el('span','list-temp',weatherText(s.id));temperature.title='Automatic weather model estimate (not an observed station thermometer)';
-  b.appendChild(temperature);
+  if(s.kind!=='atoll')b.appendChild(temperature);
   b.addEventListener('click',function(){choose(s.id,true)});
   list.appendChild(b)
  });
@@ -434,7 +523,7 @@ function renderDetails(){
  var s=filtered.find(function(v){return v.id===selected});if(!s)return;
  var head=el('div','station-head'),icon=el('span','station-flag',s.flag),intro=el('div','');
  intro.append(el('h3','station-name',s.name),el('div','station-operator',s.operator));
- intro.appendChild(el('span','pill '+(s.kind==='postal-site'?'postal-site':s.status),s.kind==='postal-site'?'POSTAL / HERITAGE':(s.status==='year-round'?'YEAR-ROUND':'SEASONAL')));head.append(icon,intro);target.appendChild(head);
+ intro.appendChild(el('span','pill '+(s.kind==='postal-site'?'postal-site':s.status),s.kind==='atoll'?'Uninhabited atoll':s.region==='eparses'?'Island mail officer':s.kind==='postal-site'?'POSTAL / HERITAGE':(s.status==='year-round'?'YEAR-ROUND':'SEASONAL')));head.append(icon,intro);target.appendChild(head);
  target.appendChild(el('p','statnote',s.info));
  target.appendChild(el('div','section-title','Postal history and cancellations'));
  var evidence=s.postal||{level:'not-assessed',title:'Not yet assessed',description:'No postal source reviewed'};
@@ -445,6 +534,10 @@ function renderDetails(){
  if(evidence.marks)panel.appendChild(el('small','',loc('Markings: ','Stempel/Vermerke: ')+evidence.marks));
  if(evidence.access)panel.appendChild(el('small','',loc('Collector access: ','Zugang für Sammler: ')+evidence.access));
  if(evidence.source_url&&evidence.source_url.startsWith('https://'))panel.appendChild(link('Postal evidence · source ↗',evidence.source_url));
+ if(evidence.covers_url){
+  var refs=el('div','actions');
+  refs.appendChild(link(loc('Illustrated covers · Delcampe 42 ↗','Belegabbildungen · Delcampe 42 ↗'),evidence.covers_url));panel.appendChild(refs)
+ }
  target.appendChild(panel);
  var geoDetails=el('details','geo-details');
  var geoSummary=el('summary','','Location, coordinates & official sources');
@@ -458,7 +551,7 @@ function renderDetails(){
  if(s.coordinate_source&&s.coordinate_source.startsWith('https://'))geoBody.appendChild(link('Geographic source ↗',s.coordinate_source));
  if(s.territory)fact(geoBody,'Postal region',localText(({TAAF:'French Southern and Antarctic Lands',AAT:'Australian Antarctic Territory',BAT:'British Antarctic Territory',SGSSI:'South Georgia & the South Sandwich Islands',NO:'Norway / Svalbard'})[s.territory]||s.territory));
  var actions=el('div','actions');
- if(/^https:\/\//.test(s.url))actions.appendChild(link('Official station website ↗',s.url));
+ if(/^https:\/\//.test(s.url))actions.appendChild(link(s.region==='eparses'?loc('TAAF island profiles ↗','Inselporträts der TAAF ↗'):'Official station website ↗',s.url));
  if(s.webcam)actions.appendChild(link('Webcam / nearby camera ↗',s.webcam));
  geoBody.appendChild(actions);
 
@@ -469,6 +562,7 @@ function renderDetails(){
  var targetPostal=({TAAF:'French Southern and Antarctic Lands (TAAF)',AAT:'Australian Antarctic Territory',BAT:'British Antarctic Territory',SGSSI:'South Georgia & South Sandwich Islands',NO:'Norway'})[s.territory];
  if(targetPostal)blog.appendChild(link('Postage reference ↗','../countries/?country='+encodeURIComponent(targetPostal)));
  target.appendChild(blog);
+ if(s.kind==='atoll')return;
  var weather=el('div','temp');
  weather.appendChild(el('strong','','Current temperature · model estimate'));
  var model=weatherById.get(s.id),value=el('span','temp-value',model?model.temp.toFixed(1)+' °C':weatherState[view]==='unavailable'||weatherState[view]==='loaded'?localText('Unavailable'):localText('Loading…'));
@@ -509,7 +603,7 @@ document.querySelectorAll('[data-view]').forEach(function(btn){btn.addEventListe
 ['search','status-filter','operator-filter'].forEach(function(id){$(id).addEventListener(id==='search'?'input':'change',function(){listLimit=pageSize();refresh()})});
 $('postal-only').addEventListener('click',function(){postalOnly=!postalOnly;selected=null;listLimit=pageSize();refresh()});
 ['TAAF','AAT'].forEach(function(t){$('quick-'+t.toLowerCase()).addEventListener('click',function(){
- if(t==='AAT')view='antarctic';
+ if(t==='AAT'){if(view==='eparses'){$('status-filter').value='';$('search').value=''}view='antarctic'}
  else if(view==='arctic')view='subantarctic';
  territory=territory===t?'':t;selected=null;listLimit=pageSize();refresh()
 })});
@@ -517,7 +611,7 @@ setInterval(function(){if(S)ensureWeather(view)},15*60*1000);
 window.addEventListener('popstate',function(){var p=new URLSearchParams(location.search),v=p.get('region');if(meta[v])view=v;selected=p.get('station')||null;refresh()});
 Promise.all([
  fetch('stations.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw Error('Station HTTP '+r.status);return r.json()}),
- fetch('land.json',{cache:'force-cache'}).then(function(r){if(!r.ok)throw Error('Land HTTP '+r.status);return r.json()}).catch(function(){return {countries:[]}})
+ fetch('land.json?v=20261223',{cache:'force-cache'}).then(function(r){if(!r.ok)throw Error('Land HTTP '+r.status);return r.json()}).catch(function(){return {countries:[]}})
 ]).then(function(results){
  S=results[0];L=results[1];if(!Array.isArray(S.stations))throw Error('Station list invalid');localizeStationData();init();
 }).catch(function(err){

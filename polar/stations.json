@@ -1,6 +1,6 @@
 {
   "title": "Worldwide Covers Polar Philately Atlas",
-  "updated": "2026-11-22",
+  "updated": "2026-12-23",
   "scope": "Curated atlas of research stations and philatelically relevant postal sites; verify marked coordinates and philatelic status independently. Site names and flags indicate operators, not territorial sovereignty.",
   "stations": [
     {
@@ -1631,6 +1631,221 @@
         "description": "Russian research activity in Barentsburg does not demonstrate a current public post office, an official local cancellation, or availability of philatelic request services. Postal details require separate review."
       },
       "kind": "research-hub"
+    },
+    {
+      "id": "tromelin",
+      "name": "Tromelin",
+      "region": "eparses",
+      "lat": -15.8833,
+      "lon": 54.5167,
+      "operator": "France · TAAF",
+      "flag": "🇫🇷",
+      "status": "staffed",
+      "area": "Îles Éparses",
+      "territory": "TAAF",
+      "alternate_names": [
+        "Île Tromelin",
+        "Île de Tromelin",
+        "Serge Frolow",
+        "Scattered Islands",
+        "Iles Eparses"
+      ],
+      "info": "The Serge Frolow weather station on this coral island north of Réunion dates to 1954. A TAAF team remained after weather observations were automated.",
+      "url": "https://taaf.fr/collectivites/presentation-des-territoires/les-iles-eparses/",
+      "search": "Tromelin",
+      "postal": {
+        "level": "documented-postal-activity",
+        "title": "Island mail officer · vaguemestre",
+        "description": "On 1 June 2007, Tromelin used its new TAAF datestamp on ordinary and registered mail. Cover 21 shows a boxed registration mark numbered 014.",
+        "postal_system": "TAAF",
+        "source_url": "https://taaf.fr/espace-philatelie/recevoir-un-courrier-des-taaf/",
+        "marks": "The first-day cancellation and the regular datestamp both bear 1 June. Compare covers 19–21.",
+        "access": "TAAF lists the island’s mail officer under CS 91297 via Le Port, Réunion. Check the full address and postage before mailing.",
+        "covers_url": "https://blog.delcampe.net/magazine/delcampe-magazine-42.pdf#page=35"
+      },
+      "kind": "postal-site",
+      "coordinate_source": "https://taaf.fr/content/uploads/2026/12/Etat-de-sante-2026-TAAF-web.pdf#page=3",
+      "coordinate_precision": "Approximate island or reef position, rounded to the nearest arcminute.",
+      "coordinate_reference_date": "2026",
+      "de": {
+        "info": "Die Wetterstation Serge Frolow auf dieser Koralleninsel nördlich von Réunion entstand 1954. Nach der Automatisierung der Wetterbeobachtung blieb ein TAAF-Team auf der Insel.",
+        "title": "Postbeauftragter der Insel · Vaguemestre",
+        "description": "Am 1. Juni 2007 verwendete Tromelin den neuen TAAF-Tagesstempel für gewöhnliche und eingeschriebene Post. Beleg 21 zeigt den R-Stempel mit der Nummer 014.",
+        "marks": "Ersttagsstempel und Tagesstempel tragen beide das Datum 1. Juni. Siehe Belege 19–21.",
+        "access": "Die TAAF führen den Postbeauftragten unter CS 91297 über Le Port, Réunion. Vor dem Versand vollständige Adresse und Porto prüfen."
+      }
+    },
+    {
+      "id": "europa",
+      "name": "Europa",
+      "region": "eparses",
+      "lat": -22.35,
+      "lon": 40.35,
+      "operator": "France · TAAF",
+      "flag": "🇫🇷",
+      "status": "staffed",
+      "area": "Îles Éparses",
+      "territory": "TAAF",
+      "alternate_names": [
+        "Île Europa",
+        "Europa Island",
+        "Scattered Islands",
+        "Iles Eparses"
+      ],
+      "info": "A coral island with a large lagoon and mangroves in the southern Mozambique Channel.",
+      "url": "https://taaf.fr/collectivites/presentation-des-territoires/les-iles-eparses/",
+      "search": "Europa",
+      "postal": {
+        "level": "documented-postal-activity",
+        "title": "Island mail officer · vaguemestre",
+        "description": "The first-day postmark reads 1 June 2007. The postal team arrived a week later and introduced the regular datestamp and registration service on 8 June.",
+        "postal_system": "TAAF",
+        "source_url": "https://taaf.fr/espace-philatelie/recevoir-un-courrier-des-taaf/",
+        "marks": "Compare the first-day and ordinary cancellations on covers 22 and 24.",
+        "access": "TAAF lists the island’s mail officer under CS 21299 via Le Port, Réunion. Check the full address and postage before mailing.",
+        "covers_url": "https://blog.delcampe.net/magazine/delcampe-magazine-42.pdf#page=35"
+      },
+      "kind": "postal-site",
+      "coordinate_source": "https://taaf.fr/content/uploads/2026/12/Etat-de-sante-2026-TAAF-web.pdf#page=3",
+      "coordinate_precision": "Approximate island or reef position, rounded to the nearest arcminute.",
+      "coordinate_reference_date": "2026",
+      "de": {
+        "info": "Koralleninsel mit großer Lagune und Mangroven im südlichen Mosambikkanal.",
+        "title": "Postbeauftragter der Insel · Vaguemestre",
+        "description": "Der Ersttagsstempel trägt das Datum 1. Juni 2007. Das Postteam traf eine Woche später ein und führte am 8. Juni den Tagesstempel und den Einschreibdienst ein.",
+        "marks": "Belege 22 und 24 zeigen den Unterschied zwischen Ersttags- und Tagesstempel.",
+        "access": "Die TAAF führen den Postbeauftragten unter CS 21299 über Le Port, Réunion. Vor dem Versand vollständige Adresse und Porto prüfen."
+      }
+    },
+    {
+      "id": "juan-de-nova",
+      "name": "Juan de Nova",
+      "region": "eparses",
+      "lat": -17.05,
+      "lon": 42.7167,
+      "operator": "France · TAAF",
+      "flag": "🇫🇷",
+      "status": "staffed",
+      "area": "Îles Éparses",
+      "territory": "TAAF",
+      "alternate_names": [
+        "Île Juan de Nova",
+        "Juan de Nova Island",
+        "Juan da Nova",
+        "Scattered Islands",
+        "Iles Eparses"
+      ],
+      "info": "This narrow island lies off the west coast of Madagascar in the Mozambique Channel.",
+      "url": "https://taaf.fr/collectivites/presentation-des-territoires/les-iles-eparses/",
+      "search": "Juan de Nova",
+      "postal": {
+        "level": "documented-postal-activity",
+        "title": "Island mail officer · vaguemestre",
+        "description": "The TAAF postal team visited on 14–15 June 2007. Covers 27 and 28 show ordinary and registered mail cancelled on 14 June.",
+        "postal_system": "TAAF",
+        "source_url": "https://taaf.fr/espace-philatelie/recevoir-un-courrier-des-taaf/",
+        "marks": "The local datestamp entered use on 14 June, after the date on the pictorial first-day cancellation.",
+        "access": "TAAF lists the island’s mail officer under CS 11298 via Le Port, Réunion. Check the full address and postage before mailing.",
+        "covers_url": "https://blog.delcampe.net/magazine/delcampe-magazine-42.pdf#page=37"
+      },
+      "kind": "postal-site",
+      "coordinate_source": "https://taaf.fr/content/uploads/2026/12/Etat-de-sante-2026-TAAF-web.pdf#page=3",
+      "coordinate_precision": "Approximate island or reef position, rounded to the nearest arcminute.",
+      "coordinate_reference_date": "2026",
+      "de": {
+        "info": "Diese schmale Insel liegt vor der Westküste Madagaskars im Mosambikkanal.",
+        "title": "Postbeauftragter der Insel · Vaguemestre",
+        "description": "Am 14. und 15. Juni 2007 besuchte das TAAF-Postteam die Insel. Die Belege 27 und 28 zeigen gewöhnliche Post und ein Einschreiben vom 14. Juni.",
+        "marks": "Der örtliche Tagesstempel kam am 14. Juni zum Einsatz, nach dem Datum des bildlichen Ersttagsstempels.",
+        "access": "Die TAAF führen den Postbeauftragten unter CS 11298 über Le Port, Réunion. Vor dem Versand vollständige Adresse und Porto prüfen."
+      }
+    },
+    {
+      "id": "glorieuses",
+      "name": "Îles Glorieuses",
+      "region": "eparses",
+      "lat": -11.5833,
+      "lon": 47.3,
+      "operator": "France · TAAF",
+      "flag": "🇫🇷",
+      "status": "staffed",
+      "area": "Îles Éparses",
+      "territory": "TAAF",
+      "alternate_names": [
+        "Grande Glorieuse",
+        "Glorioso Islands",
+        "Glorieuses",
+        "Scattered Islands",
+        "Iles Eparses"
+      ],
+      "info": "Grande Glorieuse is the main island of this archipelago northwest of Madagascar.",
+      "url": "https://taaf.fr/collectivites/presentation-des-territoires/les-iles-eparses/",
+      "search": "Îles Glorieuses",
+      "postal": {
+        "level": "documented-postal-activity",
+        "title": "Island mail officer · vaguemestre",
+        "description": "On 25 June 2007 the postal team landed on Grande Glorieuse. Most covers received a pictorial cancellation dated 1 June.",
+        "postal_system": "TAAF",
+        "source_url": "https://taaf.fr/espace-philatelie/recevoir-un-courrier-des-taaf/",
+        "marks": "The regular Glorieuses datestamp entered use on 25 June for ordinary and registered mail.",
+        "access": "TAAF lists the island’s mail officer under CS 81296 via Le Port, Réunion. Check the full address and postage before mailing.",
+        "covers_url": "https://blog.delcampe.net/magazine/delcampe-magazine-42.pdf#page=37"
+      },
+      "kind": "postal-site",
+      "coordinate_source": "https://taaf.fr/content/uploads/2026/12/Etat-de-sante-2026-TAAF-web.pdf#page=3",
+      "coordinate_precision": "Approximate island or reef position, rounded to the nearest arcminute.",
+      "coordinate_reference_date": "2026",
+      "de": {
+        "info": "Grande Glorieuse ist die Hauptinsel dieses Archipels nordwestlich von Madagaskar.",
+        "title": "Postbeauftragter der Insel · Vaguemestre",
+        "description": "Am 25. Juni 2007 landete das Postteam auf Grande Glorieuse. Die meisten Briefe erhielten einen bildlichen Stempel mit Datum 1. Juni.",
+        "marks": "Der Tagesstempel der Glorieuses kam am 25. Juni erstmals auf gewöhnlicher und eingeschriebener Post zum Einsatz.",
+        "access": "Die TAAF führen den Postbeauftragten unter CS 81296 über Le Port, Réunion. Vor dem Versand vollständige Adresse und Porto prüfen."
+      }
+    },
+    {
+      "id": "bassas-da-india",
+      "name": "Bassas da India",
+      "region": "eparses",
+      "lat": -21.4667,
+      "lon": 39.7,
+      "operator": "France · TAAF",
+      "flag": "🇫🇷",
+      "status": "uninhabited",
+      "area": "Îles Éparses",
+      "territory": "TAAF",
+      "alternate_names": [
+        "Bassas de India",
+        "Basses de Judie",
+        "Bassas da Índia",
+        "Bassas da India Atoll",
+        "Scattered Islands",
+        "Iles Eparses"
+      ],
+      "info": "High tide covers almost the entire reef. This uninhabited atoll has no permanent base.",
+      "url": "https://taaf.fr/collectivites/presentation-des-territoires/les-iles-eparses/",
+      "search": "Bassas da India",
+      "postal": {
+        "level": "stamp-subject",
+        "title": "Stamp subject · Europa cancellation",
+        "description": "Cover 23 shows the 2007 TAAF stamp depicting Bassas da India. The first-day cancellation names the neighbouring island of Europa.",
+        "postal_system": "TAAF",
+        "source_url": "https://taaf.fr/espace-philatelie/recevoir-un-courrier-des-taaf/",
+        "marks": "The stamp depicts the atoll. The cover provides no evidence of postal handling there.",
+        "access": "TAAF lists no separate mail officer for this atoll.",
+        "covers_url": "https://blog.delcampe.net/magazine/delcampe-magazine-42.pdf#page=35"
+      },
+      "kind": "atoll",
+      "coordinate_source": "https://taaf.fr/content/uploads/2026/12/Etat-de-sante-2026-TAAF-web.pdf#page=3",
+      "coordinate_precision": "Approximate island or reef position, rounded to the nearest arcminute.",
+      "coordinate_reference_date": "2026",
+      "de": {
+        "info": "Bei Flut liegt fast das gesamte Riff unter Wasser. Auf dem unbewohnten Atoll gibt es keine feste Station.",
+        "title": "Markenmotiv · Stempel von Europa",
+        "description": "Beleg 23 zeigt die TAAF-Marke von 2007 mit dem Motiv Bassas da India. Der Ersttagsstempel nennt die Nachbarinsel Europa.",
+        "marks": "Das Markenmotiv allein belegt keine postalische Bearbeitung auf dem Atoll.",
+        "access": "Die TAAF führen für dieses Atoll keinen eigenen Postbeauftragten auf."
+      }
     }
   ]
 }
