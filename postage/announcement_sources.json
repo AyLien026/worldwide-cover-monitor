@@ -82,5 +82,9 @@
   {
     "country": "Japan",
     "url": "https://www.post.japanpost.jp/service/send/oversea/information/"
+  },
+  {
+    "country": "Isle of Man",
+    "url": "https://www.iompost.com/news"
   }
 ]
