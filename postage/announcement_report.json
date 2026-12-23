@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T07:55:25+00:00",
+  "checked_at": "2026-12-23T23:23:10+00:00",
   "findings": [
     {
       "url": "https://cdn.sanity.io/files/eke1y92r/production/9a9d208903c422f0fcd3aa07f02424c4d0974c81.pdf",
@@ -156,7 +156,7 @@
       "countries": [
         "Barbados"
       ],
-      "excerpt": "stem Copyright Change Of Address Advice Of Delivery Post Shop Financial Money Orders Cashing Government Cheques About Us Contact Us place Find Postal Code mail Find Posting Box calculate Local Postage calculate Int'l Postage Home / Calculate International Postage calculate Calculate International Postage Step 1 of 4 Rates valid as of December 21, 2026. Contact us for full rate tables. Step 1: Select Category Please select the category of shipment. Select One Letters & Documents (Air) Letters & D",
+      "excerpt": "stem Copyright Change Of Address Advice Of Delivery Post Shop Financial Money Orders Cashing Government Cheques About Us Contact Us place Find Postal Code mail Find Posting Box calculate Local Postage calculate Int'l Postage Home / Calculate International Postage calculate Calculate International Postage Step 1 of 4 Rates valid as of December 23, 2026. Contact us for full rate tables. Step 1: Select Category Please select the category of shipment. Select One Letters & Documents (Air) Letters & D",
       "status": "needs_review",
       "already_linked": false
     },
@@ -287,6 +287,25 @@
       "already_linked": true
     },
     {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h18/h93/31034407747614/web-Affiche-tarifaire-Guadeloupe-Martinique_2026-11-18/web-Affiche-tarifaire-Guadeloupe-Martinique-2026-11-18.pdf",
+      "countries": [
+        "Guadeloupe",
+        "Martinique"
+      ],
+      "excerpt": "itaine en intra et inter DOM ainsi que pour les échanges entre la France métropolitaine et les DOM ; • six mois à compter du lendemain du jour de prise en charge de l’envoi pour les envois internationaux et à destination des COM, à l’exclusion de Saint Pierre et Miquelon, Saint Martin et Saint Barthélémy, qui sont traités comme des DOM. EXTRAIT DES CONDITIONS GÉNÉRALES DE VENTE APPLICABLES AUX PRESTATIONS COURRIER-COLIS DE LA POSTE (VERSION DU 1ER JANVIER 2026) HORS PRODUITS CHRONOPOST (CHRONO 1",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h20/h66/33417433972766/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Guadeloupe/Tarifs-courrier-et-colis-2027-D-part-Guadeloupe.pdf#page=11",
+      "countries": [
+        "Guadeloupe"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : GUADELOUPE, AU 01/01/2027 LETTRE VERTE • Pour les envois vers : La France, Monaco, Andorre et secteurs postaux (armée). Complément d'affranchissement aérien vers la France métropolitaine et l'Outre-mer pour les envois de plus de 100g • Délai : J+3 en intra-DOM, J+4 à J+7 vers la France métropolitaine et les autres destinations d'Outre-mer, indicatif • Complément aérien : - Vers France métropolitaine, Saint-Pierre et Miquelon et secteurs postaux : 0,02€ par tran",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
       "url": "https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf#page=1",
       "countries": [
         "Hong Kong"
@@ -339,6 +358,33 @@
       "excerpt": "a.hu. INTERNATIONAL POSTAL TARIFFS (EXTRACT) Valid from 1 May 2026 PARCELS AND EXPRESS SERVICE ITEMS Example destination countries Austria, Germany, Netherlands Italy, Spain China, USA, Hong Kong weight (up to) Non-priority international postal parcel MPL Europe Standard International EMS Non-priority international postal parcel Europe+ parcel International EMS Non-priority international postal parcel Priority international postal parcel International EMS print pack print pack print pack 0.25 kg",
       "status": "needs_review",
       "already_linked": false
+    },
+    {
+      "url": "https://www.iompost.com/news/isle-of-man-post-office-sets-out-2027-postal-prices-with-focus-on-long-term-sustainability",
+      "countries": [
+        "Isle of Man"
+      ],
+      "excerpt": "Isle of Man Post Office Sets Out 2027 Postal Prices with Focus on Long-Term Sustainability Skip to main content Latest service updates and disruptions Check delivery and collection changes before you travel or post Latest service updates and disruptions Check delivery and collection changes before you travel or post Service Updates Sending Mail Receiving Mail Business + News About Help & Support Christmas 2026 Search Search Home News Isle of Man Post Office Sets Out 2027 Postal Prices with Focus",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
+      "url": "https://www.iompost.com/news/isle-of-man-post-office-sets-out-2027-postal-prices-with-focus-on-long-term-sustainability",
+      "countries": [
+        "Isle of Man"
+      ],
+      "excerpt": "eiving Mail Business + News About Help & Support Christmas 2026 Search Search Home News Isle of Man Post Office Sets Out 2027 Postal Prices with Focus on Long-Term Sustainability Isle of Man Post Office Sets Out 2027 Postal Prices with Focus on Long-Term Sustainability Posted: 22nd December 2026 Reading time: 4 Mins Isle of Man Post Office has announced changes to its postal prices from 31st January 2027, reflecting rising delivery costs and the continued decline in the number of letters being p",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
+      "url": "https://www.iompost.com/news/isle-of-man-post-office-sets-out-2027-postal-prices-with-focus-on-long-term-sustainability",
+      "countries": [
+        "Isle of Man"
+      ],
+      "excerpt": "unced changes to its postal prices from 31st January 2027, reflecting rising delivery costs and the continued decline in the number of letters being posted. Isle of Man Post Office (IOMPO) has announced changes to its postal prices from 31st January 2027, reflecting rising delivery costs and the continued decline in the number of letters being posted. As an essential service provider for the Island, IOMPO remains committed to delivering dependable and accessible postal services that connect comm",
+      "status": "needs_review",
+      "already_linked": true
     },
     {
       "url": "https://www.jerseypost.com/letters-and-parcels/sending/letters/",
@@ -404,6 +450,24 @@
       "already_linked": false
     },
     {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h4a/h6a/33417433808926/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Martinique/Tarifs-courrier-et-colis-2027-D-part-Martinique.pdf#page=8",
+      "countries": [
+        "Martinique"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : MARTINIQUE, AU 01/01/2027 2 kg 33,85 € 58,00 € 83,58 € 3 kg 36,05 € 68,53 € 112,39 € 5 kg 38,20 € 89,66 € 169,21 € VALEUR DECLAREE COMPL MET/MON/ANDO/DOM/TOM/CT - Tarif par tranche 100.00 ? 0,50 € 0,50 € 0,50 € CRBT COURRIER INTERIEUR 13,20 € 13,20 € 13,20 € AR COURRIER NATIONAL 1,50 € 1,50 € 1,50 € ETIQUETTE DE SUIVI VERS LA FRANCE STICKER SUIVI Le sticker suivi vous permet de transformer vos courriers affranchis en lettre verte en courrier suivi • A coller : ",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h4a/h6a/33417433808926/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Martinique/Tarifs-courrier-et-colis-2027-D-part-Martinique.pdf#page=11",
+      "countries": [
+        "Martinique"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : MARTINIQUE, AU 01/01/2027 • Complément aérien : - Vers France métropolitaine, Saint-Pierre et Miquelon et secteurs postaux : 0,02€ par tranche de 10g. - Vers La Réunion, Mayotte, Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna, T.A.A.F. : 0,05€ par tranche de 10g. • Tarifs : Tarifs nets. Le lot de100 du C4 n'est pas vendu au réseau. Le tarif dégressif y est appliqué au lot de 10 • Canaux de vente : - Au guichet dans les bureaux de poste - Dans les éta",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
       "url": "https://www.mauritiuspost.mu/app/uploads/2026/04/Tariff-2026.pdf",
       "countries": [
         "Mauritius"
@@ -428,7 +492,18 @@
         "Norway",
         "Svalbard (Spitsbergen)"
       ],
-      "excerpt": "erker for følgende satser: Innenlands: «Lite», «stort» og «ekstra stort» Europa: «Lite» Resten av verden: «Lite» Du kan kombinere valørløse frimerker med andre frimerker for å dekke høyere portosatser, både innenlands og til utlandet. Frimerker utgitt etter tidligere vektsatser kan fortsatt benyttes. De tilsvarer følgende nye satser fra 1. februar 2026 . Hva er leveringstiden for brev og små pakker? Veiledende leveringstid for all post er to–tre virkedager i hele Norge. Til Europa og resten av v",
+      "excerpt": "ten.no. Vi gir ut valørløse frimerker for følgende satser: Innenlands: «Lite», «stort» og «ekstra stort» Europa: «Lite» Resten av verden: «Lite» Du kan kombinere valørløse frimerker med andre frimerker for å dekke høyere portosatser, både innenlands og til utlandet. Frimerker utgitt etter tidligere vektsatser kan fortsatt benyttes. De tilsvarer følgende nye satser fra 1. februar 2026 . Hva er leveringstiden for brev og små pakker? Veiledende leveringstid for all post er to–tre virkedager i hele ",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
+      "url": "https://www.posten.no/sende/i-norge/brev",
+      "countries": [
+        "Jan Mayen",
+        "Norway",
+        "Svalbard (Spitsbergen)"
+      ],
+      "excerpt": "gende nye satser fra 1. februar 2026 . Hva er leveringstiden for brev og små pakker? Veiledende leveringstid for all post er to–tre virkedager i hele Norge. Til Europa og resten av verden er leveringstiden 4–10 virkedager. Vi leverer post annenhver dag til din postkasse. Les mer om levering annenhver dag. Kan jeg bruke mine gamle frimerker? Ja, det kan du. Se konverteringstabell her. Nyttige lenker Kjøp frimerker i nettbutikken Bedrift? Kjøp frimerker her Farlig og forbudt innhold Mål og vekt Ma",
       "status": "needs_review",
       "already_linked": true
     },
@@ -527,7 +602,7 @@
       "countries": [
         "Ross Dependency"
       ],
-      "excerpt": " 1 – 12 products of 42 products) Sort By: Featured Items Newest Items Best Selling A to Z Z to A By Review Price: Ascending Price: Descending New Add to Cart The item has been added 2026 Ross Dependency Underwater World Miniature Sheet First Day Cover MSRP: Was: Now: $10.17 New Add to Cart The item has been added 2026 Ross Dependency Underwater World Set of Mint Stamps MSRP: Was: Now: $9.90 New Add to Cart The item has been added 2026 Ross Dependency Underwater World $4.20 Stamp MSRP: Was: Now: ",
+      "excerpt": " 1 – 12 products of 42 products) Sort By: Featured Items Newest Items Best Selling A to Z Z to A By Review Price: Ascending Price: Descending New Add to Cart The item has been added 2026 Ross Dependency Underwater World Miniature Sheet First Day Cover MSRP: Was: Now: $10.23 New Add to Cart The item has been added 2026 Ross Dependency Underwater World Set of Mint Stamps MSRP: Was: Now: $9.96 New Add to Cart The item has been added 2026 Ross Dependency Underwater World $4.20 Stamp MSRP: Was: Now: ",
       "status": "needs_review",
       "already_linked": false
     },
@@ -667,13 +742,94 @@
       "already_linked": false
     },
     {
-      "url": "https://www.correo.com.uy/documents/20182/2118550/Tarifario%2BVentanilla%2Bvigente%2Bdesde%2Bel%2B1%2Bde%2Bnoviembre%2Bde%2B%2B2026.pdf/71495f63-d3e2-4987-9abc-132bf4ab98c1#page=2",
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h3d/h9d/31034407452702/2026-04-07_Particuliers-Guyane/2026-04-07-Particuliers-Guyane.pdf#page=8",
       "countries": [
-        "Uruguay"
+        "French Guiana"
       ],
-      "excerpt": "1/15 TARIFAS VENTANILLA NACIONALES ALQUILER DE CASILLAS DE CORREO Una vez superado el plazo o dimensiones del servicio contratado, se cobrará tasa de almacenaje: Paquetes: $55 por kg / Cartas: $330 por kg. Vigencia a partir del 01/11/2026 para todo el país. (los precios están en moneda nacional) 2/16 EMBALAJE PREPAGO BONIFICADO Tipo Precio Cajas de cartón Tipo A (25*20*15) Tipo B (43*30*30) Tipo C (60*40*40) $ 61 $ 90 $ 138 Tipo Precio Lámina Boniﬁcada Valor Único Primer Porte Simple Lámina Boni",
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : GUYANE, AU 01/04/2026 3 kg 33,55 € 68,53 € 112,39 € 5 kg 35,55 € 89,66 € 169,21 € VALEUR DECLAREE COMPL MET/MON/ANDO/DOM/TOM/CT - Tarif par tranche 100.00 ? 0,50 € 0,50 € 0,50 € CRBT COURRIER INTERIEUR 13,20 € 13,20 € 13,20 € AR COURRIER NATIONAL 1,45 € 1,45 € 1,45 € ETIQUETTE DE SUIVI VERS LA FRANCE STICKER SUIVI Le sticker suivi vous permet de transformer vos courriers affranchis en lettre verte en courrier suivi • A coller : Sur les envois affranchis en lett",
       "status": "needs_review",
       "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h3d/h9d/31034407452702/2026-04-07_Particuliers-Guyane/2026-04-07-Particuliers-Guyane.pdf#page=11",
+      "countries": [
+        "French Guiana"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : GUYANE, AU 01/04/2026 • Complément aérien : - Vers France métropolitaine, Saint-Pierre et Miquelon et secteurs postaux : 0,02€ par tranche de 10g. - Vers La Réunion, Mayotte, Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna, T.A.A.F. : 0,05€ par tranche de 10g • Tarifs : Tarifs nets. • Canaux de vente : - Au guichet dans les bureaux de poste - Dans les établissements courrier - Sur le site laposte.fr (coût d'une connexion Internet) - Dans les établisse",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h0e/h18/33417434136606/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Guyane/Tarifs-courrier-et-colis-2027-D-part-Guyane.pdf#page=8",
+      "countries": [
+        "French Guiana"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : GUYANE, AU 01/01/2027 ETIQUETTE DE SUIVI VERS LA FRANCE STICKER SUIVI Le sticker suivi vous permet de transformer vos courriers affranchis en lettre verte en courrier suivi • A coller : Sur les envois affranchis en lettre verte • Pour les envois vers : Les échanges à l'intérieur de et entre la France métropolitaine, Monaco, Guadeloupe, Martinique, Guyane, Réunion, Mayotte, Saint Pierre et Miquelon, Saint Martin, Saint Barthélémy • Suivi : Pour savoir quand le c",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h0e/h18/33417434136606/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Guyane/Tarifs-courrier-et-colis-2027-D-part-Guyane.pdf#page=10",
+      "countries": [
+        "French Guiana"
+      ],
+      "excerpt": " : J+3 en intra-DOM, J+4 à J+7 vers la France métropolitaine et les autres destinations d'Outre-mer, indicatif • Complément aérien : - Vers France métropolitaine, Saint-Pierre et Miquelon et secteurs postaux : 0,02€ par tranche de 10g. - Vers La Réunion, Mayotte, Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna, T.A.A.F. : 0,05€ par tranche de 10g • Tarifs : Tarifs nets. Le lot de100 du C4 n'est pas vendu au réseau. Les tarifs dégressifs y sont appliqués au lot de 10 • Canaux de vente :",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h3f/h9a/31034407518238/2026-04-07_Particuliers-LaR%C3%A9union/2026-04-07-Particuliers-LaR-union.pdf#page=10",
+      "countries": [
+        "Réunion"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : RÉUNION, AU 01/04/2026 - Vers Mayotte : 0,02€ par tranche de 10g - Vers Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna, T.A.A.F. : 0,11€ par tranche de 10g • Tarifs : Tarifs nets. • Canaux de vente : - Au guichet dans les bureaux de poste - Dans les établissements courrier - Sur le site laposte.fr (coût d'une connexion Internet) - Dans les établissements La Poste Relais - Dans les établissements La Poste Agences Communales PRODUITS DIMENSIO NS (MM) T",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h95/h11/33417434300446/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20La%20R%C3%A9union/Tarifs-courrier-et-colis-2027-D-part-La-R-union.pdf#page=8",
+      "countries": [
+        "Réunion"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : RÉUNION, AU 01/01/2027 ETIQUETTE DE SUIVI VERS LA FRANCE STICKER SUIVI Le sticker suivi vous permet de transformer vos courriers affranchis en lettre verte en courrier suivi • A coller : Sur les envois affranchis en lettre verte • Pour les envois vers : Les échanges à l'intérieur de et entre la France métropolitaine, Monaco, Guadeloupe, Martinique, Guyane, Réunion, Mayotte, Saint Pierre et Miquelon, Saint Martin, Saint Barthélémy • Suivi : Pour savoir quand le ",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h95/h11/33417434300446/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20La%20R%C3%A9union/Tarifs-courrier-et-colis-2027-D-part-La-R-union.pdf#page=10",
+      "countries": [
+        "Réunion"
+      ],
+      "excerpt": " FM (2022) 7KG BOITE XL 400 x 275 x 195 43,29 € PAE OM FM XXL 10KG C215 2026 500 x 375 x 250 52,49 € PRÊT-À-ENVOYER COURRIER VERS LA FRANCE PRÊT-À-POSTER LETTRE VERTE Enveloppes prétimbrées au tarif Lettre verte. • Pour les envois vers : La France, Monaco, Andorre et secteurs postaux (armée). Complément d'affranchissement aérien vers la France métropolitaine et l'Outre-mer pour les envois de plus de 100g • Délais indicatifs : J+3 en intra-DOM, J+4 à J+7 vers la France métropolitaine et les autre",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h7e/h99/31034407583774/2026-04-07_Particuliers-Mayotte/2026-04-07-Particuliers-Mayotte.pdf#page=11",
+      "countries": [
+        "Mayotte"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : MAYOTTE, AU 01/04/2026 PRÊT-À-POSTER LETTRE VERTE Enveloppes prétimbrées au tarif Lettre verte. • Pour les envois vers : La France, Monaco, Andorre et secteurs postaux (armée). Complément d'affranchissement aérien vers la France métropolitaine et l'Outre-mer pour les envois de plus de 100g • Délais indicatifs : J+3 en intra-DOM, J+4 à J+7 vers la France métropolitaine et les autres destinations d'Outre-mer, indicatif • Complément aérien : - Vers France métropol",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h7f/h0d/33417434464286/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Mayotte/Tarifs-courrier-et-colis-2027-D-part-Mayotte.pdf#page=8",
+      "countries": [
+        "Mayotte"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : MAYOTTE, AU 01/01/2027 250 g 27,05 € 38,86 € 41,82 € 500 g 29,35 € 38,86 € 41,82 € 1 kg 31,55 € 47,35 € 54,29 € 2 kg 33,85 € 58,00 € 83,58 € 3 kg 36,05 € 68,53 € 112,39 € 5 kg 38,20 € 89,66 € 169,21 € VALEUR DECLAREE COMPL MET/MON/ANDO/DOM/TOM/CT - Tarif par tranche 100.00 ? 0,50 € 0,50 € 0,50 € CRBT COURRIER INTERIEUR 13,20 € 13,20 € 13,20 € AR COURRIER NATIONAL 1,50 € 1,50 € 1,50 € ETIQUETTE DE SUIVI VERS LA FRANCE STICKER SUIVI Le sticker suivi vous permet d",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h7f/h0d/33417434464286/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20Mayotte/Tarifs-courrier-et-colis-2027-D-part-Mayotte.pdf#page=11",
+      "countries": [
+        "Mayotte"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : MAYOTTE, AU 01/01/2027 • Complément aérien : - Vers France métropolitaine et secteurs postaux : 0,02€ par tranche de 10g - Vers La Réunion : 0,02€ par tranche de 10g - Vers Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna, T.A.A.F. : 0,11€ par tranche de 10g • Tarifs : Tarifs nets. Le lot de100 du C4 n'est pas vendu au réseau. Les tarifs dégressifs y sont appliqués au lot de 10 • Canaux de vente : - Au guichet dans les bureaux de poste - Dans les établ",
+      "status": "needs_review",
+      "already_linked": true
     },
     {
       "url": "https://site.post.ch/de/ueber-uns/anpassung-angebot-briefe-und-pakete",
@@ -847,12 +1003,29 @@
       "already_linked": false
     },
     {
-      "url": "https://www.laposte.fr/pp/c/produits-collectionneurs",
+      "url": "https://www.iompost.com/news",
       "countries": [
-        "Andorra",
-        "France"
+        "Isle of Man"
       ],
-      "excerpt": " Timbre TAAF - Plongeurs de l'extraordinaire Bientôt disponible Voir le produit Nouveauté La Poste Timbre TAAF - Carnets de pêche Bientôt disponible Voir le produit Nouveauté La Poste Bloc 4 timbres TAAF - Les océanites Bientôt disponible Voir le produit Livraison offerte Nouveauté La Poste Collector 4 timbres - Plats de saison - Hiver - La tartiflette - Lettre Verte 20g / France Bientôt disponible Voir le produit Nouveauté La Poste Timbre Polynésie Française - Taumi - Objet ambassadeur de Polyn",
+      "excerpt": "Isle of Man Post Office Skip to main content Latest service updates and disruptions Check delivery and collection changes before you travel or post Latest service updates and disruptions Check delivery and collection changes before you travel or post Service Updates Sending Mail Receiving Mail Business + News About Help & Support Christmas 2026 Search Search Home News Isle of Man Post Office News All Press Releases Blog Business Solutions Stamps & Coins Search News Isle of Man Post Office Sets O",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.iompost.com/news",
+      "countries": [
+        "Isle of Man"
+      ],
+      "excerpt": "rch Search Home News Isle of Man Post Office News All Press Releases Blog Business Solutions Stamps & Coins Search News Isle of Man Post Office Sets Out 2027 Postal Prices with Focus on Long-Term Sustainability Read More Isle of Man Post Office Announces New Board Appointments Read More Isle of Man Post Office Announces 2026 Christmas Arrangements Read More Expressions of Interest Sought for Post Office Services in Ramsey Read More Life of Inventor John Harrison commemorated in new stamp collect",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.iompost.com/news",
+      "countries": [
+        "Isle of Man"
+      ],
+      "excerpt": "ection in honour of visit by H.M. King Charles III Lord of Mann Read More First ‹ 1 2 3 … › Last Page 1 of 7 pages Stay up to date with Isle of Man Post Office news, service updates, offers, and promotions. Email address * Subscribe Popular services Track Your Mail Find a Postcode Postal Services Near You Online Postage Click & Dispatch Stamps & Coins Foreign Exchange Redelivery Isle of Man Post Office A Statutory Board of Tynwald Registered office: Postal Headquarters, Spring Valley Industrial ",
       "status": "needs_review",
       "already_linked": false
     },
@@ -862,7 +1035,7 @@
         "Andorra",
         "France"
       ],
-      "excerpt": "ette - Lettre Verte 20g / France Bientôt disponible Voir le produit Nouveauté La Poste Timbre Polynésie Française - Taumi - Objet ambassadeur de Polynésie française Outre-Mer 2 ,10€ Prix 2,10€ Ajouter au panier Nouveauté La Poste Collection de France - 4ème trimestre 2026 72 ,88€ Prix 72,88€ Ajouter au panier Livraison offerte Nouveauté La Poste Collector 8 timbres - Les maisons créoles de Martinique - La maison Rimbaud - Lettre Verte 20g / France 15 ,00€ Prix 15,00€ Ajouter au panier Nouveauté ",
+      "excerpt": "auté La Poste Bloc 4 timbres TAAF - Les océanites Bientôt disponible Voir le produit Nouveauté La Poste Collector 4 timbres - Plats de saison - Hiver - La tartiflette - Lettre Verte 20g / France Bientôt disponible Voir le produit Nouveauté La Poste Timbre Polynésie Française - Taumi - Objet ambassadeur de Polynésie française Outre-Mer 2 ,10€ Prix 2,10€ Ajouter au panier Nouveauté La Poste Collection de France - 4ème trimestre 2026 72 ,88€ Prix 72,88€ Ajouter au panier Nouveauté La Poste Collecto",
       "status": "needs_review",
       "already_linked": false
     },
@@ -872,7 +1045,17 @@
         "Andorra",
         "France"
       ],
-      "excerpt": "llector 8 timbres - Les maisons créoles de Martinique - La maison Rimbaud - Lettre Verte 20g / France 15 ,00€ Prix 15,00€ Ajouter au panier Nouveauté La Poste Livre des timbres de l'année 2026 - sans bloc inclus 106 ,78€ Prix 106,78€ Ajouter au panier La Poste Livre des timbres de l'année 2026 En rupture de stock Voir le produit La Poste Document philatélique - Maison des gouverneurs de Mayotte Non applicable 6 ,50€ Prix 6,50€ Ajouter au panier Livraison offerte La Poste Feuille de 15 timbres - ",
+      "excerpt": ",10€ Ajouter au panier Nouveauté La Poste Collection de France - 4ème trimestre 2026 72 ,88€ Prix 72,88€ Ajouter au panier Nouveauté La Poste Collector 8 timbres - Les maisons créoles de Martinique - La maison Rimbaud - Lettre Verte 20g / France 15 ,00€ Prix 15,00€ Ajouter au panier Nouveauté La Poste Livre des timbres de l'année 2026 - sans bloc inclus 106 ,78€ Prix 106,78€ Ajouter au panier La Poste Livre des timbres de l'année 2026 En rupture de stock Voir le produit La Poste Document philaté",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/pp/c/produits-collectionneurs",
+      "countries": [
+        "Andorra",
+        "France"
+      ],
+      "excerpt": "nclus 106 ,78€ Prix 106,78€ Ajouter au panier La Poste Livre des timbres de l'année 2026 En rupture de stock Voir le produit La Poste Document philatélique - Maison des gouverneurs de Mayotte Non applicable 6 ,50€ Prix 6,50€ Ajouter au panier La Poste Feuille de 15 timbres - Maison des gouverneurs de Mayotte - Lettre internationale 20g / International 33 ,75€ Prix 33,75€ Ajouter au panier La Poste Timbre - Maison des gouverneurs de Mayotte - Lettre internationale 20g / International 2 ,25€ Prix ",
       "status": "needs_review",
       "already_linked": false
     },
@@ -882,27 +1065,7 @@
         "Andorra",
         "France"
       ],
-      "excerpt": "anier Lindner Bandes Klemmfix double soudure 156 x 116 mm pour blocs de timbres. 8 ,50€ Prix 8,50€ Ajouter au panier Lindner Reliure Publica M Lindner à 4 anneaux. Couleur - Bordeaux 33 ,00€ Prix 33,00€ Plus de variantes disponibles Ajouter au panier Livraison offerte Michel Catalogue de cotation Michel timbres d'Europe région des Alpes 2026. 79 ,00€ Prix 79,00€ Ajouter au panier Livraison offerte Michel Catalogue de cotation Michel timbres d'Europe du centre 2026. 79 ,00€ Prix 79,00€ Ajouter au",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
-      "url": "https://www.laposte.fr/boutique/c/accessoirescollectionneurs?q=%3Acategory%3Aalbumspourtimbre%3Acategory%3Alivresdecotation%3Acategory%3Aaccessoiresphilateliques%3Acategory%3Alivrespourtimbres",
-      "countries": [
-        "Andorra",
-        "France"
-      ],
-      "excerpt": "0€ Prix 79,00€ Ajouter au panier Livraison offerte Michel Catalogue de cotation Michel timbres d'Europe du centre 2026. 79 ,00€ Prix 79,00€ Ajouter au panier Michel Catalogue de cotation Michel monnaies Allemandes 2026. 45 ,00€ Prix 45,00€ Ajouter au panier Yvert et Tellier Catalogue Mondial des nouveautés de timbres 2025 en couleurs. 44 ,90€ Prix 44,90€ Ajouter au panier Philantologie Panorama des timbres-poste de France 1849-2001 édition La Poste. 15 ,00€ Prix 15,00€ Ajouter au panier 1 2 3 4 ",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
-      "url": "https://www.laposte.fr/boutique/c/accessoirescollectionneurs?q=%3Acategory%3Aalbumspourtimbre%3Acategory%3Alivresdecotation%3Acategory%3Aaccessoiresphilateliques%3Acategory%3Alivrespourtimbres",
-      "countries": [
-        "Andorra",
-        "France"
-      ],
-      "excerpt": "ironnementaux Applications La Poste Toutes nos applications Restons connectés Linkedin Instagram X Tiktok Facebook Youtube Threads Nos Services Envoyer sans vous déplacer Envois urgents Déménagement, Absence Services Seniors Digiposte L'identité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral G",
+      "excerpt": "ube Threads Nos Services Envoyer sans vous déplacer Envois urgents Déménagement, Absence Services Seniors Digiposte L'identité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral Grille de tarifs Courrier Grille de tarifs Colis Affiches tarifaires courrier colis Tarifs La Poste 2027 La Poste vous a",
       "status": "needs_review",
       "already_linked": false
     },
@@ -916,11 +1079,11 @@
       "already_linked": false
     },
     {
-      "url": "https://www.jerseypost.com/media/3870/p-1039_10_consumer_price_rise_2027_a5_flyer-1.pdf#page=1",
+      "url": "https://www.jerseypost.com/media/3871/consumer-price-rise-2027-v2.pdf#page=1",
       "countries": [
         "Jersey"
       ],
-      "excerpt": "2027 POSTAGE PRICES Effective from 5th January 2027",
+      "excerpt": "2027 POSTAGE PRICES Effective from 5th January 2027 POSTAGEPOSTAGE PRICESPRICES POSTAGE PRICES",
       "status": "needs_review",
       "already_linked": false
     },
@@ -1024,11 +1187,56 @@
       "already_linked": false
     },
     {
-      "url": "https://www.posta-romana.ro/cnpr-data/_editor/files/09__TARIFE_NEUNIVERSALE_INTERNE_PE_BAZA_DE_CONTRACT_01_01_2027.pdf#page=1",
+      "url": "https://www.iompost.com/news/life-of-inventor-john-harrison-commemorated-in-new-stamp-collection",
       "countries": [
-        "Romania"
+        "Isle of Man"
       ],
-      "excerpt": "COMPANIA NAȚIONALĂ POȘTA ROMÂNĂ ANEXA 9 VALABILE ÎNCEPÂND CU 1 IANUARIE 2027 DENUMIREA PRESTAȚIEI Tarif cu TVA (lei) standardizate nestandardizate 1 PUBLICITATE PRIN POȘTĂ - ADRESATĂ Până la 100g 5.00 5.50 Peste 100 până la 500g inclusiv 6.00 6.50 Peste 500 până la 2000g inclusiv 8.00 8.50 2 până la 50 grame, inclusiv 0.20 0.30 0.60 0.90 nu se aplică Peste 50 de grame până la 100 grame, inclusiv 0.40 0.50 0.80 1.40 nu se aplică Peste 100 grame până la 500 grame, inclusiv 0.80 0.90 1.40 1.90 nu s",
+      "excerpt": "Life of Inventor John Harrison commemorated in new stamp collection Skip to main content Latest service updates and disruptions Check delivery and collection changes before you travel or post Latest service updates and disruptions Check delivery and collection changes before you travel or post Service Updates Sending Mail Receiving Mail Business + News About Help & Support Christmas 2026 Search Search Home News Life of Inventor John Harrison commemorated in new stamp collection Life of Inventor ",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.iompost.com/news/life-of-inventor-john-harrison-commemorated-in-new-stamp-collection",
+      "countries": [
+        "Isle of Man"
+      ],
+      "excerpt": "News About Help & Support Christmas 2026 Search Search Home News Life of Inventor John Harrison commemorated in new stamp collection Life of Inventor John Harrison commemorated in new stamp collection Posted: 15th September 2026 Reading time: 3 Mins Isle of Man Post Office is delighted to celebrate the extraordinary life and achievements of John Harrison through this special stamp issue. Harrison’s pioneering work in precision timekeeping and the development of the marine chronometer transformed",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.iompost.com/news/life-of-inventor-john-harrison-commemorated-in-new-stamp-collection",
+      "countries": [
+        "Isle of Man"
+      ],
+      "excerpt": "articular connection to this story. It has been a privilege to work with Dr John C Taylor OBE in studying Harrison’s life and achievements through this special set of six stamps, celebrating an invention that changed navigation forever. Released on 20th September 2026, the John Harrison Life & Inventions issue is available online at iomstamps.com/collections/JohnHarrison . The collection includes a Set, First Day Cover, Presentation Pack, Prestige Booklet and Booklet Pane Share Latest News See A",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.iompost.com/news/manx-buses-and-horse-tram-anniversaries-celebrated-through-new-stamp-collection-in-honour-of-visit-by-h-m-king-charles-iii-lord-of-mann",
+      "countries": [
+        "Isle of Man"
+      ],
+      "excerpt": "Manx Buses & Horse Tram anniversaries celebrated through new stamp collection in honour of visit by H.M. King Charles III Lord of Mann Skip to main content Latest service updates and disruptions Check delivery and collection changes before you travel or post Latest service updates and disruptions Check delivery and collection changes before you travel or post Service Updates Sending Mail Receiving Mail Business + News About Help & Support Christmas 2026 Search Search Home News Manx Buses & Horse",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.iompost.com/news/manx-buses-and-horse-tram-anniversaries-celebrated-through-new-stamp-collection-in-honour-of-visit-by-h-m-king-charles-iii-lord-of-mann",
+      "countries": [
+        "Isle of Man"
+      ],
+      "excerpt": "vel or post Service Updates Sending Mail Receiving Mail Business + News About Help & Support Christmas 2026 Search Search Home News Manx Buses & Horse Tram anniversaries celebrated through new stamp collection in honour of visit by H.M. King Charles III Lord of Mann Manx Buses & Horse Tram anniversaries celebrated through new stamp collection in honour of visit by H.M. King Charles III Lord of Mann Posted: 14th July 2026 Reading time: 3 Mins Isle of Man Stamps & Coins are delighted to announce t",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.iompost.com/news/manx-buses-and-horse-tram-anniversaries-celebrated-through-new-stamp-collection-in-honour-of-visit-by-h-m-king-charles-iii-lord-of-mann",
+      "countries": [
+        "Isle of Man"
+      ],
+      "excerpt": "nd preserving the Isle of Man's unique heritage. Produced in collaboration with Isle of Man Transport and the Barry Edwards Collection, officially issued on 31st July 2026 as part of Isle of Man Transport Week 2026, the collection is a tribute to generations of transport workers, volunteers and enthusiasts whose dedication has ensured that the Island's transport heritage continues to thrive for residents and visitors alike. The first trio of stamps commemorate the 50th anniversary of the nationa",
       "status": "needs_review",
       "already_linked": false
     }
