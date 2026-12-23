@@ -322,7 +322,7 @@ function islandMap(out,m){
  caption(283,279,loc('Madagascar','Madagaskar'),'context-name').setAttribute('transform','rotate(-68 283 279)');
  caption(453,352,loc('Indian Ocean','Indischer Ozean'),'context-name');
  caption(51,78,loc('Mozambique','Mosambik'),'context-name').setAttribute('transform','rotate(-65 51 78)');
- var offsets={tromelin:[0,-24],glorieuses:[0,-24],'juan-de-nova':[-12,-25],europa:[18,37],'bassas-da-india':[-20,-30]};
+ var offsets={tromelin:[-30,-24],glorieuses:[0,-24],'juan-de-nova':[-12,-25],europa:[18,37],'bassas-da-india':[-20,-30]};
  filtered.forEach(function(s){
   var pos=project(s.lat,s.lon,m),delta=offsets[s.id]||[0,-24],active=selected===s.id,reef=s.kind==='atoll';
   var g=svg('g',{transform:'translate('+pos.join(' ')+')',role:'button',tabindex:'0','aria-label':s.name+', '+localText(reef?'Uninhabited atoll':'Island mail officer'),'aria-pressed':String(active)});
@@ -330,7 +330,9 @@ function islandMap(out,m){
   g.appendChild(reef?svg('circle',{r:8,class:'map-pin atoll'}):svg('rect',{x:-9,y:-9,width:18,height:18,rx:3,class:'map-pin postal-site'}));
   var label=svg('text',{x:delta[0],y:delta[1],'text-anchor':'middle',class:'island-name'});
   label.textContent=s.name;g.appendChild(label);
-  g.appendChild(svg('circle',{r:15,fill:'transparent'}));
+  // Include the gap between each caption and marker in its touch target.
+  var top=delta[1]<0?delta[1]-19:-13;
+  g.appendChild(svg('rect',{x:Math.min(-19,delta[0]-19),y:top,width:38+Math.abs(delta[0]),height:(delta[1]<0?13:delta[1]+6)-top,fill:'transparent'}));
   g.addEventListener('click',function(){choose(s.id,true)});
   g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(s.id,true);out.querySelector('[aria-pressed=true]').focus()}});
   out.appendChild(g)
