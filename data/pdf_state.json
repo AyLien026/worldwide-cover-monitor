@@ -234,7 +234,7 @@
     "findings": 0
   },
   "https://en.stamps.fo/media/3124/posta-stamp-01-2026_eng.pdf": {
-    "checked": "2026-12-04T08:51:32+00:00",
+    "checked": "2026-12-24T15:03:59+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
@@ -245,7 +245,7 @@
     "findings": 0
   },
   "https://www.philatelie.li/shop/resources/cms/Broschuere_November2026_EN_A5_ANSICHT.pdf": {
-    "checked": "2026-12-04T08:51:32+00:00",
+    "checked": "2026-12-24T15:03:59+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
