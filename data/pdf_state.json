@@ -256,7 +256,7 @@
     "findings": 4
   },
   "https://www.philatelie.li/shop/resources/cms/Broschuere_September2026_EN_A5_ANSICHT.pdf": {
-    "checked": "2026-12-05T08:33:23+00:00",
+    "checked": "2026-12-25T15:07:15+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
@@ -267,7 +267,7 @@
     "findings": 4
   },
   "https://www.lecarredencre.fr/wp-content/uploads/2026/08/07-26-Philinfo-Recup-BD-HD-V2.pdf": {
-    "checked": "2026-12-05T08:33:23+00:00",
+    "checked": "2026-12-25T15:07:15+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
