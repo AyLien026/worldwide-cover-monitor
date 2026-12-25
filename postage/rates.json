@@ -1,6 +1,6 @@
 {
   "title": "Worldwide Covers – International Postage Rates",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-25",
   "purpose": "International standard letters from the listed origin to Germany, except entries explicitly labeled for Europe or the rest of the world. Germany's rate is worldwide.",
   "disclaimer": "Indicative information; do not frank without confirming the current official tariff. Source watcher checks price text, not tariff applicability.",
   "rates": [
@@ -3397,16 +3397,22 @@
       "economy": null,
       "priority": null,
       "weight_g": 50,
-      "notes": "Slovenská pošta official international universal postal service tariff 'Listová zásielka', valid from 1 January 2026, printed page IV.L/3: ordinary unregistered List to Europe including Germany up to 50 g: 3.20 EUR, VAT exempt. This is the Europe zone, not the lower separate Czech Republic tariff of 2.50 EUR or Rest of World rate 3.60 EUR.",
+      "notes": "Ordinary letter to Europe, including Germany, up to 50 g (List, LMA.2.1): 3.20 EUR in 2026. From 1 January 2027 the regulatory ceiling rises to 3.30 EUR. Slovenská pošta has announced a new price list, but the price for this service has yet to be confirmed.",
       "status": "verified",
-      "manual_verified_at": "2026-11-19",
-      "source_url": "https://www.posta.sk/files/693fdc93578bb5d18da18bad/cennik-medzinarodneho-styku-od-1.-1.-2026.pdf",
+      "manual_verified_at": "2026-12-25",
+      "source_url": "https://www.posta.sk/files/6aedda44295dbc85d41b0f30/cennik-medzinarodneho-styku-od-12.-11.-2026.pdf#page=4",
       "watch_token": null,
       "check": {
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official current 2026 operator tariff manually reviewed; source is not automatically checked for price changes."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_status": "reported",
+      "scheduled_notice": "Ordinary letter to Germany (Europe), up to 50 g: the price cap rises from 3.20 EUR to 3.30 EUR. Slovenská pošta announced a new price list on 22 December. The actual postage is still unconfirmed.",
+      "scheduled_source_url": "https://www.teleoff.gov.sk/files/urad/odbory-oddelenia/odbor-regulacie-postovych-sluzieb/statna-regulacia/regulacia-cien/medzinarodny-styk/opatrenie-c-2-ms-2026.pdf#page=2",
+      "scheduled_source_label": "Slovak regulator · 2-MS/2026, p. 2 ↗",
+      "scheduled_note": "Decision 2-MS/2026 of 8 December 2026, effective 1 January 2027, p. 2, List, 50 g, Európa. The 3.30 EUR limit is a maximum price. Operator announcement: https://www.posta.sk/clanky/od-1-januara-2027-upravujeme-ceny"
     },
     {
       "id": "slovenia",
