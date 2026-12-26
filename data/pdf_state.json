@@ -278,7 +278,7 @@
     "findings": 0
   },
   "https://www.post.lt/sites/default/files/Ekspresinformacija-rugsejis-139.pdf": {
-    "checked": "2026-12-06T08:30:48+00:00",
+    "checked": "2026-12-26T14:25:41+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
@@ -289,7 +289,7 @@
     "findings": 0
   },
   "https://www.lecarredencre.fr/wp-content/uploads/2026/09/10-26-Philinfo-BD_.pdf": {
-    "checked": "2026-12-06T08:30:48+00:00",
+    "checked": "2026-12-26T14:25:41+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
