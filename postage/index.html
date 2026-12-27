@@ -356,7 +356,7 @@ list.appendChild(frag)
 function mainPrice(g){
 var prefs=preferred(g);
 if(g.name==='Andorra'&&prefs.length>1){
- var amounts=prefs.map(function(r){return r.standard||r.economy||r.priority||'—'});
+ var amounts=prefs.map(function(r){return activeStandard(r)||activeEconomy(r)||activePriority(r)||'—'});
  var spl=amounts.map(function(a){return a.trim().split(/\s+/)});
  if(spl.every(function(x){return x.length===2&&x[1]===spl[0][1]}))return spl.map(function(x){return x[0]}).join(' / ')+' '+spl[0][1];
  return amounts.join(' / ')
