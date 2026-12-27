@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T23:23:10+00:00",
+  "checked_at": "2026-12-27T13:03:27+00:00",
   "findings": [
     {
       "url": "https://cdn.sanity.io/files/eke1y92r/production/9a9d208903c422f0fcd3aa07f02424c4d0974c81.pdf",
@@ -51,6 +51,26 @@
       "excerpt": "ktok Facebook Youtube Threads Nos Services Envoyer sans vous déplacer Envois urgents Déménagement, Absence Services Seniors Digiposte L'identité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral Grille de tarifs Courrier Grille de tarifs Colis Affiches tarifaires courrier colis Tarifs La Poste 20",
       "status": "needs_review",
       "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/haf/h70/33417433645086/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20France%20m%C3%A9tropolitaine/Tarifs-courrier-et-colis-2027-D-part-France-m-tropolitaine.pdf#page=10",
+      "countries": [
+        "Andorra",
+        "Monaco"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : FRANCE MÉTROPOLITAINE, ANDORRE ET MONACO, AU 01/01/2027 ETIQUETTE DE SUIVI VERS LA FRANCE STICKER SUIVI Le sticker suivi vous permet de transformer vos courriers affranchis en lettre verte en courrier suivi • A coller : Sur les envois affranchis en lettre verte • Pour les envois vers : Les échanges à l'intérieur de et entre la France métropolitaine, Monaco, Guadeloupe, Martinique, Guyane, Réunion, Mayotte, Saint Pierre et Miquelon, Saint Martin, Saint Barthélém",
+      "status": "needs_review",
+      "already_linked": true
+    },
+    {
+      "url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/haf/h70/33417433645086/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20France%20m%C3%A9tropolitaine/Tarifs-courrier-et-colis-2027-D-part-France-m-tropolitaine.pdf#page=15",
+      "countries": [
+        "Andorra",
+        "Monaco"
+      ],
+      "excerpt": "CAHIER GLOBAL PARTICULIERSDÉPART : FRANCE MÉTROPOLITAINE, ANDORRE ET MONACO, AU 01/01/2027 PRÊT-À-POSTER LETTRE VERTE Enveloppes prétimbrées au tarif Lettre verte. • Pour les envois vers : La France, Monaco, Andorre et secteurs postaux (armée). Complément d'affranchissement aérien vers l'Outre-mer pour les envois de plus de 100g • Délai : J+3, indicatif • Complément aérien : - Vers zone OM1 : Guyane, Guadeloupe, Martinique, La Réunion, St Pierre et Miquelon, St Barthélémy, St-Martin et Mayotte :",
+      "status": "needs_review",
+      "already_linked": true
     },
     {
       "url": "https://www.aps.ai/services/10/letterpost",
@@ -156,7 +176,7 @@
       "countries": [
         "Barbados"
       ],
-      "excerpt": "stem Copyright Change Of Address Advice Of Delivery Post Shop Financial Money Orders Cashing Government Cheques About Us Contact Us place Find Postal Code mail Find Posting Box calculate Local Postage calculate Int'l Postage Home / Calculate International Postage calculate Calculate International Postage Step 1 of 4 Rates valid as of December 23, 2026. Contact us for full rate tables. Step 1: Select Category Please select the category of shipment. Select One Letters & Documents (Air) Letters & D",
+      "excerpt": "stem Copyright Change Of Address Advice Of Delivery Post Shop Financial Money Orders Cashing Government Cheques About Us Contact Us place Find Postal Code mail Find Posting Box calculate Local Postage calculate Int'l Postage Home / Calculate International Postage calculate Calculate International Postage Step 1 of 4 Rates valid as of December 27, 2026. Contact us for full rate tables. Step 1: Select Category Please select the category of shipment. Select One Letters & Documents (Air) Letters & D",
       "status": "needs_review",
       "already_linked": false
     },
@@ -269,15 +289,6 @@
       "already_linked": true
     },
     {
-      "url": "https://www.postcompare.eu/en/operator/elta-gr/",
-      "countries": [
-        "Greece"
-      ],
-      "excerpt": "ELTA (Greece) rates: letters and parcels | PostCompare.eu Skip to content PostCompare .eu Menu Comparator Rankings 2027 rates About Contribute FR EN DE ← Back to comparator ELTA Greece Last updated: 2026-08-10 Letter from €2.20 Parcel from €3.20 Compare with other countries Official website Domestic letters Product Max weight Price (EUR) Delivery time Options Επιστολή Α προτεραιότητας Cheapest 20 g €2.20 2–4 business days Συστημένη +€2.50 International letters Zone: Europe Countries in this zone",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
       "url": "https://www.tusass.gl/assets/logistics/prices/poortukkanut_akigititat-2027.pdf#page=1",
       "countries": [
         "Greenland"
@@ -329,33 +340,6 @@
         "Hong Kong"
       ],
       "excerpt": "3 New Postage Rates - Air Mail (Letter and Packet) with effect from 13 April 2026 Chinese Mainland and Taiwan Weight Tier Current Postage New Postage Small Letter (P) 20g $3.7 $3.9 30g $6.3 $6.7 40g $8.1 $8.6 50g $9.8 $10.4 Large Letter (G) 30g $6.4 $6.8 50g $9.9 $10.5 Each additional 10g or part thereof (Maximum Weight: 500g) +$1.7 +$1.8 Packet (E) 30g $6.7 $7.1 50g $10.2 $10.8 Each additional 10g or part thereof (Maximum Weight: 2 kg) +$1.7 +$1.8",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
-      "url": "https://posta.hu/static/internet/download/Lapdijszabas_20260501-Eng_ONLINE.pdf#page=1",
-      "countries": [
-        "Hungary"
-      ],
-      "excerpt": "DOMESTIC POSTAL TARIFFS (EXTRACT) Valid from 1 May 2026 The fees for our services are given in HUF and include VAT. The rate of VAT is given in the General Terms and Conditions of Postal Services. Please send valuables and items representing value using the additional service for insured items. Please ensure that mail is correctly and legibly addressed as this will assist the precise and fast processing and delivery of the items. Thank you. LETTERS Priority Non-priority Letters up to 50 g, postc",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
-      "url": "https://posta.hu/static/internet/download/Lapdijszabas_20260501-Eng_ONLINE.pdf#page=2",
-      "countries": [
-        "Hungary"
-      ],
-      "excerpt": "untries are given in our publication International Country Guide (Országlapok). Please enquire about conditions which may differ from country to country before posting. Information about the terms and conditions of using services and further tariffs is available from post offices, our central information line +36-1-767-8282 and our website www.posta.hu. INTERNATIONAL POSTAL TARIFFS (EXTRACT) Valid from 1 May 2026 PARCELS AND EXPRESS SERVICE ITEMS Example destination countries Austria, Germany, N",
-      "status": "needs_review",
-      "already_linked": false
-    },
-    {
-      "url": "https://posta.hu/static/internet/download/Lapdijszabas_20260501-Eng_ONLINE.pdf#page=2",
-      "countries": [
-        "Hungary"
-      ],
-      "excerpt": "a.hu. INTERNATIONAL POSTAL TARIFFS (EXTRACT) Valid from 1 May 2026 PARCELS AND EXPRESS SERVICE ITEMS Example destination countries Austria, Germany, Netherlands Italy, Spain China, USA, Hong Kong weight (up to) Non-priority international postal parcel MPL Europe Standard International EMS Non-priority international postal parcel Europe+ parcel International EMS Non-priority international postal parcel Priority international postal parcel International EMS print pack print pack print pack 0.25 kg",
       "status": "needs_review",
       "already_linked": false
     },
@@ -602,7 +586,7 @@
       "countries": [
         "Ross Dependency"
       ],
-      "excerpt": " 1 – 12 products of 42 products) Sort By: Featured Items Newest Items Best Selling A to Z Z to A By Review Price: Ascending Price: Descending New Add to Cart The item has been added 2026 Ross Dependency Underwater World Miniature Sheet First Day Cover MSRP: Was: Now: $10.23 New Add to Cart The item has been added 2026 Ross Dependency Underwater World Set of Mint Stamps MSRP: Was: Now: $9.96 New Add to Cart The item has been added 2026 Ross Dependency Underwater World $4.20 Stamp MSRP: Was: Now: ",
+      "excerpt": " 1 – 12 products of 42 products) Sort By: Featured Items Newest Items Best Selling A to Z Z to A By Review Price: Ascending Price: Descending New Add to Cart The item has been added 2026 Ross Dependency Underwater World Miniature Sheet First Day Cover MSRP: Was: Now: $10.25 New Add to Cart The item has been added 2026 Ross Dependency Underwater World Set of Mint Stamps MSRP: Was: Now: $9.98 New Add to Cart The item has been added 2026 Ross Dependency Underwater World $4.20 Stamp MSRP: Was: Now: ",
       "status": "needs_review",
       "already_linked": false
     },
@@ -1030,12 +1014,31 @@
       "already_linked": false
     },
     {
-      "url": "https://www.laposte.fr/pp/c/produits-collectionneurs",
+      "url": "https://www.posta.si/ceniki",
+      "countries": [
+        "Slovenia"
+      ],
+      "excerpt": "v (velja od 1. 1. 2027) (PDF) – odpre se v novem zavihku Products and price list (Valid from 1. January 2027) (PDF) – odpre se v novem zavihku Cenik poštnih storitev v notranjem prometu - PGP (velja od 1. 1. 2027) (PDF) – odpre se v novem zavihku Cenik poštnih storitev v mednarodnem prometu - PGP (velja od 1. 1. 2027) (PDF) – odpre se v novem zavihku Cenik ostalih storitev - PGP (velja od 1. 1. 2027) (PDF) – odpre se v novem zavihku Estratto Prezzi Servizi Postali Nazionali (ITA) (velja od 1. 1.",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/tarifs-postaux/catalogue-integral",
       "countries": [
         "Andorra",
-        "France"
+        "Monaco"
       ],
-      "excerpt": "auté La Poste Bloc 4 timbres TAAF - Les océanites Bientôt disponible Voir le produit Nouveauté La Poste Collector 4 timbres - Plats de saison - Hiver - La tartiflette - Lettre Verte 20g / France Bientôt disponible Voir le produit Nouveauté La Poste Timbre Polynésie Française - Taumi - Objet ambassadeur de Polynésie française Outre-Mer 2 ,10€ Prix 2,10€ Ajouter au panier Nouveauté La Poste Collection de France - 4ème trimestre 2026 72 ,88€ Prix 72,88€ Ajouter au panier Nouveauté La Poste Collecto",
+      "excerpt": "Tarifs La Poste : Catalogue intégral 2026 - La Poste Aller au contenu de la page N° de suivi, rechercher un produit ou un service .... Accès rapides Changer de site : Particulier Aide Se connecter Panier Changer de site : Particulier Particulier Professionnel Entreprises et collectivités Buralistes Accès rapides Suivre un colis ou un courrier Localiser La Poste Consulter les tarifs Acheter des timbres Envoyer un recommandé en ligne Envoyer un Colissimo Payer les droits de douane Transférer son c",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/tarifs-postaux/catalogue-integral",
+      "countries": [
+        "Andorra",
+        "Monaco"
+      ],
+      "excerpt": "entité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral Grille de tarifs Courrier Grille de tarifs Colis Affiches tarifaires courrier colis Tarifs La Poste 2027 La Poste vous accompagne Aides et contact Les avantages de Mon Compte La Poste Espace sourds et malentendants Emplois et carrières des ",
       "status": "needs_review",
       "already_linked": false
     },
@@ -1045,7 +1048,7 @@
         "Andorra",
         "France"
       ],
-      "excerpt": ",10€ Ajouter au panier Nouveauté La Poste Collection de France - 4ème trimestre 2026 72 ,88€ Prix 72,88€ Ajouter au panier Nouveauté La Poste Collector 8 timbres - Les maisons créoles de Martinique - La maison Rimbaud - Lettre Verte 20g / France 15 ,00€ Prix 15,00€ Ajouter au panier Nouveauté La Poste Livre des timbres de l'année 2026 - sans bloc inclus 106 ,78€ Prix 106,78€ Ajouter au panier La Poste Livre des timbres de l'année 2026 En rupture de stock Voir le produit La Poste Document philaté",
+      "excerpt": "imbre TAAF - Carnets de pêche Bientôt disponible Voir le produit Nouveauté La Poste Bloc 4 timbres TAAF - Les océanites Bientôt disponible Voir le produit Nouveauté La Poste Collector 4 timbres - Plats de saison - Hiver - La tartiflette - Lettre Verte 20g / France Bientôt disponible Voir le produit Nouveauté La Poste Timbre Polynésie Française - Taumi - Objet ambassadeur de Polynésie française Outre-Mer 2 ,10€ Prix 2,10€ Ajouter au panier Nouveauté La Poste Collection de France - 4ème trimestre ",
       "status": "needs_review",
       "already_linked": false
     },
@@ -1055,7 +1058,17 @@
         "Andorra",
         "France"
       ],
-      "excerpt": "nclus 106 ,78€ Prix 106,78€ Ajouter au panier La Poste Livre des timbres de l'année 2026 En rupture de stock Voir le produit La Poste Document philatélique - Maison des gouverneurs de Mayotte Non applicable 6 ,50€ Prix 6,50€ Ajouter au panier La Poste Feuille de 15 timbres - Maison des gouverneurs de Mayotte - Lettre internationale 20g / International 33 ,75€ Prix 33,75€ Ajouter au panier La Poste Timbre - Maison des gouverneurs de Mayotte - Lettre internationale 20g / International 2 ,25€ Prix ",
+      "excerpt": "umi - Objet ambassadeur de Polynésie française Outre-Mer 2 ,10€ Prix 2,10€ Ajouter au panier Nouveauté La Poste Collection de France - 4ème trimestre 2026 72 ,88€ Prix 72,88€ Ajouter au panier Nouveauté La Poste Collector 8 timbres - Les maisons créoles de Martinique - La maison Rimbaud - Lettre Verte 20g / France 15 ,00€ Prix 15,00€ Ajouter au panier La Poste Livre des timbres de l'année 2026 - sans bloc inclus 106 ,78€ Prix 106,78€ Ajouter au panier La Poste Livre des timbres de l'année 2026 E",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.laposte.fr/pp/c/produits-collectionneurs",
+      "countries": [
+        "Andorra",
+        "France"
+      ],
+      "excerpt": "ier La Poste Livre des timbres de l'année 2026 - sans bloc inclus 106 ,78€ Prix 106,78€ Ajouter au panier La Poste Livre des timbres de l'année 2026 En rupture de stock Voir le produit La Poste Document philatélique - Maison des gouverneurs de Mayotte Non applicable 6 ,50€ Prix 6,50€ Ajouter au panier La Poste Feuille de 15 timbres - Maison des gouverneurs de Mayotte - Lettre internationale 20g / International 33 ,75€ Prix 33,75€ Ajouter au panier La Poste Timbre - Maison des gouverneurs de Mayo",
       "status": "needs_review",
       "already_linked": false
     },
@@ -1065,7 +1078,7 @@
         "Andorra",
         "France"
       ],
-      "excerpt": "ube Threads Nos Services Envoyer sans vous déplacer Envois urgents Déménagement, Absence Services Seniors Digiposte L'identité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral Grille de tarifs Courrier Grille de tarifs Colis Affiches tarifaires courrier colis Tarifs La Poste 2027 La Poste vous a",
+      "excerpt": " Nos Services Envoyer sans vous déplacer Envois urgents Déménagement, Absence Services Seniors Digiposte L'identité Numérique Vendre sur la Marketplace La Poste Découvrir la Marketplace La Poste Activer mes Services Plus pour envoyer mon courrier Nos Produits Enveloppes Timbres Emballages Collectionneurs Cartes de voeux Nos Tarifs Tarifs postaux | Catalogue intégral Grille de tarifs Courrier Grille de tarifs Colis Affiches tarifaires courrier colis Tarifs La Poste 2027 La Poste vous accompagne A",
       "status": "needs_review",
       "already_linked": false
     },
@@ -1237,6 +1250,24 @@
         "Isle of Man"
       ],
       "excerpt": "nd preserving the Isle of Man's unique heritage. Produced in collaboration with Isle of Man Transport and the Barry Edwards Collection, officially issued on 31st July 2026 as part of Isle of Man Transport Week 2026, the collection is a tribute to generations of transport workers, volunteers and enthusiasts whose dedication has ensured that the Island's transport heritage continues to thrive for residents and visitors alike. The first trio of stamps commemorate the 50th anniversary of the nationa",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.posta.si/zasebno-site/Documents/Ceniki/Novi-ceniki/Products-and-price-list-1-1-2027.pdf#page=1",
+      "countries": [
+        "Slovenia"
+      ],
+      "excerpt": "Pošta Slovenije d.o.o. Marketing in uporabniška izkušnja Slomškov trg 10 2500 MARIBOR T: (02) 449 2370 E: info@posta.si www.posta.si Pošta Slovenije d.o.o. Okrožno sodišče v Mariboru. Matična številka družbe: 5881447000. Šifra dejavnosti: 53.100. Predsednik nadz. sveta: dr. Urška Kežmah. Osnovni kapital 121.472.482 €. TRR: SI56 0451 5000 1110 867. TRR: SI56 0228 0001 6990 351. TRR: SI56 1010 0005 8717 393. Id. številka: SI25028022 PRODUCTS AND PRICE LIST Below is a list of products and philateli",
+      "status": "needs_review",
+      "already_linked": false
+    },
+    {
+      "url": "https://www.posta.si/zasebno-site/Documents/Ceniki/Novi-ceniki/Products-and-price-list-1-1-2027.pdf#page=1",
+      "countries": [
+        "Slovenia"
+      ],
+      "excerpt": "TRR: SI56 0228 0001 6990 351. TRR: SI56 1010 0005 8717 393. Id. številka: SI25028022 PRODUCTS AND PRICE LIST Below is a list of products and philatelic services available for sale with prices displayed in euros. Prices effective from 1 January 2027 1. Special and Definitive Stamps, First Day Covers, Postal Stationery Special Stamps Product No. Description Price (EUR) 910050 France Slana – B 1.41 910051 Jože Toporišič – A 1.09 910052 Ivo Lah – C 2.09 910053 Greetings Stamp – B 1.41 910053 Greetin",
       "status": "needs_review",
       "already_linked": false
     }
