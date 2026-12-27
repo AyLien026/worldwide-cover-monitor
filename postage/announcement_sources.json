@@ -86,5 +86,29 @@
   {
     "country": "Isle of Man",
     "url": "https://www.iompost.com/news"
+  },
+  {
+    "country": "Hungary",
+    "url": "https://www.posta.hu/dijszabasok"
+  },
+  {
+    "country": "Slovenia",
+    "url": "https://www.posta.si/ceniki"
+  },
+  {
+    "country": "Slovenia",
+    "url": "https://www.posta.si/o-nas/novice/spremembe-cen-univerzalne-postne-storitve-v-jan-2027"
+  },
+  {
+    "country": "Monaco",
+    "url": "https://www.lapostemonaco.mc/tarifs.html"
+  },
+  {
+    "country": "Andorra",
+    "url": "https://www.laposte.fr/tarifs-postaux/catalogue-integral"
+  },
+  {
+    "country": "Monaco",
+    "url": "https://www.laposte.fr/tarifs-postaux/catalogue-integral"
   }
 ]
