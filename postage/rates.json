@@ -1,6 +1,6 @@
 {
   "title": "Worldwide Covers – International Postage Rates",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-27",
   "purpose": "International standard letters from the listed origin to Germany, except entries explicitly labeled for Europe or the rest of the world. Germany's rate is worldwide.",
   "disclaimer": "Indicative information; do not frank without confirming the current official tariff. Source watcher checks price text, not tariff applicability.",
   "rates": [
@@ -129,7 +129,7 @@
       "priority": null,
       "weight_g": 20,
       "status": "verified",
-      "manual_verified_at": "2026-11-17",
+      "manual_verified_at": "2026-12-27",
       "check": {
         "state": "seen",
         "checked_at": "2026-12-01",
@@ -138,9 +138,15 @@
       "id": "andorra-laposte",
       "country": "Andorra – French Post (La Poste)",
       "standard": "2.25 EUR",
-      "notes": "International letter from Andorra to Germany, up to 20 g, using La Poste's Andorran international stamp (Blason International, issued June 2026, valid for posting from Andorra).",
+      "notes": "Ordinary international letter from Andorra to Germany and other international destinations under the French La Poste Lettre internationale product, up to 20 g. 2.25 EUR through 31 December 2026 using La Poste's Andorran international stamp; 2.45 EUR from 1 January 2027 per La Poste consumer tariff (p. 2), which expressly includes departures from Andorra. The separate Spanish Correos service and domestic/France/Monaco rates are not governed by this tariff.",
       "source_url": "https://www.laposte.fr/pp/timbre-andorre-blason-international/p/1426001",
-      "watch_token": "2,25"
+      "watch_token": "2,25",
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.45 EUR",
+      "scheduled_status": "announced",
+      "scheduled_source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/haf/h70/33417433645086/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20France%20m%C3%A9tropolitaine/Tarifs-courrier-et-colis-2027-D-part-France-m-tropolitaine.pdf#page=2",
+      "scheduled_notice": "French postal operator only (La Poste); separate Spanish Correos tariff unchanged.",
+      "scheduled_source_label": "La Poste 2027 consumer catalogue, p. 2 ↗"
     },
     {
       "flag": "🇦🇩",
@@ -1818,23 +1824,57 @@
     },
     {
       "id": "hungary",
-      "country": "Hungary",
+      "country": "Hungary – Europe",
       "flag": "🇭🇺",
       "region": "Europe",
       "standard": "1,155 HUF",
       "economy": null,
       "priority": "1,440 HUF",
       "weight_g": 50,
-      "notes": "Magyar Posta 2026 INTERNATIONAL POSTAL TARIFFS effective 1 May 2026, EU customs-area destinations including Germany. Ordinary non-priority standard letter/postcard up to 50 g, non-dutiable content: HUF 1,155. Priority alternative HUF 1,440, up to 50 g. Non-dutiable written correspondence, no registration. Do not confuse with Europe prepaid priority envelope HUF 1,465.",
+      "notes": "Magyar Posta ordinary unregistered non-dutiable document letter or postcard up to 50 g to Europe, including Germany (both EU customs-area and other European destinations). 2026 tariff valid from 1 May 2026 through 31 December 2026: non-priority HUF 1,155; Priority HUF 1,440. From 1 January 2027: HUF 1,250 non-priority, HUF 1,555 Priority. Goods and prepaid envelopes have separate tariffs.",
       "status": "verified",
-      "manual_verified_at": "2026-11-23",
-      "source_url": "https://posta.hu/static/internet/download/Lapdijszabas_20260501-Eng_ONLINE.pdf",
+      "manual_verified_at": "2026-12-27",
+      "source_url": "https://posta.hu/static/internet/download/Lapdijszabas_20260501-Ger_ONLINE.pdf#page=2",
       "watch_token": null,
       "check": {
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official Magyar Posta international tariff valid from 2026-05-01, page 2, reviewed by inspection of the PDF; no automated PDF watcher."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "1,250 HUF",
+      "scheduled_status": "announced",
+      "scheduled_source_url": "https://www.posta.hu/static/internet/download/Lapdijszabas_20270101-Ger_ONLINE.pdf#page=2",
+      "scheduled_notice": "Ordinary document letter/postcard up to 50 g; both European destination categories.",
+      "scheduled_priority": "1,555 HUF",
+      "scheduled_source_label": "Magyar Posta international tariff, p. 2 ↗"
+    },
+    {
+      "id": "hungary-world",
+      "country": "Hungary – Rest of World",
+      "flag": "🇭🇺",
+      "region": "Europe",
+      "standard": "1,335 HUF",
+      "economy": null,
+      "priority": "1,575 HUF",
+      "weight_g": 50,
+      "notes": "Magyar Posta ordinary unregistered non-dutiable document letter or postcard up to 50 g to destinations outside Europe. 2026 tariff valid from 1 May 2026 through 31 December 2026: non-priority HUF 1,335; Priority HUF 1,575. From 1 January 2027: HUF 1,440 non-priority, HUF 1,700 Priority. Goods and prepaid envelopes have separate tariffs.",
+      "status": "verified",
+      "manual_verified_at": "2026-12-27",
+      "source_url": "https://posta.hu/static/internet/download/Lapdijszabas_20260501-Ger_ONLINE.pdf#page=2",
+      "watch_token": null,
+      "check": {
+        "state": "not_configured",
+        "checked_at": null,
+        "detail": "Official Magyar Posta international tariff valid from 2026-05-01, page 2, reviewed by inspection of the PDF; no automated PDF watcher."
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "1,440 HUF",
+      "scheduled_status": "announced",
+      "scheduled_source_url": "https://www.posta.hu/static/internet/download/Lapdijszabas_20270101-Ger_ONLINE.pdf#page=2",
+      "scheduled_notice": "Ordinary document letter/postcard up to 50 g outside Europe.",
+      "scheduled_priority": "1,700 HUF",
+      "scheduled_source_label": "Magyar Posta international tariff, p. 2 ↗"
     },
     {
       "id": "iceland-europe",
@@ -2517,16 +2557,22 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "La Poste Monaco official public international rates PDF 'Pour vos envois à l'international 2026', January 2026 (second page), ordinary 'Lettre internationale', Europe AND worldwide, up to 20 g 2.25 EUR. The earlier 2.10 EUR entry was unverified and outdated. The same chart specifies 100 g at 4.85 EUR and 250 g at 11.65 EUR. Do not confuse the international letter with domestic/Monaco-France letters or with 7.20 EUR registered service.",
+      "notes": "Ordinary La Poste international letter up to 20 g from Monaco to Germany and other international destinations under the Lettre internationale product: 2.25 EUR through 31 December 2026 per Monaco's 2026 tariff, page 2; 2.45 EUR from 1 January 2027. La Poste's 2027 full consumer tariff expressly covers departures from metropolitan France, Andorra and Monaco (p. 2). Domestic/Monaco-France/Andorra rates and registered mail are different.",
       "status": "verified",
-      "manual_verified_at": "2026-11-19",
+      "manual_verified_at": "2026-12-27",
       "source_url": "https://www.lapostemonaco.mc/2026_tarifpf.pdf",
       "watch_token": null,
       "check": {
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official Monaco January 2026 overseas tariff PDF checked manually, p. 2. Automated HTML checker does not parse PDF prices."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.45 EUR",
+      "scheduled_status": "announced",
+      "scheduled_source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/haf/h70/33417433645086/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20France%20m%C3%A9tropolitaine/Tarifs-courrier-et-colis-2027-D-part-France-m-tropolitaine.pdf#page=2",
+      "scheduled_notice": "Official 2027 tariff expressly covers departures from Monaco; international letter up to 20 g.",
+      "scheduled_source_label": "La Poste 2027 consumer catalogue, p. 2 ↗"
     },
     {
       "id": "montenegro",
@@ -3423,16 +3469,23 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Pošta Slovenije official 2026 international price-list extract ('Izvleček cenika poštnih storitev v mednarodnem poštnem prometu'), effective 1 January 2026, page 1: Standardno pismo (international standard-format letter, up to 20 g, stamp category C) 1.96 EUR worldwide, including Germany. IMPORTANT separate product: Navadno pismo (ordinary non-standard letter up to 50 g, stamp category D) is 2.21 EUR; postcard is also 2.21 EUR. Do not substitute 2.21 for compliant standard-format letter; review cover dimensions before franking.",
+      "notes": "Pošta Slovenije international standard-format letter up to 20 g (stamp C), worldwide including Germany: 1.96 EUR through 31 December 2026; 2.09 EUR from 1 January 2027. Separate products: international postcard and ordinary non-standard document letter up to 50 g each cost 2.21 EUR through 31 December 2026 and 2.34 EUR from 1 January 2027. Check cover dimensions before franking. Goods are separate.",
       "status": "verified",
-      "manual_verified_at": "2026-11-19",
+      "manual_verified_at": "2026-12-27",
       "source_url": "https://www.posta.si/zasebno-site/Documents/Ceniki/Izvlecek-cenika-mednarodni-promet_2026.pdf",
       "watch_token": null,
       "check": {
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official 2026 postal-tariff PDF manually reviewed and crosschecked against live stamp face-value explanation https://www.posta.si/zasebno/znamke-in-filatelija; PDF not automatically scanned."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.09 EUR",
+      "scheduled_status": "announced",
+      "scheduled_source_url": "https://www.posta.si/zasebno-site/Documents/Ceniki/Novi-ceniki/Sprememba-cen-USO-storitev-v-mednarodnem-prometu-1-1-2027.pdf#page=1",
+      "scheduled_notice": "Worldwide postcard and ordinary non-standard letter up to 50 g: 2.21 EUR → 2.34 EUR.",
+      "scheduled_source_label": "Pošta Slovenije international tariff notice ↗",
+      "scheduled_note": "Official change announcement dated 22 December 2026: https://www.posta.si/o-nas/novice/spremembe-cen-univerzalne-postne-storitve-v-jan-2027"
     },
     {
       "id": "south-africa",
