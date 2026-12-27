@@ -300,7 +300,7 @@
     "findings": 0
   },
   "https://collectables.auspost.com.au/content/dam/collectables/stamp-bulletin/2026/stamp-bulletin-405/stamp-bulletin-405.pdf": {
-    "checked": "2026-12-07T09:07:32+00:00",
+    "checked": "2026-12-27T14:46:18+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
@@ -311,7 +311,7 @@
     "findings": 1
   },
   "https://en.posta.si/PersonalSite/bulletins/Bulletin-163.pdf": {
-    "checked": "2026-12-07T09:07:32+00:00",
+    "checked": "2026-12-27T14:46:18+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
