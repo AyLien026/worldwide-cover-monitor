@@ -322,7 +322,7 @@
     "findings": 1
   },
   "https://shop.deutschepost.de/MEDIA/PROD_ProductCatalog/Stempel_und_Info_Nr._24_2026_Stempel_und_Informationen_24_2026_Online.pdf?_requestid=1976010&profile=original#page=5": {
-    "checked": "2026-12-08T08:48:59+00:00",
+    "checked": "2026-12-28T18:07:21+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
@@ -333,7 +333,7 @@
     "findings": 3
   },
   "https://shop.deutschepost.de/MEDIA/PROD_ProductCatalog/Stempel_und_Info_Nr._24_2026_Stempel_und_Informationen_24_2026_Online.pdf?_requestid=1976010&profile=original#page=6": {
-    "checked": "2026-12-08T08:48:59+00:00",
+    "checked": "2026-12-28T18:07:21+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
