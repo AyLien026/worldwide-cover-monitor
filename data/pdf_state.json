@@ -344,7 +344,7 @@
     "findings": 3
   },
   "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-12-2026.pdf?vs=2&sc_lang=de&hash=7419796FDC98947CE66FCF5AA09B3D4D": {
-    "checked": "2026-12-09T09:37:28+00:00",
+    "checked": "2026-12-29T15:56:39+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
@@ -402,7 +402,7 @@
     "findings": 1
   },
   "https://www.royalmail.com/sites/royalmail.com/files/2026-11/2026-12-01-postmarks.pdf": {
-    "checked": "2026-12-12T09:02:30+00:00",
+    "checked": "2026-12-29T15:56:39+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
