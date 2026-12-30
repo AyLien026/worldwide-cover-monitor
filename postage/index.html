@@ -96,6 +96,8 @@ input:focus-visible,select:focus-visible{outline:2px solid var(--olive)}
 .zone{grid-template-columns:minmax(0,1fr) minmax(94px,135px)}
 }
 .foot{background:var(--cream);border:1px solid var(--line);color:#626a5f;padding:12px 14px;margin-top:12px;font-size:12px}
+.comparison #comparison-date{flex:0 1 auto;padding:5px 8px;min-height:34px;font-size:14px}
+.comparison .comparison-top{align-items:center}
 .comparison{border-left:4px solid var(--olive);padding:12px 16px;font-variant-numeric:tabular-nums}
 .comparison-top,.comparison-summary{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:3px 14px}
 .comparison h2{color:#667512;letter-spacing:1.55px;font-size:12px;text-transform:uppercase;margin:0}
@@ -229,12 +231,16 @@ header .cards{margin-bottom:6px}
 <section class="foot comparison" id="comparison" aria-labelledby="comparison-title" hidden>
  <div class="comparison-top">
   <h2 id="comparison-title">European letter rates</h2>
+  <select id="comparison-date" aria-label="Comparison date"></select>
+ </div>
+ <div aria-live="polite">
   <span id="comparison-meta"></span>
  </div>
- <div class="comparison-summary"><strong id="comparison-price"></strong><span id="comparison-rank"></span></div>
+ <div class="comparison-summary" aria-live="polite"><strong id="comparison-price"></strong><span id="comparison-rank"></span></div>
  <div class="comparison-plot" id="comparison-plot" role="toolbar" aria-label="Letter rates from lowest to highest. Use left and right arrows to compare.">
   <div class="comparison-tip" id="comparison-tip" aria-hidden="true" hidden></div>
  </div>
+ <div id="comparison-note" class="comparison-note"></div>
  <div class="comparison-note">Lowest source-reviewed euro rates for a 20 g letter to Germany, including Economy where available. Germany shows the outgoing international rate.</div>
 </section>
 <section class="foot" aria-label="Reader feedback"><strong>Corrections or new postage information?</strong> If you spot an outdated rate or have additional information, please get in touch by email: <strong>jens.84(at)gmx.net</strong> (replace <em>(at)</em> with <em>@</em>). Your contributions help keep this reference useful for collectors.</section>
@@ -523,14 +529,17 @@ list.appendChild(fragment);
 $('shown').textContent=shown.length+' of '+groups.length+' countries & territories';
 }
 // One reviewed price per postal area. Use the same destination and effective dates as the directory.
-function euroLetters(allGroups){
+function euroLetters(allGroups,asOf){
  var result=[];
  allGroups.forEach(function(g){
   if(g.region!=='Europe')return;
-  var cents=Infinity;
+  var cents=Infinity,pending=false;
   preferred(g).forEach(function(r){
    if(r.status!=='verified'||!(r.weight_g>=20))return;
-   [activeStandard(r),activeEconomy(r),activePriority(r)].forEach(function(value){
+   var due=r.scheduled_from&&asOf>=r.scheduled_from;
+   var use=due&&hasScheduled(r)&&r.scheduled_status!=='pending_approval'&&r.scheduled_status!=='reported';
+   if(due&&!use)pending=true;
+   ['standard','economy','priority'].map(function(field){return (use&&r['scheduled_'+field])||r[field]}).forEach(function(value){
     var match=/^(\d+(?:[.,]\d{1,2})?)\s*EUR$/i.exec(String(value||'').trim());
     if(!match)return;
     var price=Math.round(Number(match[1].replace(',','.'))*100);
@@ -539,38 +548,87 @@ function euroLetters(allGroups){
   });
   if(!Number.isFinite(cents))return;
   var code=Array.from(g.flag).map(function(c){return String.fromCharCode(c.codePointAt(0)-0x1f1e6+65)}).join('');
-  result.push({name:g.name,flag:g.flag,code:/^[A-Z]{2}$/.test(code)?code:g.name.slice(0,2).toUpperCase(),cents:cents})
+  result.push({name:g.name,flag:g.flag,pending:pending,code:/^[A-Z]{2}$/.test(code)?code:g.name.slice(0,2).toUpperCase(),cents:cents})
  });
  return result.sort(function(a,b){return a.cents-b.cents||a.name.localeCompare(b.name,'en')})
 }
 function renderComparison(){
- var rows=euroLetters(groups),n=rows.length,home=rows.find(function(r){return r.name==='Germany'});
- if(!home||n<2)return;
+ // Saved in cents so later directory updates cannot change the comparison year.
+ var baseline=[
+  {"name":"Montenegro","flag":"🇲🇪","code":"ME","cents":80},
+  {"name":"Austria","flag":"🇦🇹","code":"AT","cents":125},
+  {"name":"Germany","flag":"🇩🇪","code":"DE","cents":125},
+  {"name":"Kosovo","flag":"🇽🇰","code":"XK","cents":130},
+  {"name":"Portugal","flag":"🇵🇹","code":"PT","cents":130},
+  {"name":"Italy","flag":"🇮🇹","code":"IT","cents":135},
+  {"name":"San Marino","flag":"🇸🇲","code":"SM","cents":135},
+  {"name":"Vatican City","flag":"🇻🇦","code":"VA","cents":135},
+  {"name":"Croatia","flag":"🇭🇷","code":"HR","cents":170},
+  {"name":"Luxembourg","flag":"🇱🇺","code":"LU","cents":170},
+  {"name":"Malta","flag":"🇲🇹","code":"MT","cents":191},
+  {"name":"Slovenia","flag":"🇸🇮","code":"SI","cents":196},
+  {"name":"Andorra","flag":"🇦🇩","code":"AD","cents":200},
+  {"name":"Spain","flag":"🇪🇸","code":"ES","cents":200},
+  {"name":"Netherlands","flag":"🇳🇱","code":"NL","cents":211},
+  {"name":"France","flag":"🇫🇷","code":"FR","cents":225},
+  {"name":"Monaco","flag":"🇲🇨","code":"MC","cents":225},
+  {"name":"Lithuania","flag":"🇱🇹","code":"LT","cents":230},
+  {"name":"Finland","flag":"🇫🇮","code":"FI","cents":300},
+  {"name":"Latvia","flag":"🇱🇻","code":"LV","cents":300},
+  {"name":"Belgium","flag":"🇧🇪","code":"BE","cents":307},
+  {"name":"Slovakia","flag":"🇸🇰","code":"SK","cents":320},
+  {"name":"Ireland","flag":"🇮🇪","code":"IE","cents":350},
+  {"name":"Åland Islands","flag":"🇦🇽","code":"AX","cents":380},
+  {"name":"Estonia","flag":"🇪🇪","code":"EE","cents":430}
+ ];
+ var old=new Map(baseline.map(function(r){return [r.name,r.cents]}));
  var plot=$('comparison-plot'),tip=$('comparison-tip'),buttons=[],current=null,tabStop=null;
- function euros(cents){return '€'+(cents/100).toFixed(2)}
- function rank(row){return 1+rows.findIndex(function(r){return r.cents===row.cents})}
- var ties=rows.filter(function(r){return r!==home&&r.cents===home.cents});
- var month=new Date().toLocaleDateString('en-GB',{month:'long',year:'numeric'});
- $('comparison-meta').textContent='20 g · '+n+' postal areas · '+month;
- $('comparison-price').textContent=home.flag+' Germany  '+euros(home.cents);
- $('comparison-rank').textContent=(ties.length?'Joint rank ':'Rank ')+rank(home)+' of '+n+
-  (ties.length===1?' with '+ties[0].name:'')+' · lowest first';
+ var picker=$('comparison-date'),today=localDate(),rows,n;
+ function formatDate(date){return new Date(date+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}
+ function option(value,label){var o=el('option','',label);o.value=value;picker.appendChild(o)}
+ option('baseline','30 Dec 2026');
+ if(today>='2027-01-01')option(today,'Current rates');
+ ['2027-01-01','2027-01-18'].forEach(function(date){if(date>today)option(date,'Preview · '+formatDate(date))});
+ picker.selectedIndex=1;
  function closeTip(){
   if(current)current.classList.remove('current');
   current=null;tip.hidden=true
  }
+ function draw(){
+ closeTip();plot.replaceChildren(tip);buttons=[];tabStop=null;
+ var historical=picker.value==='baseline',asOf=historical?'2026-12-30':picker.value;
+ function change(r){
+  if(r.pending)return 'Price pending';
+  if(!old.has(r.name))return 'No 2026 comparison';
+  var diff=r.cents-old.get(r.name);
+  return diff===0?'Same listed price':(diff>0?'+':'−')+euros(Math.abs(diff))+' vs 2026'
+ }
+ rows=historical?baseline:euroLetters(groups,asOf);
+ n=rows.length;var home=rows.find(function(r){return r.name==='Germany'});
+ if(!home||n<2)return;
+ function euros(cents){return '€'+(cents/100).toFixed(2)}
+ function rank(row){return 1+rows.findIndex(function(r){return r.cents===row.cents})}
+ var ties=rows.filter(function(r){return r!==home&&r.cents===home.cents});
+ $('comparison-meta').textContent='20 g · '+n+' postal areas · '+formatDate(asOf);
+ $('comparison-price').textContent=home.flag+' Germany  '+euros(home.cents)+(historical?'':' · '+change(home));
+ $('comparison-rank').textContent=(ties.length?'Joint rank ':'Rank ')+rank(home)+' of '+n+
+  (ties.length===1?' with '+ties[0].name:'')+' · lowest first'+(rows.some(function(r){return r.pending})?' · provisional':'');
+ var pending=rows.filter(function(r){return r.pending}).map(function(r){return r.name});
+ $('comparison-note').textContent=historical?'':(asOf>today?'Preview based on announced rates. ':'')+
+  'Changes vs 30 Dec 2026. Latest listed rates carried forward where no new price is available.'+
+  (pending.length?' * Awaiting confirmation for '+pending.join(', ')+'.':'');
  rows.forEach(function(r,i){
   var button=el('button','comparison-bar'+(r===home?' home':''));
   button.type='button';button.tabIndex=r===home?0:-1;
   var column=el('span','comparison-column'),fill=el('span','comparison-fill');
   fill.style.height=(100*r.cents/rows[n-1].cents)+'%';
   if(r===home||i===0||i===n-1||r.name==='France')fill.appendChild(el('span','comparison-value',euros(r.cents)));
-  column.appendChild(fill);button.append(column,el('span','comparison-code',r.code));
+  column.appendChild(fill);button.append(column,el('span','comparison-code',r.code+(r.pending?'*':'')));
   var diff=r.cents-home.cents;
   var delta=r===home?'International rate from Germany':diff===0?'Same rate as Germany':
    (diff>0?'+':'−')+euros(Math.abs(diff))+' compared to Germany';
   var title=r.flag+' '+r.name+' · '+euros(r.cents);
-  var detail='20 g letter · Rank '+rank(r)+' of '+n;
+  var detail='Rank '+rank(r)+' of '+n+(historical?'':' · '+change(r));
   button.setAttribute('aria-label',title+'. '+detail+'. '+delta);
   function showTip(){
    if(current===button)return;
@@ -591,6 +649,9 @@ function renderComparison(){
   });
   buttons.push(button);plot.appendChild(button)
  });
+ }
+ picker.addEventListener('change',draw);
+ draw();
  // Let touch users slide across narrow bars without blocking vertical scrolling.
  plot.addEventListener('pointermove',function(e){
   if(e.pointerType!=='touch')return;
@@ -656,7 +717,7 @@ this.setAttribute('aria-pressed',String(polarMode));
 this.textContent=polarMode?'✓ Polar & remote · Show all':'❄ Polar & remote territories';
 draw()
 });
-fetch('./rates.json?v=polar-20261124b',{cache:'no-store'}).then(function(response){if(!response.ok)throw Error('HTTP '+response.status);return response.json()}).then(init).catch(function(err){
+fetch('./rates.json?v=comparison-2027',{cache:'no-store'}).then(function(response){if(!response.ok)throw Error('HTTP '+response.status);return response.json()}).then(init).catch(function(err){
 var list=$('country-list');list.replaceChildren();list.appendChild(el('p','empty','Database could not be loaded: '+err.message));$('scan').textContent='Database unavailable'
 });
 })();
