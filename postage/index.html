@@ -267,10 +267,15 @@ return Object.keys(POLAR_CATEGORIES).find(function(k){return POLAR_CATEGORIES[k]
 }
 function isPolarRelated(g){return !!polarCategory(g)}
 function hasAlert(r){return ['review','unavailable'].indexOf((r.check||{}).state)>=0}
+// A confirmed future tariff does not verify the previous year's prices.
+function hasReviewedSchedule(r){
+ return !!r.scheduled_verified_at && r.scheduled_status==='announced' && hasScheduled(r) && !!r.scheduled_source_url
+}
+function isReviewed(r){return r.status==='verified'||(hasReviewedSchedule(r)&&scheduledActive(r))}
 function displayStatus(rows){
 if(rows.some(hasAlert))return ['REVIEW NEEDED','warn'];
-if(rows.every(function(r){return r.status==='verified'}))return ['SOURCE REVIEWED','ok'];
-if(rows.some(function(r){return r.status==='verified'}))return ['PARTLY REVIEWED','partial'];
+if(rows.every(isReviewed))return ['SOURCE REVIEWED','ok'];
+if(rows.some(isReviewed))return ['PARTLY REVIEWED','partial'];
 return ['UNVERIFIED','']
 }
 // Show priced rates and explicitly selected research records as pending.
@@ -318,7 +323,7 @@ var d=new Date(iso+'T12:00:00Z');
 return d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
 }
 function isUpcoming(r){
-return (r.status==='verified' || (r.scheduled_status==='reported' && !!r.scheduled_notice)) && !!r.scheduled_from &&
+return (r.status==='verified' || hasReviewedSchedule(r) || (r.scheduled_status==='reported' && !!r.scheduled_notice)) && !!r.scheduled_from &&
  (r.scheduled_from>localDate() || r.scheduled_status==='pending_approval') && !!r.scheduled_source_url &&
  (scheduleChanges(r).length>0 || !!r.scheduled_notice)
 }
@@ -407,6 +412,7 @@ rates.forEach(function(r){
   estimate.href=r.estimate_url;estimate.target='_blank';estimate.rel='noopener noreferrer';
   left.appendChild(estimate)
  }
+ if(hasReviewedSchedule(r))left.appendChild(el('div','zone-meta',r.scheduled_from.slice(0,4)+' tariff reviewed: '+r.scheduled_verified_at));
  if(r.manual_verified_at)left.appendChild(el('div','zone-meta','Source reviewed: '+r.manual_verified_at));
  if(r.check&&r.check.checked_at)left.appendChild(el('div','zone-meta','Source scan: '+r.check.checked_at));
  if(hasAlert(r)&&r.check.detail)left.appendChild(el('div','zone-meta','Attention: '+r.check.detail));
@@ -515,7 +521,7 @@ var query=norm($('search').value),region=$('region').value,status=$('status').va
 var shown=groups.filter(function(g){
  if(polarMode&&(!isPolarRelated(g)||($('polar-category').value&&polarCategory(g)!==$('polar-category').value)))return false;
  if(region&&region!==g.region)return false;
- if(status&&!(status==='alert'?g.rates.some(hasAlert):g.rates.some(function(r){return r.status===status})))return false;
+ if(status&&!(status==='alert'?g.rates.some(hasAlert):g.rates.some(function(r){return (isReviewed(r)?'verified':r.status)===status})))return false;
  if(onlyNew&&!g.rates.some(showChange))return false;
  if(query&&!g.rates.some(function(r){return norm(g.name+' '+r.country).indexOf(query)>=0}))return false;
  return true
@@ -535,9 +541,10 @@ function euroLetters(allGroups,asOf){
   if(g.region!=='Europe')return;
   var cents=Infinity,pending=false;
   preferred(g).forEach(function(r){
-   if(r.status!=='verified'||!(r.weight_g>=20))return;
+   if(!(r.weight_g>=20))return;
    var due=r.scheduled_from&&asOf>=r.scheduled_from;
    var use=due&&hasScheduled(r)&&r.scheduled_status!=='pending_approval'&&r.scheduled_status!=='reported';
+   if(r.status!=='verified'&&!(use&&hasReviewedSchedule(r)))return;
    if(due&&!use)pending=true;
    ['standard','economy','priority'].map(function(field){return (use&&r['scheduled_'+field])||r[field]}).forEach(function(value){
     var match=/^(\d+(?:[.,]\d{1,2})?)\s*EUR$/i.exec(String(value||'').trim());
@@ -689,7 +696,7 @@ groups=groupRates(published);
 Array.from(new Set(groups.map(function(g){return g.region}))).sort().forEach(function(x){var opt=el('option','',x);opt.value=x;$('region').appendChild(opt)});
 $('total').textContent=groups.length;
 $('tariffs').textContent=published.filter(hasDisplayableRate).length;
-$('verified').textContent=published.filter(function(r){return r.status==='verified'}).length;
+$('verified').textContent=published.filter(isReviewed).length;
 $('scan').textContent='Last edited: '+(data.updated_at||'unknown')+' · Last automated source scan: '+(data.last_scan_at||'not yet run');
 renderUpcoming();
 var renderedDate=localDate();
@@ -697,6 +704,7 @@ function refreshDate(){
  var today=localDate();
  if(renderedDate===today)return;
  renderedDate=today;
+ $('verified').textContent=published.filter(isReviewed).length;
  renderUpcoming();
  draw()
 }
@@ -717,7 +725,7 @@ this.setAttribute('aria-pressed',String(polarMode));
 this.textContent=polarMode?'✓ Polar & remote · Show all':'❄ Polar & remote territories';
 draw()
 });
-fetch('./rates.json?v=comparison-2027',{cache:'no-store'}).then(function(response){if(!response.ok)throw Error('HTTP '+response.status);return response.json()}).then(init).catch(function(err){
+fetch('./rates.json?v=bg-dk-2027',{cache:'no-store'}).then(function(response){if(!response.ok)throw Error('HTTP '+response.status);return response.json()}).then(init).catch(function(err){
 var list=$('country-list');list.replaceChildren();list.appendChild(el('p','empty','Database could not be loaded: '+err.message));$('scan').textContent='Database unavailable'
 });
 })();
