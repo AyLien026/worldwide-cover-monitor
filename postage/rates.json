@@ -1,6 +1,6 @@
 {
   "title": "Worldwide Covers – International Postage Rates",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-30",
   "purpose": "International standard letters from the listed origin to Germany, except entries explicitly labeled for Europe or the rest of the world. Germany's rate is worldwide.",
   "disclaimer": "Indicative information; do not frank without confirming the current official tariff. Source watcher checks price text, not tariff applicability.",
   "rates": [
@@ -22,7 +22,14 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official 2026 Åland Post tariff PDF manually reviewed; automatic token scanning cannot parse PDF."
-      }
+      },
+      "scheduled_from": "2027-01-18",
+      "scheduled_economy": "4.00 EUR",
+      "scheduled_priority": "4.80 EUR",
+      "scheduled_status": "announced",
+      "scheduled_source_url": "https://cdn.sanity.io/files/eke1y92r/production/53d807c06e3d856f02efa3d9c98601143c72a25e.pdf",
+      "scheduled_source_label": "Åland Post · 2027 tariff (PDF) ↗",
+      "scheduled_note": "Stamped letters up to 20 g, first table, page 1."
     },
     {
       "id": "aland-world",
@@ -42,7 +49,14 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official 2026 Åland Post tariff PDF manually reviewed; automatic token scanning cannot parse PDF."
-      }
+      },
+      "scheduled_from": "2027-01-18",
+      "scheduled_economy": "4.10 EUR",
+      "scheduled_priority": "4.90 EUR",
+      "scheduled_status": "announced",
+      "scheduled_source_url": "https://cdn.sanity.io/files/eke1y92r/production/53d807c06e3d856f02efa3d9c98601143c72a25e.pdf",
+      "scheduled_source_label": "Åland Post · 2027 tariff (PDF) ↗",
+      "scheduled_note": "Stamped letters up to 20 g, first table, page 1."
     },
     {
       "id": "albania",
@@ -626,7 +640,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Autonomous Region of Portugal (Açores), served by CTT. Normalised international documents-only letter up to 20 g to Germany/Europe under the published national CTT 2026 price schedule. No separate Azorean international letter price found; region-specific confirmation remains desirable.",
+      "notes": "Autonomous Region of Portugal (Açores), served by CTT. Normalised international documents-only letter up to 20 g to Germany/Europe under the published national CTT 2026 price schedule. No separate Azorean international letter price found; region-specific confirmation remains desirable. From 1 January 2027 CTT replaces the international standardised and non-standardised categories with Pequeno and Médio. Pequeno documents: 140–245 × 90–165 mm, up to 5 mm thick and 100 g. The quoted rate applies only up to 20 g.",
       "status": "verified",
       "manual_verified_at": "2026-11-19",
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
@@ -635,7 +649,8 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
-      }
+      },
+      "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3"
     },
     {
       "id": "azores-world",
@@ -646,7 +661,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Azores (Açores), Portugal. CTT national 2026 normalised international letter up to 20 g for Rest of World (same standard 20 g documents rate for USA). No independently published Azorean international tariff located.",
+      "notes": "Azores (Açores), Portugal. CTT national 2026 normalised international letter up to 20 g for Rest of World (same standard 20 g documents rate for USA). No independently published Azorean international tariff located. From 1 January 2027 CTT replaces the international standardised and non-standardised categories with Pequeno and Médio. Pequeno documents: 140–245 × 90–165 mm, up to 5 mm thick and 100 g. The quoted rate applies only up to 20 g.",
       "status": "verified",
       "manual_verified_at": "2026-11-19",
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
@@ -655,7 +670,8 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
-      }
+      },
+      "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3"
     },
     {
       "id": "bahamas",
@@ -1044,7 +1060,12 @@
         "state": "seen",
         "checked_at": "2026-12-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
-      }
+      },
+      "scheduled_from": "2027-03-22",
+      "scheduled_status": "reported",
+      "scheduled_notice": "Canada Post announced a domestic stamp increase. A change to international letters up to 30 g has not been confirmed.",
+      "scheduled_source_url": "https://www.canadapost-postescanada.ca/cpc/en/our-company/news-and-media/corporate-news/news-release/2026-12-04-canada-post-to-increase-postage-rates-to-better-reflect-the-rising-cost-of-providing-letter-mail-service-in-a-growing-country",
+      "scheduled_source_label": "Canada Post · 4 Dec 2026 ↗"
     },
     {
       "id": "cayman-islands",
@@ -2389,7 +2410,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Autonomous Region of Madeira (including Porto Santo), served by Portugal's CTT. National CTT 2026 standardised international documents-only letter up to 20 g to Germany/Europe. No separate Madeira international tariff found.",
+      "notes": "Autonomous Region of Madeira (including Porto Santo), served by Portugal's CTT. National CTT 2026 standardised international documents-only letter up to 20 g to Germany/Europe. No separate Madeira international tariff found. From 1 January 2027 CTT replaces the international standardised and non-standardised categories with Pequeno and Médio. Pequeno documents: 140–245 × 90–165 mm, up to 5 mm thick and 100 g. The quoted rate applies only up to 20 g.",
       "status": "verified",
       "manual_verified_at": "2026-11-19",
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
@@ -2398,7 +2419,8 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
-      }
+      },
+      "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3"
     },
     {
       "id": "madeira-world",
@@ -2409,7 +2431,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Madeira and Porto Santo, Portugal: CTT 2026 national standardised international documents-only letter up to 20 g to Rest of World (including USA for this format/weight). No Madeira-specific rate schedule found.",
+      "notes": "Madeira and Porto Santo, Portugal: CTT 2026 national standardised international documents-only letter up to 20 g to Rest of World (including USA for this format/weight). No Madeira-specific rate schedule found. From 1 January 2027 CTT replaces the international standardised and non-standardised categories with Pequeno and Médio. Pequeno documents: 140–245 × 90–165 mm, up to 5 mm thick and 100 g. The quoted rate applies only up to 20 g.",
       "status": "verified",
       "manual_verified_at": "2026-11-19",
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
@@ -2418,7 +2440,8 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
-      }
+      },
+      "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3"
     },
     {
       "id": "malaysia",
@@ -3017,7 +3040,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Official CTT 2026 Correio Normal: standardised international letter (documents only), up to 20 g to Europe including Germany. Non-standard letters and merchandise are priced differently. CTT's published 2026 price list and service page confirm 1.30 EUR.",
+      "notes": "Official CTT 2026 Correio Normal: standardised international letter (documents only), up to 20 g to Europe including Germany. Non-standard letters and merchandise are priced differently. CTT's published 2026 price list and service page confirm 1.30 EUR. From 1 January 2027 CTT replaces the international standardised and non-standardised categories with Pequeno and Médio. Pequeno documents: 140–245 × 90–165 mm, up to 5 mm thick and 100 g. The quoted rate applies only up to 20 g.",
       "status": "verified",
       "manual_verified_at": "2026-11-19",
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
@@ -3026,7 +3049,13 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
-      }
+      },
+      "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3",
+      "scheduled_from": "2027-01-01",
+      "scheduled_status": "announced",
+      "scheduled_notice": "New CTT letter formats (Pequeno / Médio). Document rates up to 20 g remain unchanged: Europe 1.30 EUR, rest of world including USA 1.45 EUR.",
+      "scheduled_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3",
+      "scheduled_source_label": "CTT · international formats ↗"
     },
     {
       "id": "portugal-world",
@@ -3037,7 +3066,7 @@
       "economy": null,
       "priority": null,
       "weight_g": 20,
-      "notes": "Official CTT 2026 Correio Normal: standardised international letter (documents only), up to 20 g to destinations outside Europe, including the separate USA bracket; the 20 g standard-document rate is also 1.45 EUR for USA, though other weights/formats differ. Special postal arrangements for some Lusophone destinations may differ.",
+      "notes": "Official CTT 2026 Correio Normal: standardised international letter (documents only), up to 20 g to destinations outside Europe, including the separate USA bracket; the 20 g standard-document rate is also 1.45 EUR for USA, though other weights/formats differ. Special postal arrangements for some Lusophone destinations may differ. From 1 January 2027 CTT replaces the international standardised and non-standardised categories with Pequeno and Médio. Pequeno documents: 140–245 × 90–165 mm, up to 5 mm thick and 100 g. The quoted rate applies only up to 20 g.",
       "status": "verified",
       "manual_verified_at": "2026-11-19",
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
@@ -3046,7 +3075,8 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
-      }
+      },
+      "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3"
     },
     {
       "id": "puerto-rico",
@@ -3565,7 +3595,13 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official tariff PDF manually reviewed; monthly text-token source checker cannot parse PDF documents."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.15 EUR",
+      "scheduled_status": "announced",
+      "scheduled_source_url": "https://www.correos.com/sala-prensa/correos-actualiza-sus-tarifas-para-2027/",
+      "scheduled_source_label": "Correos · 29 Dec 2026 ↗",
+      "scheduled_note": "Ordinary international standard-format letter up to 20 g. The 2026 tariff table (p. 6) gives 2.00 EUR for Zone 1 despite the different previous price quoted in the announcement."
     },
     {
       "id": "spain-zone-2",
@@ -3585,7 +3621,13 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official tariff PDF manually reviewed; monthly text-token source checker cannot parse PDF documents."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.25 EUR",
+      "scheduled_status": "announced",
+      "scheduled_source_url": "https://www.correos.com/sala-prensa/correos-actualiza-sus-tarifas-para-2027/",
+      "scheduled_source_label": "Correos · 29 Dec 2026 ↗",
+      "scheduled_note": "Ordinary international standard-format letter up to 20 g. See Correos destination zones in the announcement."
     },
     {
       "id": "spain-zone-3",
@@ -3605,7 +3647,13 @@
         "state": "not_configured",
         "checked_at": null,
         "detail": "Official tariff PDF manually reviewed; monthly text-token source checker cannot parse PDF documents."
-      }
+      },
+      "scheduled_from": "2027-01-01",
+      "scheduled_standard": "2.90 EUR",
+      "scheduled_status": "announced",
+      "scheduled_source_url": "https://www.correos.com/sala-prensa/correos-actualiza-sus-tarifas-para-2027/",
+      "scheduled_source_label": "Correos · 29 Dec 2026 ↗",
+      "scheduled_note": "Ordinary international standard-format letter up to 20 g. See Correos destination zones in the announcement."
     },
     {
       "id": "sri-lanka",
