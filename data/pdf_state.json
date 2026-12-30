@@ -40,7 +40,7 @@
     "findings": 0
   },
   "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Sonderpostaemter/Sonderpostaemter-122026.pdf?rev=f75fb7d5-4ff7-42f1-818c-bdf70bc3a51c": {
-    "checked": "2026-12-13T21:29:15+00:00",
+    "checked": "2026-12-30T15:31:03+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
@@ -424,7 +424,7 @@
     "findings": 1
   },
   "https://www.post.ch/api/censhare/asset/11586333/master/pdf/0/11586333_master": {
-    "checked": "2026-12-13T21:32:57+00:00",
+    "checked": "2026-12-30T15:31:03+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
