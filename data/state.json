@@ -1,7 +1,7 @@
 {
-  "last_attempt": "2026-12-30T15:34:38+00:00",
+  "last_attempt": "2026-12-31T15:41:51+00:00",
   "active_sources": 22,
-  "new_items": 0,
+  "new_items": 1,
   "source_errors": {
     "usps-postal-bulletin": "HTTP Error 403: Forbidden"
   }

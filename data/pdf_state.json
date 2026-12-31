@@ -1,6 +1,6 @@
 {
   "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2026/philanews-12-2026.pdf?vs=1&sc_lang=de&hash=7419796FDC98947CE66FCF5AA09B3D4D": {
-    "checked": "2026-12-15T09:39:51+00:00",
+    "checked": "2026-12-31T15:40:58+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "status": "error",
@@ -465,6 +465,17 @@
     "status": "ok",
     "pages_read": 33,
     "total_pages": 33,
+    "findings": 0
+  },
+  "https://www.post.ch/-/media/portal-opp/pn/dokumente/philanews/philanews-2027/philanews-01-2027.pdf?vs=1&sc_lang=de&hash=1A8A3ED24B5B0C80785911E3379D0C07": {
+    "checked": "2026-12-31T15:40:58+00:00",
+    "version": 3,
+    "ai_model": "qwen2.5-1.5b-local-v1",
+    "ai_status": "error",
+    "digest": "ffc7130efa08b9066c2b10cb22175b536c1ba85df1dfd729be262966643b52a8",
+    "status": "ok",
+    "pages_read": 2,
+    "total_pages": 2,
     "findings": 0
   }
 }
