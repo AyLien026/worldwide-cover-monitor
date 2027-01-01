@@ -2,6 +2,11 @@ name: Worldwide Covers Monitor
 
 on:
   workflow_dispatch:
+  # The monthly bot push does not trigger a push workflow. Publish once it succeeds.
+  workflow_run:
+    workflows: ['Monthly Postage Rate Source Check']
+    types: [completed]
+    branches: [main]
   push:
     branches:
       - main
@@ -36,13 +41,20 @@ concurrency:
 jobs:
   monitor:
     # Zero-cost policy: never run on a private repository or paid/larger runner.
-    if: github.event.repository.private == false
+    if: >-
+      github.event.repository.private == false &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Resolve the current branch after queuing, including the scanner's results commit.
+          ref: ${{ github.ref }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -55,11 +67,15 @@ jobs:
 
       # Data, site, or postage changes deploy the current archive without running the full bulletin scraper.
       - name: Quellen pruefen
-        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[scan-now]')
+        if: >-
+          github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' ||
+          (github.event_name == 'push' && contains(github.event.head_commit.message, '[scan-now]'))
         run: bash scripts/local_ai.sh
 
       - name: Archiv aktualisieren
-        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[scan-now]')
+        if: >-
+          github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' ||
+          (github.event_name == 'push' && contains(github.event.head_commit.message, '[scan-now]'))
         run: |
           git config user.name "worldwide-covers-monitor[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
