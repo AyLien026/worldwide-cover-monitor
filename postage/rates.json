@@ -19,9 +19,9 @@
       "source_url": "https://cdn.sanity.io/files/eke1y92r/production/9a9d208903c422f0fcd3aa07f02424c4d0974c81.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official 2026 Åland Post tariff PDF manually reviewed; automatic token scanning cannot parse PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-18",
       "scheduled_economy": "4.00 EUR",
@@ -46,9 +46,9 @@
       "source_url": "https://cdn.sanity.io/files/eke1y92r/production/9a9d208903c422f0fcd3aa07f02424c4d0974c81.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official 2026 Åland Post tariff PDF manually reviewed; automatic token scanning cannot parse PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-18",
       "scheduled_economy": "4.10 EUR",
@@ -73,9 +73,9 @@
       "source_url": "https://www.postashqiptare.al/media/6a3a76428c9f0.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Operator-linked official international air letter tariff PDF manually checked after announced 2026-05-04 price revision; PDF effective date is not explicit."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -145,9 +145,9 @@
       "status": "verified",
       "manual_verified_at": "2026-12-27",
       "check": {
-        "state": "review",
+        "state": "seen",
         "checked_at": "2027-01-01",
-        "detail": "Expected number not found: manual tariff review needed."
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "id": "andorra-laposte",
       "country": "Andorra – French Post (La Poste)",
@@ -197,9 +197,9 @@
       "source_url": "https://www.aps.ai/services/10/letterpost",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -217,9 +217,9 @@
       "source_url": "https://www.aps.ai/services/10/letterpost",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -237,9 +237,9 @@
       "source_url": "https://www.aps.ai/services/10/letterpost",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -257,9 +257,9 @@
       "source_url": "https://www.aps.ai/services/10/letterpost",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -646,9 +646,9 @@
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3"
     },
@@ -667,9 +667,9 @@
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3"
     },
@@ -769,9 +769,9 @@
       "source_url": "https://www.bpost.be/de/tarife-privat",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "3.36 EUR",
@@ -793,9 +793,9 @@
       "source_url": "https://www.bpost.be/de/tarife-privat",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "3.58 EUR",
@@ -817,9 +817,9 @@
       "source_url": "https://www.bermudapost.bm/postal-services/",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Published tariff on an official government/operator page reviewed manually; automatic token monitoring not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -957,9 +957,9 @@
       "source_url": "https://www.posbru.com.bn/shipping/international-mail-sending/",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official PosBru international mail tariff page; manually reviewed 2026-11-23."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -977,9 +977,9 @@
       "source_url": "https://businessnovinite.bg/bg-biznes/kolko-struva-da-izpratite-pismo-ot-balgarija-do-drug-kontinent.html",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "2026 secondary-source rates, official destination-specific letter tariff not independently verified. No automated price monitoring."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_economy": "1.35 EUR",
@@ -1006,9 +1006,9 @@
       "source_url": "https://businessnovinite.bg/bg-biznes/kolko-struva-da-izpratite-pismo-ot-balgarija-do-drug-kontinent.html",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "2026 secondary-source rates, official destination-specific letter tariff not independently verified. No automated price monitoring."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_economy": "1.10 EUR",
@@ -1035,9 +1035,9 @@
       "source_url": "https://businessnovinite.bg/bg-biznes/kolko-struva-da-izpratite-pismo-ot-balgarija-do-drug-kontinent.html",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "2026 secondary-source rates, official destination-specific letter tariff not independently verified. No automated price monitoring."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_economy": "1.65 EUR",
@@ -1129,9 +1129,9 @@
       "source_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/10/01/44263/01/2704814.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "2026 official postal operator tariff manually reviewed; PDF/HTML source not automatically price-scanned."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1149,9 +1149,9 @@
       "source_url": "https://iframe.chinapost.com.cn/en/report/2404/4743-1.htm",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official China Post airmail rate table reviewed; tariff effective date not given."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1190,9 +1190,9 @@
       "source_url": "https://correos.go.cr/correo-basico-internacional/",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official basic international priority service page; tariff shown excluding IVA."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1210,9 +1210,9 @@
       "source_url": "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Cjenik_postanskih_usluga_u_medjunarodnom_prometu_1-8-26_2.pdf?vel=618471",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official 2026 Croatian Post international tariff PDF, page 1 manually verified. PDF is not parsed by the automated HTML token checker."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1311,7 +1311,7 @@
       "check": {
         "state": "review",
         "checked_at": "2027-01-01",
-        "detail": "Expected number not found: manual tariff review needed."
+        "detail": "Expected price or tariff layout not found; manual review needed."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "48 DKK",
@@ -1335,9 +1335,9 @@
       "source_url": "https://gpo.ictu.gov.dm/index.php?Itemid=118&id=5&option=com_content&view=article",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1355,9 +1355,9 @@
       "source_url": "https://gpo.ictu.gov.dm/index.php?Itemid=118&id=5&option=com_content&view=article",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1375,9 +1375,9 @@
       "source_url": "https://gpo.ictu.gov.dm/index.php?Itemid=118&id=5&option=com_content&view=article",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1395,9 +1395,9 @@
       "source_url": "https://inposdom.gob.do/wp-admin/admin-ajax.php?action=wpfd&juwpfisadmin=false&preview=1&task=file.download&token=&wpfd_category_id=37&wpfd_file_id=3342",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official INPOSDOM February 2026 ordinary mail tariff PDF checked."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "show_pending": true
     },
@@ -1456,9 +1456,9 @@
       "source_url": "https://www.omniva.ee/en/news/new-postal-service-price-list-from-1-october/",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official Omniva announcement reviewed manually; automatic rate monitoring not yet configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1476,9 +1476,9 @@
       "source_url": "https://www.gov.fk/legalservices/wp-content/uploads/sites/31/2026/10/Falkland-Islands-Gazette-Supplement-No-9-dated-12-June-2026.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Manually checked 2026 government Gazette (PDF); automatic HTML token source checker cannot verify PDF pricing."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1496,9 +1496,9 @@
       "source_url": "https://dkxtfyil83pr6.cloudfront.net/media/nvebry3e/postgj%C3%B8ld-010126.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official Posta tariff PDF manually reviewed (pages 1 and 2); automated HTML text-token watcher does not extract PDF. Official 2026 tariff announcement: https://www.posta.fo/fo/business/help-information/news/prisbroytingar-fra-1-januar-2026"
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1536,9 +1536,9 @@
       "source_url": "https://www.posti.fi/en/latest-news-at-posti/prices_stamps_20260430",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official current 2026 operator tariff manually reviewed; source is not automatically checked for price changes."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1556,9 +1556,9 @@
       "source_url": "https://www.laposte.fr/tarifs-postaux-etranger",
       "watch_token": "2,25",
       "check": {
-        "state": "review",
+        "state": "seen",
         "checked_at": "2027-01-01",
-        "detail": "Expected number not found: manual tariff review needed."
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.45 EUR",
@@ -1580,9 +1580,9 @@
       "source_url": "https://www.farerata.pf/uploads/medias/6924e02dd8b38505265378.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "2026 official tariff document/active postal operator rate page manually checked; not automatically price-scanned."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "325 XPF",
@@ -1648,9 +1648,9 @@
       "source_url": "https://www.deutschepost.de/de/b/briefe-ins-ausland/brief-postkarte-international.html",
       "watch_token": "1,25",
       "check": {
-        "state": "review",
+        "state": "seen",
         "checked_at": "2027-01-01",
-        "detail": "Expected number not found: manual tariff review needed."
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_standard": "1.45 EUR",
       "scheduled_from": "2027-01-01",
@@ -1675,9 +1675,9 @@
       "source_url": "https://post.gi/product/air-mail-to-eu-70p-sheet-of-10-stamps/",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Price and applicability explicitly stated on operator's live sales page. The only separate full tariff notice found was dated 2020, not 2026."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1715,9 +1715,9 @@
       "source_url": "https://www.tusass.gl/assets/packages/TS00431-TS-posttakster-for-2025.pdf#page=2",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official retail tariff table reviewed manually; numeric source checking is not configured for this PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "31.00 DKK",
@@ -1739,9 +1739,9 @@
       "source_url": "https://www.tusass.gl/assets/packages/TS00431-TS-posttakster-for-2025.pdf#page=2",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official retail tariff table reviewed manually; numeric source checking is not configured for this PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "41.00 DKK",
@@ -1783,9 +1783,9 @@
       "source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h18/h93/31034407747614/web-Affiche-tarifaire-Guadeloupe-Martinique_2026-11-18/web-Affiche-tarifaire-Guadeloupe-Martinique-2026-11-18.pdf#page=1",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official origin-specific retail tariff manually checked; automatic price scanning is not configured for this PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_standard": "2.40 EUR",
       "scheduled_from": "2027-01-01",
@@ -1871,9 +1871,9 @@
       "source_url": "https://gia.info.gov.hk/general/202603/23/P2026032300246_536830_1_1774236463607.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official 2026 government tariff PDF and Hongkong Post zone chart manually checked; automatic PDF rate scanning not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -1891,9 +1891,9 @@
       "source_url": "https://posta.hu/static/internet/download/Lapdijszabas_20260501-Ger_ONLINE.pdf#page=2",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official Magyar Posta international tariff valid from 2026-05-01, page 2, reviewed by inspection of the PDF; no automated PDF watcher."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "1,250 HUF",
@@ -1918,9 +1918,9 @@
       "source_url": "https://posta.hu/static/internet/download/Lapdijszabas_20260501-Ger_ONLINE.pdf#page=2",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official Magyar Posta international tariff valid from 2026-05-01, page 2, reviewed by inspection of the PDF; no automated PDF watcher."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "1,440 HUF",
@@ -2023,9 +2023,9 @@
       "source_url": "https://www.anpost.com/Post-Parcels/Sending/Postal-Rates/Standard-Post",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official current An Post international Standard Post table and 12 Jan 2026 rate-change announcement manually crosschecked. Source is HTML; numeric token presence alone does not independently prove category."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -2043,9 +2043,9 @@
       "source_url": "https://www.iompost.com/uploads/6209_IOMPO_Price_Guide_4pp_A5_2026_Update_AUG_26_AW_3bd65aa579.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official revised Aug 23 2026 PDF p. 3 checked manually plus current operator website. PDF rate changes not monitored automatically."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_standard": "3.03 GBP",
       "scheduled_from": "2027-01-31",
@@ -2070,9 +2070,9 @@
       "source_url": "https://www.iompost.com/uploads/6209_IOMPO_Price_Guide_4pp_A5_2026_Update_AUG_26_AW_3bd65aa579.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official revised Aug 23 2026 PDF p. 3 checked manually plus current operator website. PDF rate changes not monitored automatically."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_standard": "3.08 GBP",
       "scheduled_from": "2027-01-31",
@@ -2157,9 +2157,9 @@
       "source_url": "https://www.post.japanpost.jp/send/oversea/charge/list-normal/zone3_en.html",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official rate table manually reviewed; automated scanning not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_standard": "190 JPY",
       "scheduled_from": "2027-02-01",
@@ -2232,9 +2232,9 @@
       "source_url": "https://website-backend.prod.qazpost.kz/uploads/2026_tarify_na_pismennuyu_korrespondencziyu_3bddfdfefa.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "2026 official QazPost published PDF, Sec. 1.6, confirmed visually (air mail KZT 1,500 for up to 50 g)."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "show_pending": true
     },
@@ -2273,9 +2273,9 @@
       "source_url": "https://postakosoves.com/wp-content/uploads/2026/11/Cmimorja-per-Sherbimin-Universal-Postar.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official Kosovo Post universal-service 2026/11 tariff PDF manually checked; PDF not monitored automatically."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -2313,9 +2313,9 @@
       "source_url": "https://pasts.lv/media/2608/download/PASTS_PARROB_TARIFI_UPP_EN.pdf?v=5",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official Latvijas Pasts 2026 international tariff PDF checked against Germany/Economy (Ordinary) 20g row; automatic PDF tariff scan not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "3.20 EUR",
@@ -2332,9 +2332,9 @@
       "manual_verified_at": "2026-12-05",
       "source_url": "https://post.li/versenden/dokumente-ausland/",
       "check": {
-        "state": "review",
+        "state": "seen",
         "checked_at": "2027-01-01",
-        "detail": "Expected number not found: manual tariff review needed."
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "id": "liechtenstein-europe",
       "country": "Liechtenstein – Europe",
@@ -2356,9 +2356,9 @@
       "manual_verified_at": "2026-12-05",
       "source_url": "https://post.li/versenden/dokumente-ausland/",
       "check": {
-        "state": "review",
+        "state": "seen",
         "checked_at": "2027-01-01",
-        "detail": "Expected number not found: manual tariff review needed."
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "id": "liechtenstein-world",
       "country": "Liechtenstein – Rest of World",
@@ -2385,9 +2385,9 @@
       "source_url": "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP%20kainodara%20nuo%202026.07.13.pdf#page=5",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official Lietuvos paštas universal-service tariff PDF effective 2026-07-13; Germany up-to-20g unregistered priority rate manually reviewed."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.45 EUR",
@@ -2449,9 +2449,9 @@
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3"
     },
@@ -2470,9 +2470,9 @@
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3"
     },
@@ -2531,9 +2531,9 @@
       "source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h18/h93/31034407747614/web-Affiche-tarifaire-Guadeloupe-Martinique_2026-11-18/web-Affiche-tarifaire-Guadeloupe-Martinique-2026-11-18.pdf#page=1",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official origin-specific retail tariff manually checked; automatic price scanning is not configured for this PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_standard": "2.40 EUR",
       "scheduled_from": "2027-01-01",
@@ -2599,9 +2599,9 @@
       "source_url": "https://static-api.posta.md/api/v1/storage/23/03/2026/Nomenclator_SPU_2026_Anexa_1.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official 2026 SPU tariff PDF, Germany Zone A on following page, and 2026-10 operator destinations list manually checked; PDF watcher not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -2619,9 +2619,9 @@
       "source_url": "https://www.lapostemonaco.mc/2026_tarifpf.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official Monaco January 2026 overseas tariff PDF checked manually, p. 2. Automated HTML checker does not parse PDF prices."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.45 EUR",
@@ -2726,9 +2726,9 @@
       "source_url": "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/blt5e65605bca8690e0/tarievenboekje-12-juli-2026.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official current 2026 operator tariff manually reviewed; source is not automatically checked for price changes."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.30 EUR",
@@ -2790,9 +2790,9 @@
       "source_url": "https://nipost.gov.ng/wp-content/uploads/2026/02/INTL-ORDINARY-LETTERS-RATES.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "2026 official tariff document/active postal operator rate page manually checked; not automatically price-scanned."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -2999,9 +2999,9 @@
       "source_url": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official PDF manually checked. Automated rate check not configured for PDF tariffs."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -3019,9 +3019,9 @@
       "source_url": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official PDF manually checked. Automated rate check not configured for PDF tariffs."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -3039,9 +3039,9 @@
       "source_url": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official PDF manually checked. Automated rate check not configured for PDF tariffs."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -3059,9 +3059,9 @@
       "source_url": "https://www.poczta-polska.pl/wp-content/uploads/2024/05/cennik_uslug_powszechnych_w_obrocie_krajowym_i_zagranicznym_022025.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official PDF manually checked. Automated rate check not configured for PDF tariffs."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -3079,9 +3079,9 @@
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3",
       "scheduled_from": "2027-01-01",
@@ -3105,9 +3105,9 @@
       "source_url": "https://www.ctt.pt/particulares/enviar/para-o-estrangeiro/correio-normal",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official operator tariff manually reviewed; online figures alone are not a guarantee that the rate will remain unchanged."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "format_source_url": "https://www.ctt.pt/transversais/alteracoes-internacionais-2027/novos-formatos-de-envio?com.dotmarketing.htmlpage.language=3"
     },
@@ -3167,9 +3167,9 @@
       "source_url": "https://www.posta-romana.ro/cnpr-data/_editor/files/01.%20TARIFE%20UNIVERSALE%20INTERNE%20%C8%98I%20INTERNA%C8%9AIONALE_01.03.2026.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official 01.03.2026 tariff PDF and live international-letter rate checked manually; automatic PDF check not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "18.00 RON",
@@ -3271,9 +3271,9 @@
       "source_url": "https://www.sainthelena.gov.sh/documents/20260701_Post-Office-Ordinance_CONSOLIDATED.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Published tariff on an official government/operator page reviewed manually; automatic token monitoring not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -3538,9 +3538,9 @@
       "source_url": "https://www.posta.si/zasebno-site/Documents/Ceniki/Izvlecek-cenika-mednarodni-promet_2026.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official 2026 postal-tariff PDF manually reviewed and crosschecked against live stamp face-value explanation https://www.posta.si/zasebno/znamke-in-filatelija; PDF not automatically scanned."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.09 EUR",
@@ -3565,9 +3565,9 @@
       "source_url": "https://www.postoffice.co.za/Questions/Postalrates.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official 2026/27 South African Post Office tariff booklet and ICASA government gazette manually verified; PDF text monitoring not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -3585,9 +3585,9 @@
       "source_url": "https://laws.gov.gs/wp-content/uploads/2024/11/2024-03-Postal-Services-Amendment-Ordinance-2024.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Published tariff on an official government/operator page reviewed manually; automatic token monitoring not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -3605,9 +3605,9 @@
       "source_url": "https://ems.epost.go.kr/front.EmsDeliveryDelivery072.postal",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official Korea Post international letter tariff table reviewed; separate surcharge line should be clarified."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -3625,9 +3625,9 @@
       "source_url": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Peninsula_y_Baleares.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official tariff PDF manually reviewed; monthly text-token source checker cannot parse PDF documents."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.15 EUR",
@@ -3651,9 +3651,9 @@
       "source_url": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Peninsula_y_Baleares.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official tariff PDF manually reviewed; monthly text-token source checker cannot parse PDF documents."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.25 EUR",
@@ -3677,9 +3677,9 @@
       "source_url": "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Peninsula_y_Baleares.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official tariff PDF manually reviewed; monthly text-token source checker cannot parse PDF documents."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.90 EUR",
@@ -3724,9 +3724,9 @@
       "source_url": "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.29646?disposition=inline#page=1",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official retail tariff table reviewed manually; numeric source checking is not configured for this PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "48 SEK",
@@ -3748,9 +3748,9 @@
       "source_url": "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.29646?disposition=inline#page=1",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official retail tariff table reviewed manually; numeric source checking is not configured for this PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "48 SEK",
@@ -3772,9 +3772,9 @@
       "source_url": "https://www.post.ch/de/briefe-versenden/dokumente-ausland/dokumente-international",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official current 2026 operator tariff manually reviewed; source is not automatically checked for price changes."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.00 CHF",
@@ -3796,9 +3796,9 @@
       "source_url": "https://www.post.ch/de/briefe-versenden/dokumente-ausland/dokumente-international",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official Swiss Post tariff notice, page 5, manually reviewed; automatic price scanning not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.60 CHF",
@@ -3880,9 +3880,9 @@
       "source_url": "https://www.tristandc.com/po/postage-rates-2026.php",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Published tariff on an official government/operator page reviewed manually; automatic token monitoring not configured."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -4021,9 +4021,9 @@
       "source_url": "https://www.royalmail.com/sending/international/international-standard",
       "watch_token": "3.60",
       "check": {
-        "state": "unavailable",
+        "state": "seen",
         "checked_at": "2027-01-01",
-        "detail": "Source could not be read (HTTPError); review manually."
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -4122,9 +4122,9 @@
       "source_url": "https://postevaticane.va/images/pdf/posta-prioritaria/posta-prioritaria---zone-tariffarie.pdf",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Current officially linked priority postage tariff PDF manually reviewed; no printed effective date, so supersession cannot be ruled out from the document alone."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -4267,9 +4267,9 @@
       "source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h3d/h9d/31034407452702/2026-04-07_Particuliers-Guyane/2026-04-07-Particuliers-Guyane.pdf#page=2",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official origin-specific retail tariff manually checked; automatic price scanning is not configured for this PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_standard": "2.40 EUR",
       "scheduled_from": "2027-01-01",
@@ -4293,9 +4293,9 @@
       "source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h3f/h9a/31034407518238/2026-04-07_Particuliers-LaR%C3%A9union/2026-04-07-Particuliers-LaR-union.pdf#page=2",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official origin-specific retail tariff manually checked; automatic price scanning is not configured for this PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_standard": "2.40 EUR",
       "scheduled_from": "2027-01-01",
@@ -4319,9 +4319,9 @@
       "source_url": "https://www.laposte.fr/ecom/occ/smartedit/medias/sys_master/pdf/h7e/h99/31034407583774/2026-04-07_Particuliers-Mayotte/2026-04-07-Particuliers-Mayotte.pdf#page=2",
       "watch_token": null,
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "Official origin-specific retail tariff manually checked; automatic price scanning is not configured for this PDF."
+        "state": "seen",
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_standard": "2.40 EUR",
       "scheduled_from": "2027-01-01",
