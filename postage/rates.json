@@ -145,9 +145,9 @@
       "status": "verified",
       "manual_verified_at": "2026-12-27",
       "check": {
-        "state": "seen",
-        "checked_at": "2026-12-01",
-        "detail": "Listed number found on official page (not full tariff confirmation)."
+        "state": "review",
+        "checked_at": "2027-01-01",
+        "detail": "Expected number not found: manual tariff review needed."
       },
       "id": "andorra-laposte",
       "country": "Andorra – French Post (La Poste)",
@@ -172,7 +172,7 @@
       "manual_verified_at": "2026-11-17",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "id": "andorra-correos",
@@ -298,8 +298,8 @@
       "watch_token": "11.600",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-15",
-        "detail": "Official Carta Simple tariff table: Europe up to 20 g is ARS 11,600; effective date not stated."
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -318,8 +318,8 @@
       "watch_token": "9.100",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-20",
-        "detail": "Official Carta Simple table, \"Limítrofes\", up to 20 g: 9,100 ARS."
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -338,8 +338,8 @@
       "watch_token": "10.100",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-20",
-        "detail": "Official Carta Simple table, \"Resto de América\", up to 20 g: 10,100 ARS."
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -358,8 +358,8 @@
       "watch_token": "9.600",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-20",
-        "detail": "Official Carta Simple table, \"Resto de Sudamérica\", up to 20 g: 9,600 ARS."
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -378,8 +378,8 @@
       "watch_token": "12.300",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-15",
-        "detail": "Same official Carta Simple table: Rest of World up to 20 g is ARS 12,300; effective date not stated."
+        "checked_at": "2027-01-01",
+        "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
     {
@@ -459,7 +459,7 @@
       "watch_token": "3.75",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -479,7 +479,7 @@
       "watch_token": "3.45",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -499,7 +499,7 @@
       "watch_token": "5.15",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -519,7 +519,7 @@
       "watch_token": "4.70",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -539,7 +539,7 @@
       "watch_token": "4.40",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -579,7 +579,7 @@
       "watch_token": "1,45",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
@@ -603,7 +603,7 @@
       "watch_token": "2,20",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
@@ -898,7 +898,7 @@
       "watch_token": "8,95",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -1085,7 +1085,7 @@
       "watch_token": "3.65",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-03-22",
@@ -1309,9 +1309,9 @@
       "source_url": "https://dao.as/brev/",
       "watch_token": "46",
       "check": {
-        "state": "not_configured",
-        "checked_at": null,
-        "detail": "International letter rate checked manually against the dao letter tariff and price adjustment notice."
+        "state": "review",
+        "checked_at": "2027-01-01",
+        "detail": "Expected number not found: manual tariff review needed."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "48 DKK",
@@ -1556,9 +1556,9 @@
       "source_url": "https://www.laposte.fr/tarifs-postaux-etranger",
       "watch_token": "2,25",
       "check": {
-        "state": "seen",
-        "checked_at": "2026-12-01",
-        "detail": "Listed number found on official page (not full tariff confirmation)."
+        "state": "review",
+        "checked_at": "2027-01-01",
+        "detail": "Expected number not found: manual tariff review needed."
       },
       "scheduled_from": "2027-01-01",
       "scheduled_standard": "2.45 EUR",
@@ -1648,9 +1648,9 @@
       "source_url": "https://www.deutschepost.de/de/b/briefe-ins-ausland/brief-postkarte-international.html",
       "watch_token": "1,25",
       "check": {
-        "state": "seen",
-        "checked_at": "2026-12-01",
-        "detail": "Listed number found on official page (not full tariff confirmation)."
+        "state": "review",
+        "checked_at": "2027-01-01",
+        "detail": "Expected number not found: manual tariff review needed."
       },
       "scheduled_standard": "1.45 EUR",
       "scheduled_from": "2027-01-01",
@@ -1832,7 +1832,7 @@
       "watch_token": "2.96",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -1852,7 +1852,7 @@
       "watch_token": "4.86",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -2185,7 +2185,7 @@
       "watch_token": "2.35",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-05",
@@ -2209,7 +2209,7 @@
       "watch_token": "3.10",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-05",
@@ -2332,9 +2332,9 @@
       "manual_verified_at": "2026-12-05",
       "source_url": "https://post.li/versenden/dokumente-ausland/",
       "check": {
-        "state": "seen",
-        "checked_at": "2026-12-01",
-        "detail": "Listed number found on official page (not full tariff confirmation)."
+        "state": "review",
+        "checked_at": "2027-01-01",
+        "detail": "Expected number not found: manual tariff review needed."
       },
       "id": "liechtenstein-europe",
       "country": "Liechtenstein – Europe",
@@ -2356,9 +2356,9 @@
       "manual_verified_at": "2026-12-05",
       "source_url": "https://post.li/versenden/dokumente-ausland/",
       "check": {
-        "state": "seen",
-        "checked_at": "2026-12-01",
-        "detail": "Listed number found on official page (not full tariff confirmation)."
+        "state": "review",
+        "checked_at": "2027-01-01",
+        "detail": "Expected number not found: manual tariff review needed."
       },
       "id": "liechtenstein-world",
       "country": "Liechtenstein – Rest of World",
@@ -2751,7 +2751,7 @@
       "watch_token": "4.20",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -2771,7 +2771,7 @@
       "watch_token": "4.90",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -2831,7 +2831,7 @@
       "watch_token": "37,–",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
@@ -2855,7 +2855,7 @@
       "watch_token": "44,–",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       },
       "scheduled_from": "2027-01-01",
@@ -4022,7 +4022,7 @@
       "watch_token": "3.60",
       "check": {
         "state": "unavailable",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Source could not be read (HTTPError); review manually."
       }
     },
@@ -4042,7 +4042,7 @@
       "watch_token": "1.75",
       "check": {
         "state": "seen",
-        "checked_at": "2026-12-01",
+        "checked_at": "2027-01-01",
         "detail": "Listed number found on official page (not full tariff confirmation)."
       }
     },
@@ -4331,5 +4331,5 @@
       "scheduled_note": "La Poste 2027 retail tariff for Mayotte, page 2: Lettre internationale up to 20 g, from 1 January 2027."
     }
   ],
-  "last_scan_at": "2026-12-01"
+  "last_scan_at": "2027-01-01"
 }
