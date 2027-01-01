@@ -106,7 +106,7 @@
     "findings": 1
   },
   "https://www.lecarredencre.fr/wp-content/uploads/2026/11/12-26-Philinfo-NFT10-BD.pdf": {
-    "checked": "2026-12-16T08:28:01+00:00",
+    "checked": "2027-01-01T15:59:54+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
@@ -435,7 +435,7 @@
     "findings": 6
   },
   "https://assets.post.at/-/media/Dokumente/De/Privat/Briefmarken-und-Philatelie/Sonderpostaemter/Sonderpostaemter-2027.pdf?rev=1582ca3b-0928-48fc-95c4-91b0a7201679": {
-    "checked": "2026-12-21T17:09:15+00:00",
+    "checked": "2027-01-01T15:59:54+00:00",
     "version": 3,
     "ai_model": "qwen2.5-1.5b-local-v1",
     "ai_status": "error",
